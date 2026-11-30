@@ -201,3 +201,142 @@ MasterChef ; masterchef
 Hell's Kitchen ; hells kitchen
 Kitchen Nightmares
 The Great British Bake Off ; bake off ; great british baking show
+# 2026-11-30 expansion
+ER ; e.r.
+Chicago Med
+The Good Doctor ; good doctor
+Private Practice
+Station 19
+The Pitt
+New Amsterdam
+Nip/Tuck ; nip tuck
+Call the Midwife
+Scandal
+How to Get Away with Murder ; htgawm
+The Resident
+Squid Game: The Challenge ; squid game the challenge
+Alice in Borderland
+All of Us Are Dead
+Sweet Home
+Money Heist ; la casa de papel
+Physical: 100 ; physical 100
+Hellbound
+3% ; three percent
+The Glory
+Billions
+Industry
+Dallas
+Empire
+Dynasty
+Manifest
+From
+Under the Dome
+Lost in Space
+Gilligan's Island ; gilligans island
+Elementary
+Luther
+Monk
+Psych
+The Mentalist ; mentalist
+Agatha Christie's Poirot ; poirot ; hercule poirot
+Columbo
+Line of Duty
+Broadchurch
+Torchwood
+Red Dwarf
+Quantum Leap
+Loki
+The Sarah Jane Adventures ; sarah jane adventures
+Merlin
+Black-ish ; blackish
+The Goldbergs ; goldbergs
+Parenthood
+Full House
+Home Improvement
+Shrinking
+Friday Night Lights ; fnl
+Welcome to Wrexham ; wrexham
+Mythic Quest
+Ballers
+All American
+The Gilded Age ; gilded age
+Upstairs, Downstairs ; upstairs downstairs
+Mr Selfridge ; mr. selfridge
+Poldark
+Belgravia
+Victoria
+Pride and Prejudice (1995) ; pride and prejudice ; pride & prejudice
+Outlander
+Hart of Dixie
+Ginny & Georgia ; ginny and georgia
+Bunheads
+Everwood
+Virgin River
+Sweet Magnolias
+One Tree Hill ; oth
+The Marvelous Mrs. Maisel ; marvelous mrs maisel ; mrs maisel ; maisel
+Felicity
+The Summer I Turned Pretty ; tsitp
+Solar Opposites
+Inside Job
+Final Space
+Smiling Friends
+Disenchantment
+Big Mouth
+Invincible
+The Legend of Korra ; legend of korra ; korra
+The Dragon Prince ; dragon prince
+Arcane
+Steven Universe
+She-Ra and the Princesses of Power ; she-ra ; she ra
+Voltron: Legendary Defender ; voltron
+Kipo and the Age of Wonderbeasts ; kipo
+The Owl House ; owl house
+Amphibia
+Naruto ; naruto shippuden
+Attack on Titan ; aot ; shingeki no kyojin
+One Piece
+Teen Titans
+Samurai Jack
+Castlevania
+Gangs of London
+Taboo
+Ripper Street
+Babylon Berlin
+The Gentlemen
+SAS: Rogue Heroes ; sas rogue heroes ; rogue heroes
+Survivor
+Big Brother
+The Amazing Race ; amazing race
+The Traitors ; traitors
+Love Island
+The Bachelor ; bachelor
+The Challenge
+Alone
+Naked and Afraid
+I'm a Celebrity... Get Me Out of Here! ; im a celebrity ; im a celebrity get me out of here
+Fear Factor
+The Apprentice ; apprentice
+Race Across the World
+Top Chef
+SpongeBob SquarePants ; spongebob ; sponge bob ; spongebob squarepants
+The Fairly OddParents ; fairly oddparents ; fairly odd parents
+Rocko's Modern Life ; rockos modern life
+The Amazing World of Gumball ; gumball ; amazing world of gumball
+Regular Show
+Phineas and Ferb ; phineas & ferb
+Rugrats
+Hey Arnold! ; hey arnold
+The Marvelous Misadventures of Flapjack ; flapjack
+Teen Titans Go! ; teen titans go
+The Ren & Stimpy Show ; ren and stimpy ; ren & stimpy
+Courage the Cowardly Dog ; courage
+Dexter's Laboratory ; dexters laboratory ; dexters lab
+The Powerpuff Girls ; powerpuff girls ; ppg
+Danny Phantom
+Peppa Pig
+Kamp Koral: SpongeBob's Under Years ; kamp koral
+The Patrick Star Show ; patrick star show
+Chowder
+Suits
+Sanditon

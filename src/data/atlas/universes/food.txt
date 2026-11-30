@@ -128,7 +128,7 @@ Orange  #fruit
 Orange juice ; oj  #drink
 Pad thai  #dish
 Paella  #dish
-Pancakes ; pancake  #dish
+Pancakes ; pancake ; hotcakes  #dish
 Panna cotta  #dessert
 Papaya  #fruit
 Pasta ; spaghetti ; penne  #dish
@@ -247,3 +247,85 @@ Kettle chips  #snack
 Asian pear ; nashi pear  #fruit
 Crabapple ; crab apple  #fruit
 Loquat  #fruit
+# 2026-11-30 expansion
+Pepsi ; pepsi cola  #drink
+Dr Pepper ; dr. pepper  #drink
+Root beer  #drink
+Sprite ; 7up ; 7 up ; lemon-lime soda  #drink
+Fanta ; orange soda  #drink
+Mountain Dew  #drink
+Ginger ale ; ginger beer  #drink
+Sparkling water ; seltzer ; soda water ; fizzy water  #drink
+Cream soda  #drink
+Diet Coke ; coke zero ; coca-cola zero ; diet coca-cola  #drink
+Plantain ; plantains  #fruit
+Jackfruit  #fruit
+Pawpaw ; paw paw  #fruit
+Durian  #fruit
+Yuzu  #fruit
+Citron  #fruit
+Kumquat  #fruit
+Mandarin ; mandarin orange ; tangerine ; clementine ; satsuma  #fruit
+Pomelo  #fruit
+Passion fruit ; passionfruit  #fruit
+Tamarind  #fruit
+Star fruit ; starfruit ; carambola  #fruit
+Gooseberry  #fruit
+Key lime pie  #dessert
+Banoffee pie ; banoffee  #dessert
+Pumpkin pie  #dessert
+Flan ; creme caramel ; crème caramel  #dessert
+Cannoli ; cannolo  #dessert
+Danish ; danish pastry ; cheese danish  #dessert
+Beignet ; beignets  #dessert
+Cronut  #dessert
+Funnel cake  #dessert
+Cinnamon roll ; cinnamon bun  #dessert
+Eclair ; éclair  #dessert
+Scone ; scones  #dessert
+Dorayaki  #dessert
+Pain au chocolat ; chocolate croissant  #dish
+Brioche  #dish
+Blini ; blinis  #dish
+Okonomiyaki  #dish
+Dosa  #dish
+Latkes ; latke ; potato pancakes  #dish
+Bratwurst ; brat  #dish
+Sausage ; sausages  #dish
+Sausage roll  #dish
+Pigs in a blanket  #dish
+Chicken tenders ; chicken strips ; chicken fingers ; tenders  #dish
+Chicken wings ; buffalo wings ; wings  #dish
+Schnitzel ; wiener schnitzel  #dish
+Katsu ; chicken katsu ; tonkatsu  #dish
+Onion rings  #dish
+Stew ; beef stew  #dish
+Dal ; dhal ; daal  #dish
+Chili ; chili con carne ; chilli  #dish
+Goulash  #dish
+Tagine  #dish
+Gumbo  #dish
+Mole ; mole poblano  #dish
+Shakshuka  #dish
+Hash browns ; hash brown  #dish
+Potato wedges ; wedges  #dish
+Tater tots ; tots  #dish
+Poutine  #dish
+Mashed potatoes ; mashed potato ; mash  #dish
+Baked potato ; jacket potato  #dish
+Patatas bravas  #dish
+Mozzarella sticks  #snack
+Croque monsieur  #dish
+Panini  #dish
+Cuban sandwich ; cubano  #dish
+Tomato soup  #dish
+Khachapuri  #dish
+Raclette  #dish
+Roast beef ; prime rib  #dish
+Pork chop ; pork chops  #dish
+Lamb chops ; lamb chop  #dish
+Brisket  #dish
+Ribs ; barbecue ribs ; spare ribs  #dish
+Fettuccine Alfredo ; alfredo  #dish
+Cacio e pepe  #dish
+Potato gratin ; scalloped potatoes ; dauphinoise  #dish

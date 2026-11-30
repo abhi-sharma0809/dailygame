@@ -212,3 +212,353 @@ why: Black Mirror is a dark, technology-focused anthology. The Twilight Zone is 
 45 American Horror Story :: Horror anthology
 45 Fargo :: Anthology format
 30 Stranger Things :: Dark speculative fiction
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## tv_greys | easy | universe=tv | ref=Grey's Anatomy | v=1 | added=2026-11-30
+prompt: Name a TV show most like Grey's Anatomy.
+hint: Hospitals, romance, heartbreak — whatever the show means to you.
+dims: medical setting, romance and melodrama, ensemble of young doctors, creator
+why: Grey's Anatomy is a long-running hospital drama about surgical residents' cases and love lives, from Shonda Rhimes. Its own spin-off and other ensemble medical dramas are closest; Scrubs follows interns too, played for laughs; other Shondaland soaps share the melodrama.
+100 Private Practice :: Direct spin-off: same doctors, same mix of medicine and romance
+90 ER * :: The defining ensemble hospital drama
+90 Chicago Med :: Ensemble hospital drama mixing cases and personal lives
+90 The Good Doctor :: Hospital drama following a young surgical resident
+90 New Amsterdam :: Ensemble hospital drama about doctors' cases and lives
+90 The Resident :: Hospital drama told through young doctors' eyes
+80 House * :: Hospital drama, though built around one brilliant diagnostician
+80 Station 19 :: Grey's firefighter spin-off, set in the same universe
+80 Scrubs :: Also follows hospital interns through love and loss, as a comedy
+80 The Pitt :: An intense, realistic emergency-room drama
+65 Scandal :: Shonda Rhimes drama with the same twisty melodrama
+65 How to Get Away with Murder :: Another Shondaland twist-a-minute drama
+65 M*A*S*H :: Surgeons coping with life-and-death work through humour and romance
+65 Call the Midwife :: Medical drama full of tearjerking cases
+65 Nip/Tuck :: Surgeons' cases and messy personal lives
+45 This Is Us :: Ensemble tearjerker with relationship drama
+45 Bridgerton :: Shondaland romance, though in Regency London
+
+## tv_squid_game | easy | universe=tv | ref=Squid Game | v=1 | added=2026-11-30
+prompt: Name a TV show most like Squid Game.
+hint: Deadly games, dystopia, Korean drama or Netflix phenomenon — any angle works.
+dims: deadly-game premise, social satire, Korean drama, global Netflix hit
+why: Squid Game drops desperate debtors into lethal children's games for the rich. Alice in Borderland and 3% share the deadly-test premise; Black Mirror and Hellbound share the dark satire; Money Heist shares the masks, jumpsuits and global non-English success.
+100 Alice in Borderland * :: Players are trapped in lethal games where losing means death
+90 3% :: Young people compete in deadly tests to join a privileged elite
+80 Squid Game: The Challenge :: The real-life reality version of the same games, minus the deaths
+80 Black Mirror * :: Bleak, satirical dystopia about how cruel society can be
+80 Money Heist :: Netflix's other global foreign-language hit, with masks and matching jumpsuits
+80 Hellbound :: Dark Korean dystopian drama about mob cruelty
+65 All of Us Are Dead :: Korean Netflix survival thriller
+65 Sweet Home :: Korean survival horror about ordinary people trapped together
+65 Kingdom :: Korean Netflix survival thriller
+65 Physical: 100 :: Korean elimination competition with a sleek, ominous arena
+65 Severance :: Sinister corporate satire with strange rules imposed from above
+45 The Glory :: Korean revenge drama about class and cruelty
+45 Westworld :: Wealthy patrons entertained by violent games
+45 Stranger Things :: Netflix's other record-breaking event series
+30 The Walking Dead :: Ordinary people pushed to brutal choices to survive
+30 Survivor :: A competition where contestants are eliminated one by one
+
+## tv_succession | medium | universe=tv | ref=Succession | v=1 | added=2026-11-30
+prompt: Name a TV show most like Succession.
+hint: Power, money, family — what rings truest for you?
+dims: family power struggle, wealth, dark comedy, corporate drama
+why: Succession is a dark comedy-drama about a media mogul's children scheming to inherit his empire. Empire, Dynasty and Dallas are the same family-business succession fight; Game of Thrones and House of the Dragon are the same fight for a throne; Billions and Industry share the corporate knife-fighting.
+100 Empire :: A mogul must pick which of his children inherits his business empire
+90 Dynasty :: A rich family tears itself apart over the business
+90 Dallas :: A rich oil family feuding over the family fortune
+90 Game of Thrones * :: The same ruthless family fight over who takes the throne
+80 House of the Dragon :: A literal war of succession within one family
+80 Billions :: Ruthless high-finance power games
+80 Industry :: Young bankers scheming and backstabbing in high finance
+80 House of Cards :: Cold, calculating power games
+80 Yellowstone :: A patriarch and his children fighting to keep the family empire
+80 Arrested Development * :: The same rich, dysfunctional family, played for laughs
+80 Veep :: Profane, cutting comedy about awful people chasing power
+80 The Sopranos :: A family business ruled by fear and loyalty
+65 The White Lotus :: Rich people behaving badly
+65 The Crown :: Dynasty, duty and family tensions
+65 Mad Men :: Prestige drama of ambition and corporate power
+45 Big Little Lies :: Wealthy characters with miserable private lives
+45 Schitt's Creek :: A rich family adjusting to losing everything
+45 The Gilded Age :: Old money versus new money
+
+## tv_lost | medium | universe=tv | ref=Lost | v=1 | added=2026-11-30
+prompt: Name a TV show most like Lost.
+hint: Mysteries, castaways, puzzle-box twists — whatever you remember.
+dims: stranded survivors, supernatural mystery, puzzle-box storytelling, flashbacks
+why: Lost follows plane-crash survivors on a mysterious island, told through flashbacks and twists. Yellowjackets is the same crash-survival mystery; From and Manifest share the unexplained phenomena; The Leftovers and Fringe come from the same creators.
+100 Yellowjackets * :: Plane-crash survivors, wilderness and a creeping supernatural mystery, told across timelines
+90 From :: People trapped in a town that defies explanation
+90 Manifest :: A mysterious plane flight and a mystery that unravels over seasons
+90 The Leftovers :: From Lost co-creator Damon Lindelof: grief and unexplained events
+80 Fringe :: J. J. Abrams' puzzle-box mystery show
+80 Under the Dome :: A town cut off from the world by something no one understands
+80 The 100 :: Young survivors stranded on a dangerous world
+80 Dark :: A twisting puzzle box of time, families and secrets
+65 Gilligan's Island :: Castaways stranded on an island, as a comedy
+65 Westworld :: Twisty, puzzle-box sci-fi mystery
+65 Twin Peaks :: Supernatural mystery that keeps the audience guessing
+65 Heroes :: Network ensemble with interlocking mysteries
+65 Severance :: Slow-burn mystery about a sinister organisation
+45 Stranger Things :: Supernatural mystery with a big ensemble
+45 Lost in Space :: Castaways stranded far from home
+45 The Walking Dead :: Survivors clashing over leadership
+45 Survivor :: Real people stranded on an island
+30 The X-Files :: Unexplained phenomena and conspiracies
+
+## tv_sherlock | medium | universe=tv | ref=Sherlock | v=1 | added=2026-11-30
+prompt: Name a TV show most like Sherlock.
+hint: Detectives, geniuses, British drama — read it your way.
+dims: genius detective, Sherlock Holmes adaptation, British crime drama, creators
+why: Sherlock is the BBC's modern Sherlock Holmes. Elementary is another modern Holmes; House is openly built on him; Doctor Who shares the creators; Poirot and Luther are British detective dramas; Monk and Psych share the eccentric-genius detective.
+100 Elementary * :: Another modern-day Sherlock Holmes and Watson
+90 House * :: An arrogant genius solving medical mysteries, openly modelled on Sherlock Holmes
+90 Agatha Christie's Poirot :: Britain's other great eccentric detective
+80 Doctor Who :: Same showrunners, and another brilliant, eccentric hero
+80 Luther :: Dark BBC crime drama about a brilliant, troubled detective
+80 Monk :: A gifted detective whose quirks drive everyone mad
+80 Psych :: A consultant who solves crimes with Sherlock-style observation
+80 The Mentalist :: A consultant who reads people to solve crimes
+65 Castle :: An outsider helping the police with his flair for deduction
+65 Bones :: A brilliant, socially awkward scientist solving murders
+65 Columbo :: A classic detective who unravels every case
+65 Broadchurch :: British crime drama
+65 Line of Duty :: British police thriller
+45 True Detective :: Detective drama about an obsessive genius investigator
+45 Criminal Minds :: Profilers solving crimes
+45 Lucifer :: A charismatic outsider consulting for the police
+45 Only Murders in the Building :: Amateur sleuths solving a murder
+
+## tv_doctor_who | hard | universe=tv | ref=Doctor Who | v=1 | added=2026-11-30
+prompt: Name a TV show most like Doctor Who.
+hint: Time travel, aliens, British TV — however you see it.
+dims: time travel, alien adventures, eccentric hero and companion, British TV
+why: Doctor Who follows a time-travelling alien and companions across space and time. Torchwood and The Sarah Jane Adventures are its spin-offs; Quantum Leap and Loki share the time hopping; Rick and Morty and Red Dwarf share the eccentric space adventure.
+100 Torchwood :: Spin-off set in the same universe
+90 The Sarah Jane Adventures :: Spin-off following one of the Doctor's companions
+90 Quantum Leap :: A new time and place every episode
+80 Star Trek: The Next Generation * :: Episodic space adventures meeting a new alien every week
+80 Loki :: Time travel and timeline chaos
+80 Rick and Morty :: An eccentric genius drags a young companion across space and time
+80 Red Dwarf :: Cult British sci-fi comedy adventure in space
+65 Sherlock :: Same showrunners, and another brilliant eccentric hero
+65 Merlin :: Family-friendly BBC fantasy adventure
+65 The Twilight Zone :: A strange new sci-fi idea every episode
+65 The X-Files :: Aliens and the unexplained
+45 Futurama :: Wild sci-fi adventures across time and space
+45 Dark :: Twisty time-travel puzzles
+45 Stranger Things :: Monsters from other worlds
+30 Outlander :: Time travel, as a historical romance
+
+## tv_modern_family | easy | universe=tv | ref=Modern Family | v=1 | added=2026-11-30
+prompt: Name a TV show most like Modern Family.
+hint: Family sitcom, mockumentary, or both — any reading is fair.
+dims: family sitcom, mockumentary style, ensemble, warmth
+why: Modern Family is a mockumentary sitcom about three related households. Arrested Development is the same handheld big-family comedy; Black-ish and The Goldbergs are the same modern family sitcom; The Office and Abbott Elementary share the talking-head format.
+100 Arrested Development :: A big, chaotic extended family in a handheld documentary style
+90 Black-ish :: Modern family sitcom with heart
+90 The Goldbergs :: Loud, loving family sitcom
+90 The Middle :: Warm, chaotic family sitcom from the same network
+90 The Office * :: The same mockumentary talking-head style
+90 Abbott Elementary :: Mockumentary sitcom with the same warmth
+80 Parks and Recreation :: Mockumentary ensemble comedy
+80 Everybody Loves Raymond :: Family sitcom with meddling relatives
+80 Fresh Off the Boat :: Warm, modern family sitcom
+80 Malcolm in the Middle :: Chaotic family sitcom
+80 Schitt's Creek :: A family comedy with a lot of heart
+80 Parenthood :: An extended family across several households
+65 This Is Us :: A big extended family, as a drama
+65 Full House :: Classic family sitcom
+65 Home Improvement :: Classic family sitcom
+65 Friends * :: A hugely popular ensemble sitcom
+45 Two and a Half Men :: Long-running sitcom about mismatched relatives under one roof
+45 The Simpsons :: A family sitcom, animated
+
+## tv_ted_lasso | easy | universe=tv | ref=Ted Lasso | v=1 | added=2026-11-30
+prompt: Name a TV show most like Ted Lasso.
+hint: Feel-good comedy, sports or optimism — go with your gut.
+dims: feel-good tone, sports, relentless optimism, creators
+why: Ted Lasso is a warm, kind-hearted sports comedy about an optimistic coach. Shrinking shares its creators and its heart; Schitt's Creek and Parks and Rec share the kindness; Friday Night Lights and Welcome to Wrexham share the team and the underdog spirit.
+100 Shrinking :: Shares co-creator Bill Lawrence and writer-star Brett Goldstein, with the same warm, big-hearted tone
+90 Schitt's Creek * :: Feel-good comedy built on kindness
+90 Parks and Recreation * :: A relentlessly optimistic lead who lifts everyone around them
+90 Friday Night Lights :: Coaching, team spirit and big emotions
+80 Welcome to Wrexham :: A real-life underdog football club in Britain
+80 Scrubs :: Bill Lawrence's earlier mix of comedy and heart
+80 Abbott Elementary :: Warm workplace comedy about hopeful underdogs
+65 The Office :: Workplace comedy with an unusual boss
+65 Brooklyn Nine-Nine :: Warm, upbeat ensemble comedy
+65 Cheers :: Cosy comedy where a former athlete leads the ensemble
+65 The Good Place :: Kind-hearted comedy about being a better person
+65 Ballers :: Comedy set in professional sports
+45 Mythic Quest :: Apple TV+ workplace comedy
+45 All American :: Sports drama about a team
+45 The Bear :: A chaotic workplace becoming a family
+
+## tv_downton | medium | universe=tv | ref=Downton Abbey | v=1 | added=2026-11-30
+prompt: Name a TV show most like Downton Abbey.
+hint: Period drama, aristocrats and servants — or simply British TV.
+dims: period setting, upstairs-downstairs class drama, British drama, creator
+why: Downton Abbey is a period drama about an aristocratic family and their servants in early 20th-century England. Upstairs, Downstairs is the same premise; The Gilded Age and Belgravia share creator Julian Fellowes; The Crown and Bridgerton share the British costume-drama appeal.
+100 The Gilded Age :: Julian Fellowes' New York counterpart: old money, new money and their servants
+100 Upstairs, Downstairs :: The original aristocrats-and-servants period drama
+90 The Crown * :: Prestige British period drama about duty and a famous family
+90 Belgravia :: Another Julian Fellowes period drama of class and scandal
+80 Bridgerton * :: Romantic British period drama of high society
+80 Mr Selfridge :: Edwardian-era British drama
+80 Poldark :: British period drama of class and romance
+80 Victoria :: British period drama of royalty and court life
+65 Call the Midwife :: Cosy British period drama
+65 Pride and Prejudice (1995) :: Classic British costume drama of manners and marriage
+65 Peaky Blinders :: Set in the same era of British history, but among criminals
+45 Outlander :: Historical romance with a period setting
+45 Mad Men :: Period drama of manners and social change
+30 Gilmore Girls :: Cosy, talky comfort viewing
+65 Sanditon :: Regency-era British costume drama
+
+## tv_gilmore | medium | universe=tv | ref=Gilmore Girls | v=1 | added=2026-11-30
+prompt: Name a TV show most like Gilmore Girls.
+hint: Small towns, mother–daughter bonds, fast talk — whatever stands out.
+dims: mother-daughter relationship, small-town charm, rapid-fire dialogue, creator
+why: Gilmore Girls is a cosy small-town dramedy about a young mother and her daughter, famous for rapid-fire dialogue. Ginny & Georgia shares the young-mum premise; Bunheads and Mrs. Maisel share the creator's voice; Hart of Dixie and Virgin River share the small-town charm.
+100 Ginny & Georgia * :: A young mother and her teenage daughter navigating a new small town
+90 Bunheads :: Same creator, same quirky small town and machine-gun dialogue
+90 The Marvelous Mrs. Maisel :: Same creator, same rapid-fire, witty dialogue
+90 Hart of Dixie :: Quirky small-town charm
+80 Parenthood :: Lauren Graham again, in a warm family dramedy
+80 Everwood :: Small-town family drama
+80 Virgin River :: Cosy small-town comfort drama
+80 Sweet Magnolias :: Small-town friendship and family drama
+80 Jane the Virgin :: Three generations of women and witty banter
+65 Schitt's Creek :: A quirky town full of eccentric residents
+65 One Tree Hill :: Teen drama from the same era
+65 Felicity :: Coming-of-age drama from the same era
+65 Dawson's Creek :: Talky teen drama from the same era
+65 The O.C. :: Teen drama from the same era
+45 Gossip Girl :: Private school and family drama
+45 The Summer I Turned Pretty :: Coming-of-age family drama
+45 Friends :: Cosy comfort viewing
+
+## tv_rick_morty | medium | universe=tv | ref=Rick and Morty | v=1 | added=2026-11-30
+prompt: Name a TV show most like Rick and Morty.
+hint: Animated, sci-fi, dark comedy — any part of it.
+dims: adult animation, sci-fi, dark humour, creators
+why: Rick and Morty is an adult animated sci-fi comedy about a nihilistic genius and his grandson. Futurama is the closest sci-fi cartoon; Solar Opposites shares its creative team; Gravity Falls pairs kids with an eccentric great-uncle; Community shares co-creator Dan Harmon.
+100 Futurama * :: Animated sci-fi comedy full of space adventures and dark gags
+90 Solar Opposites :: Adult sci-fi cartoon from the same creative team
+90 Gravity Falls :: Kids dragged into weird adventures by their eccentric great-uncle
+80 Inside Job :: Adult animated sci-fi comedy about conspiracies
+80 Final Space :: Adult animated space adventure comedy
+80 Smiling Friends :: Surreal Adult Swim comedy
+80 Disenchantment :: Adult animated fantasy from Matt Groening
+65 Community :: Same co-creator, Dan Harmon, and the same meta humour
+65 BoJack Horseman :: Adult animated comedy about a self-destructive lead
+65 South Park :: Crude, boundary-pushing animated satire
+65 Family Guy * :: Edgy adult animated sitcom
+65 The Simpsons :: Adult animated comedy about a family
+65 Archer :: Adult animated comedy with a selfish antihero
+65 American Dad! :: Adult animated sitcom with sci-fi twists
+65 Doctor Who :: An eccentric genius takes a young companion across time and space
+45 Big Mouth :: Crude adult animated comedy
+45 Adventure Time :: Surreal animated adventure across strange worlds
+45 Invincible :: Adult animated series with sci-fi violence
+45 Black Mirror :: Dark sci-fi stories about what could go wrong
+
+## tv_atla | medium | universe=tv | ref=Avatar: The Last Airbender | v=1 | added=2026-11-30
+prompt: Name a TV show most like Avatar: The Last Airbender.
+hint: Animated fantasy, martial arts, epic quest — choose your angle.
+dims: animated fantasy epic, elemental magic, martial arts, creators
+why: Avatar: The Last Airbender is an animated fantasy epic about a young hero with elemental powers. The Legend of Korra is its sequel; The Dragon Prince and Voltron share its writers; Arcane, She-Ra and Steven Universe share the serious animated storytelling; Naruto shares the martial-arts fantasy.
+100 The Legend of Korra * :: The sequel series, set in the same world
+90 The Dragon Prince :: From Avatar's head writer — an animated fantasy quest
+80 Voltron: Legendary Defender :: Run by Avatar and Korra veterans: a serialised animated epic
+80 Arcane :: Animated fantasy with a mature, serialised story
+80 She-Ra and the Princesses of Power :: Animated fantasy war with magic and found family
+80 Steven Universe :: Animated fantasy with heart, magic and growing up
+80 Naruto :: Martial-arts fantasy about a young hero carrying a huge destiny
+80 The Owl House :: Animated fantasy of magic and growing up
+65 Gravity Falls :: Animated adventure with a big mythology
+65 Kipo and the Age of Wonderbeasts :: Animated post-apocalyptic quest
+65 Amphibia :: Animated fantasy adventure
+65 Attack on Titan :: An epic war against overwhelming power
+65 Samurai Jack :: Stylish animated martial-arts quest
+65 Teen Titans :: Young heroes with powers
+45 One Piece :: Long adventure with a band of friends
+45 Adventure Time :: Animated fantasy adventure
+45 Castlevania :: Mature animated fantasy
+45 Game of Thrones :: Epic fantasy war between nations
+
+## tv_peaky | medium | universe=tv | ref=Peaky Blinders | v=1 | added=2026-11-30
+prompt: Name a TV show most like Peaky Blinders.
+hint: Gangsters, period drama, British crime — whatever fits.
+dims: gangster drama, early 20th-century setting, British crime, creator
+why: Peaky Blinders is a stylish British crime drama about a gangster family after the First World War. Boardwalk Empire is the same era's American gangland; Taboo and SAS: Rogue Heroes share creator Steven Knight; Gangs of London and The Gentlemen bring the British crime family up to date.
+100 Boardwalk Empire * :: Stylish Prohibition-era gangster drama
+90 Taboo :: Steven Knight's other dark, brooding period drama
+90 Gangs of London :: Brutal modern British crime-family saga
+80 The Sopranos * :: A crime family torn between business and blood
+80 Sons of Anarchy :: A family-run criminal gang
+80 Narcos :: Rise and fall of a crime empire
+80 Ripper Street :: Gritty British period crime drama
+80 Babylon Berlin :: Stylish crime drama in a 1920s city
+80 The Gentlemen :: British aristocrats mixed up with organised crime
+65 SAS: Rogue Heroes :: Steven Knight's war drama
+65 Ozark :: A family drawn into organised crime
+65 Breaking Bad :: A man building a criminal empire
+65 The Wire :: Crime drama about the rise of a gang
+45 Downton Abbey :: Same era of British history
+45 Vikings :: Bloody, brooding historical drama
+
+## tv_survivor | easy | universe=tv | ref=Survivor | v=1 | added=2026-11-30
+prompt: Name a TV show most like Survivor.
+hint: Reality competition, castaways, strategy — any of it counts.
+dims: elimination by vote, social strategy, wilderness survival, reality competition
+why: Survivor strands strangers in the wild, where they form alliances and vote each other out. Big Brother and The Traitors are the same social game of alliances and betrayal; I'm a Celebrity and Alone share the wilderness; The Amazing Race and The Challenge share the competitive endurance.
+100 Big Brother * :: The other great reality game of alliances, betrayal and votes
+90 The Traitors :: A social strategy game built on alliances and betrayal
+90 I'm a Celebrity... Get Me Out of Here! :: Contestants camp in the jungle, face trials and are voted out
+90 The Amazing Race * :: CBS's other long-running competition: teams race the globe and are eliminated leg by leg
+90 The Challenge :: Physical competitions plus alliances and eliminations
+80 Alone :: Contestants surviving alone in the wilderness
+80 Naked and Afraid :: Pure survival in the wild
+80 Squid Game: The Challenge :: Contestants scheming through elimination games
+80 Physical: 100 :: An elimination competition of endurance
+65 Love Island :: Isolated contestants form couples and are voted off
+65 Fear Factor :: Extreme physical challenges
+65 Race Across the World :: An endurance race across countries
+65 Lost :: Strangers stranded on an island, as fiction
+45 The Apprentice :: Contestants eliminated one by one
+45 The Bachelor :: Contestants eliminated one by one
+45 MasterChef :: Contestants eliminated one by one each week
+45 Top Chef :: Contestants eliminated one by one each week
+30 Squid Game :: Desperate contestants eliminated one by one
+
+## tv_spongebob | easy | universe=tv | ref=SpongeBob SquarePants | v=1 | added=2026-11-30
+prompt: Name a TV show most like SpongeBob SquarePants.
+hint: Cartoons, Nickelodeon, surreal comedy — however you think of it.
+dims: animated kids' comedy, surreal humour, Nickelodeon, creators
+why: SpongeBob is a surreal, slapstick Nickelodeon cartoon about an upbeat sea sponge and his friends. Its spin-offs share the world; Rocko's Modern Life is where creator Stephen Hillenburg got his start; The Fairly OddParents and Ren & Stimpy are fellow Nicktoons; Gumball and Adventure Time share the surreal humour.
+100 Rocko's Modern Life :: SpongeBob's creator wrote for it — same surreal, cartoonish humour
+90 The Patrick Star Show :: A spin-off set in Bikini Bottom
+90 Kamp Koral: SpongeBob's Under Years :: A spin-off about young SpongeBob
+90 The Fairly OddParents * :: Fellow Nicktoon of the same era
+90 The Amazing World of Gumball :: Surreal, slapstick cartoon comedy
+90 Adventure Time :: Surreal, upbeat animated comedy
+80 The Ren & Stimpy Show :: Gross-out, surreal Nicktoon
+80 The Marvelous Misadventures of Flapjack :: Surreal nautical cartoon
+80 Regular Show :: Surreal animated comedy about two best friends
+80 Phineas and Ferb :: Upbeat animated comedy with a pair of best friends
+80 Rugrats :: Classic Nicktoon from the same channel
+65 Hey Arnold! :: Classic Nicktoon from the same channel
+65 Danny Phantom :: Nicktoon from the same channel and era
+65 Teen Titans Go! :: Silly, hyperactive animated comedy
+65 Courage the Cowardly Dog :: Surreal classic cartoon
+65 Dexter's Laboratory :: Classic slapstick cartoon
+65 The Powerpuff Girls :: Classic cartoon comedy from the same era
+65 Gravity Falls :: Funny animated adventure
+65 Chowder :: Surreal cartoon about cooking
+45 Bluey :: Beloved animated kids' show
+45 Peppa Pig :: Animated kids' show
+45 The Simpsons :: A long-running animated comedy

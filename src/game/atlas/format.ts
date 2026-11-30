@@ -12,6 +12,7 @@ import { TIER_POINTS, tierForPoints } from '../types';
  * BOARD     (src/data/atlas/boards/<category>.txt)
  *   @category animals | label=Animals & Nature
  *   ## animal_panda | easy | universe=animal | ref=Giant panda | v=1
+ *   (optional `| added=YYYY-MM-DD`: the day a question joins the daily rotation)
  *   prompt: Name an animal most like a panda.
  *   hint: Think appearance, family tree and lifestyle.
  *   dims: physical resemblance, family tree, diet
@@ -93,6 +94,7 @@ export function parseBoardFile(text: string, file = 'board'): { board: BoardFile
         category: out.category,
         universe: kv.universe as UniverseId,
         ref: kv.ref ?? '',
+        added: kv.added ?? '',
         accept: (kv.accept ?? '').split(/[\s,]+/).map((t) => t.replace(/^#/, '').toLowerCase()).filter(Boolean),
         prompt: '', hint: '', dims: [], rationale: '', notes: '', exclude: [], board: [],
       };
@@ -130,6 +132,7 @@ export function serializeBoardFile(b: BoardFile): string {
   for (const q of b.questions) {
     const head = [q.id, q.difficulty, `universe=${q.universe}`, `ref=${q.ref}`, `v=${q.version}`];
     if (q.accept.length) head.push(`accept=${q.accept.map((t) => `#${t}`).join(' ')}`);
+    if (q.added) head.push(`added=${q.added}`);
     lines.push(`## ${head.join(' | ')}`);
     lines.push(`prompt: ${q.prompt}`);
     if (q.hint) lines.push(`hint: ${q.hint}`);

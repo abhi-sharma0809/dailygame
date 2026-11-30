@@ -174,3 +174,104 @@ Pocket watch
 Tool belt
 School bag
 Hiking pack ; hiking backpack
+# 2026-11-30 expansion
+Truck ; pickup truck ; lorry
+Van ; minivan
+Boat ; ship
+Airplane ; plane ; aeroplane
+Train
+Tractor
+Go-kart ; go kart
+Ukulele ; uke
+Banjo
+Bass guitar ; bass
+Violin ; fiddle
+Mandolin
+Harp
+Cello
+Sitar
+Harmonica
+Flute
+Saxophone ; sax
+Trumpet
+Electric keyboard ; synthesizer ; synth ; digital piano
+Organ ; pipe organ
+Harpsichord
+Accordion
+Xylophone
+Music box
+Metronome
+Magazine
+Newspaper
+Comic book ; comic
+Diary ; journal
+Calendar
+Photo album
+Scroll
+Letter ; envelope
+Lantern
+Oil lamp
+Match ; matches ; matchstick
+Lighter
+Incense ; incense stick
+Air freshener
+Diffuser ; reed diffuser ; oil diffuser
+Fireplace
+Glow stick
+Fairy lights ; string lights ; christmas lights
+Lava lamp
+Crayon
+Armchair
+Futon
+Recliner
+Bean bag ; beanbag chair
+Hammock
+Ottoman
+Mattress
+Stool
+Marker ; felt-tip pen ; sharpie ; highlighter
+Quill
+Chalk
+Stylus
+Eraser
+Chopsticks
+Lipstick
+Dental floss ; floss
+Toothpaste
+Mouthwash
+Hairbrush
+Comb
+Razor
+Scrub brush ; dish brush
+Makeup brush
+Cotton swab ; q-tip ; cotton bud
+Soap
+Sponge
+Mop
+Toaster oven
+Air fryer
+Slow cooker ; crock pot
+Rice cooker
+Grill ; barbecue ; bbq
+Robot vacuum ; roomba
+Leaf blower
+Dustpan
+Pressure washer
+Feather duster ; duster
+Air purifier
+Straw ; drinking straw
+Earmuffs
+Hearing aid
+Earplugs
+Walkman ; ipod ; mp3 player ; discman
+Stethoscope
+Hat ; cap ; beanie
+Glasses ; eyeglasses ; spectacles
+Goggles ; ski goggles ; swim goggles
+Contact lenses ; contacts
+Visor ; sun visor
+Sunscreen
+Mask
+VR headset ; oculus
+Monocle
+Rocking chair

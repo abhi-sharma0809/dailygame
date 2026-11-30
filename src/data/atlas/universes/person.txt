@@ -177,3 +177,196 @@ Britney Spears
 Sza ; SZA
 Olivia Wilde
 Jennifer Garner
+# 2026-11-30 expansion
+Albert Einstein ; einstein
+Isaac Newton ; newton
+Stephen Hawking ; hawking
+Nikola Tesla ; tesla
+Marie Curie
+Galileo Galilei ; galileo
+Charles Darwin ; darwin
+Thomas Edison ; edison
+Richard Feynman ; feynman
+Niels Bohr
+Leonardo da Vinci ; da vinci
+Carl Sagan
+J. Robert Oppenheimer ; robert oppenheimer ; oppenheimer
+Max Planck
+Neil deGrasse Tyson
+Bill Nye ; bill nye the science guy
+Alan Turing
+Ada Lovelace
+Aristotle
+Steve Jobs
+Bill Gates
+Steve Wozniak ; woz
+Elon Musk
+Mark Zuckerberg ; zuckerberg
+Jeff Bezos ; bezos
+Walt Disney
+Jony Ive
+Tim Cook
+Henry Ford
+Larry Page
+Jensen Huang
+Richard Branson
+Michael Dell
+William Shakespeare ; shakespeare ; the bard
+Christopher Marlowe ; marlowe
+Charles Dickens ; dickens
+Geoffrey Chaucer ; chaucer
+Jane Austen
+Homer
+Dante Alighieri ; dante
+Oscar Wilde
+John Milton
+Ben Jonson
+Leo Tolstoy ; tolstoy
+Mark Twain
+Miguel de Cervantes ; cervantes
+Molière ; moliere
+Arthur Miller
+Tennessee Williams
+J.K. Rowling ; jk rowling
+Stephen King
+Bob Dylan
+Michael Jackson ; king of pop
+Prince
+Elvis Presley ; elvis
+Janet Jackson
+James Brown
+Usher
+Justin Timberlake
+The Weeknd
+Stevie Wonder
+Fred Astaire
+Little Richard
+Whitney Houston
+Muhammad Ali ; cassius clay
+Mike Tyson
+Joe Frazier
+George Foreman
+Floyd Mayweather ; mayweather
+Sugar Ray Leonard
+Manny Pacquiao ; pacquiao
+Conor McGregor ; mcgregor
+Tyson Fury
+Jake Paul
+Logan Paul
+Michael Jordan
+Kobe Bryant ; kobe
+Stephen Curry ; steph curry
+Kevin Durant
+Kareem Abdul-Jabbar ; kareem
+Magic Johnson
+Giannis Antetokounmpo ; giannis
+Shaquille O'Neal ; shaq
+Tom Brady
+Tiger Woods
+Wayne Gretzky ; gretzky
+Jackie Robinson
+Colin Kaepernick
+Bruce Lee
+Pelé ; pele
+Cristiano Ronaldo ; ronaldo ; cr7
+Diego Maradona ; maradona
+Neymar ; neymar jr
+Kylian Mbappé ; mbappe
+Ronaldinho
+Andrés Iniesta ; iniesta
+Xavi ; xavi hernandez
+Johan Cruyff ; cruyff
+Lamine Yamal ; yamal
+Erling Haaland ; haaland
+Zinedine Zidane ; zidane
+Roger Federer ; federer
+Rafael Nadal ; nadal
+Novak Djokovic ; djokovic
+Venus Williams
+Steffi Graf
+Martina Navratilova
+Naomi Osaka
+Coco Gauff
+Simone Biles
+Billie Jean King
+Maria Sharapova
+PewDiePie
+KSI
+Markiplier
+IShowSpeed
+Kai Cenat
+Casey Neistat
+Emma Chamberlain
+Mark Rober
+Ninja ; tyler blevins
+Charli D'Amelio ; charli damelio
+Khaby Lame
+Dr. Dre ; dr dre
+Ice Cube
+Wiz Khalifa
+50 Cent
+Eminem ; slim shady
+Tupac Shakur ; tupac ; 2pac
+The Notorious B.I.G. ; biggie ; biggie smalls ; notorious big
+Kendrick Lamar
+Willie Nelson
+Lil Wayne
+Pharrell Williams ; pharrell
+Jay-Z ; jay z
+Bob Marley
+Jimmy Stewart ; james stewart
+Harrison Ford
+Morgan Freeman
+Robin Williams
+Kevin Costner
+Matt Damon
+Bill Murray
+Jeff Bridges
+Fred Rogers ; mister rogers ; mr rogers
+Tim Allen
+Michael J. Fox ; michael j fox
+Gayle King
+Tyra Banks
+Dr. Phil ; phil mcgraw
+Phil Donahue
+Barbara Walters
+Drew Barrymore
+Maya Angelou
+Steve Harvey
+Tyler Perry
+Madonna
+Cher
+David Bowie
+Elton John
+Freddie Mercury
+Björk ; bjork
+Chappell Roan
+Johnny Depp
+Christian Bale
+Joaquin Phoenix
+Kate Winslet
+Daniel Day-Lewis
+Robert De Niro ; de niro
+Martin Scorsese ; scorsese
+Tobey Maguire
+George Clooney
+Mike Myers
+Jerry Lewis
+Rowan Atkinson ; mr bean
+Eddie Murphy
+Steve Martin
+Dick Van Dyke
+Andy Kaufman
+Chris Farley
+Martin Short
+Jerry Seinfeld
+Amy Winehouse
+Sam Smith
+Lewis Capaldi
+Duffy
+Celine Dion ; céline dion
+Alicia Keys
+Florence Welch ; florence and the machine
+Barbra Streisand
+Sade
+Wilt Chamberlain

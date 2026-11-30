@@ -185,3 +185,337 @@ why: Tetris is a falling-block puzzle game. Puyo Puyo and Dr. Mario share the fa
 65 Angry Birds :: Simple mobile puzzle
 45 Portal :: Puzzle game
 30 Minecraft :: Blocks
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## game_sims | easy | universe=game | ref=The Sims | v=1 | added=2026-11-30
+prompt: Name a video game most like The Sims.
+hint: Life sim, building, sandbox — whatever you'd say.
+dims: life simulation, house building, sandbox management, developer
+why: The Sims is a sandbox life simulator about building homes and running people's lives. inZOI and Second Life are the same virtual-life idea; SimCity shares its maker and its god-game control; Animal Crossing, Stardew Valley and Tomodachi Life share the cosy everyday life.
+100 inZOI :: A life simulator built to take on The Sims directly
+90 Second Life :: A virtual world for living a second life, building homes and socialising
+90 SimCity :: Same creator, Will Wright, and the same god-game control
+90 Animal Crossing * :: Cosy everyday life, decorating and neighbours
+80 Tomodachi Life :: Controlling the daily lives and dramas of little people
+80 Stardew Valley * :: Cosy life sim of farming, friendships and family
+80 Spore :: Will Wright's simulator of creatures and civilisations
+80 House Flipper :: Building and decorating houses
+80 Disney Dreamlight Valley :: Cosy life sim with house decorating
+65 Cities: Skylines :: Building and managing a simulated city
+65 RollerCoaster Tycoon :: Management sim of tiny visitors' needs and moods
+65 Two Point Hospital :: Managing people's needs in a sandbox
+65 Habbo Hotel :: Decorating rooms and hanging out in a virtual world
+65 BitLife :: Choosing every step of a simulated life
+65 Roblox :: Role-play towns where players live virtual lives
+45 Minecraft :: Sandbox game about building and decorating homes
+45 Story of Seasons :: Cosy country life sim
+
+## game_mario | easy | universe=game | ref=Super Mario Bros. | v=1 | added=2026-11-30
+prompt: Name a video game most like Super Mario Bros.
+hint: Platformers, Nintendo, mascots — choose your angle.
+dims: side-scrolling platformer, Nintendo, mascot hero, era
+why: Super Mario Bros. is the defining side-scrolling platformer. Its 2D sequels are the closest matches; Sonic is its great mascot rival; Donkey Kong Country, Kirby and Crash share the mascot platforming; Celeste and Super Meat Boy carry on the precise jumping.
+100 Super Mario World * :: The direct 2D sequel
+100 Super Mario Bros. Wonder :: The latest classic side-scrolling Mario
+90 Sonic the Hedgehog * :: Its great mascot platformer rival
+90 Donkey Kong Country :: Nintendo side-scrolling platformer
+90 Super Mario Odyssey :: Mario platforming, in 3D
+90 Yoshi's Island :: Side-scrolling platformer in Mario's world
+80 Super Mario 64 :: Mario platforming, in 3D
+80 Super Mario Maker :: Making and playing Mario levels
+80 Kirby :: Nintendo mascot platformer
+80 Rayman :: Colourful mascot platformer
+80 Crash Bandicoot :: Mascot platformer about running and jumping through levels
+80 Mega Man :: Classic side-scrolling platformer
+65 Celeste :: Precise jumping platformer
+65 Super Meat Boy :: Precise jumping platformer
+65 Shovel Knight :: Retro side-scroller inspired by 8-bit platformers
+65 LittleBigPlanet :: Colourful side-scrolling platformer
+65 Cuphead :: Side-scrolling action game drawn in a retro style
+65 Donkey Kong :: The arcade game where Mario first appeared
+45 Mario Kart :: Mario and friends, though racing instead of jumping
+45 Spyro the Dragon :: Mascot platformer about collecting treasure across colourful worlds
+45 Hollow Knight :: Side-scrolling platformer about exploring a world
+30 Pac-Man :: The other gaming icon of the 1980s
+
+## game_roblox | easy | universe=game | ref=Roblox | v=1 | added=2026-11-30
+prompt: Name a video game most like Roblox.
+hint: Building, user-made games, hanging out online — anything fits.
+dims: player-made games, sandbox building, online hangout, young audience
+why: Roblox is a platform of player-made games and online hangouts for a young audience. Minecraft shares the blocky building; Rec Room, Garry's Mod and Dreams share the user-created games; Club Penguin and Habbo share the social hangout.
+100 Minecraft * :: Blocky sandbox building with huge player-made worlds
+90 Rec Room :: Online platform of player-made games and hangouts
+90 Garry's Mod :: Sandbox for building and playing player-made modes
+80 Fortnite * :: Its Creative mode hosts player-made games
+80 Dreams :: Tools for making and sharing games
+80 LittleBigPlanet :: Create, share and play player-made levels
+80 Super Mario Maker :: Build and share levels
+80 Club Penguin :: Kids' online hangout world
+65 Habbo Hotel :: Online world where young players hang out and decorate rooms
+65 Animal Jam :: Kids' online world
+65 Terraria :: Sandbox game about building with friends
+65 Lego Fortnite :: Blocky building with friends
+65 Fall Guys :: Silly online obstacle courses
+45 The Sims :: Life role-play, like Roblox's town games
+45 Among Us :: Online party game with friends
+45 Second Life :: Virtual world of user-made content
+
+## game_pacman | easy | universe=game | ref=Pac-Man | v=1 | added=2026-11-30
+prompt: Name a video game most like Pac-Man.
+hint: Arcade classics, mazes, retro — whatever comes first.
+dims: maze chase, arcade era, simple high-score play
+why: Pac-Man is the classic arcade maze-chase. Ms. Pac-Man is its sequel; Dig Dug is a maze chase from the same company; Snake shares the eat-and-grow simplicity; Galaga, Space Invaders and Frogger are its arcade-era peers.
+100 Ms. Pac-Man * :: The direct sequel with new mazes
+90 Dig Dug :: Namco arcade maze chase
+80 Snake :: Eating pellets around a grid
+80 Galaga * :: Namco arcade classic of the same era
+80 Space Invaders :: Arcade cabinet classic from the same golden age
+80 Frogger :: Arcade classic about dodging hazards across a single screen
+80 Donkey Kong :: Arcade cabinet classic from the same golden age
+65 Asteroids :: Arcade cabinet classic from the same golden age
+65 Centipede :: Arcade cabinet classic from the same golden age
+65 Q*bert :: Single-screen arcade classic of hopping and dodging enemies
+65 Tetris * :: Simple, iconic, endlessly replayable
+45 Super Mario Bros. :: The other great 1980s gaming icon
+45 Candy Crush :: Simple game for everyone
+65 Bomberman :: Maze-based arcade action of dodging enemies
+45 Angry Birds :: Simple game that crossed over into pop culture and merchandise
+
+## game_candy_crush | easy | universe=game | ref=Candy Crush | v=1 | added=2026-11-30
+prompt: Name a video game most like Candy Crush.
+hint: Match-three, mobile puzzles, casual games — your choice.
+dims: match-three puzzle, mobile casual game, level map
+why: Candy Crush is a casual match-three mobile puzzle game. Bejeweled is the match-three it built on; Royal Match, Toon Blast and Homescapes are mobile matching rivals; Tetris and Zuma share the colourful puzzling.
+100 Bejeweled * :: The classic match-three that came first
+100 Royal Match :: Mobile match-three game with level maps
+90 Homescapes :: Match-three levels on your phone
+90 Gardenscapes :: Match-three levels on your phone
+90 Toon Blast :: Colourful mobile matching puzzle
+80 Bubble Shooter :: Matching colours to clear the board
+80 Zuma :: Matching colours to clear chains
+65 Tetris * :: Colourful puzzle game
+65 Angry Birds :: Casual mobile hit
+65 Fruit Ninja :: Casual mobile hit
+65 Subway Surfers :: Casual mobile hit
+65 Cut the Rope :: Casual mobile puzzle
+65 2048 :: Simple mobile puzzle
+45 Wordle :: A bite-size daily puzzle played on your phone
+45 Temple Run :: Casual mobile hit
+45 Clash of Clans :: Another free-to-play mobile megahit
+30 Pac-Man :: Eating sweets of a sort
+
+## game_street_fighter | medium | universe=game | ref=Street Fighter | v=1 | added=2026-11-30
+prompt: Name a video game most like Street Fighter.
+hint: Fighting games, arcades, combos — trust your instinct.
+dims: one-on-one fighting game, arcade heritage, combos and special moves
+why: Street Fighter is the defining 2D one-on-one fighting game. The King of Fighters is its closest rival in style; Tekken and Mortal Kombat are its other great rivals; Guilty Gear shares the 2D combos; Marvel vs. Capcom is a crossover by the same company.
+90 Tekken * :: Rival one-on-one fighting series, in 3D
+90 Mortal Kombat * :: Rival one-on-one fighting series, far gorier
+100 The King of Fighters :: 2D arcade fighter of special moves and combos — Street Fighter's closest rival in style
+90 Marvel vs. Capcom :: Capcom's crossover fighter
+90 Guilty Gear :: 2D fighting game
+90 Dragon Ball FighterZ :: 2D fighting game
+80 Soulcalibur :: One-on-one arena fighter with weapons
+80 Killer Instinct :: Combo-heavy one-on-one fighter
+80 Dead or Alive :: One-on-one 3D fighter
+80 Injustice :: DC superhero fighter
+65 Super Smash Bros. :: Party fighting game
+65 Brawlhalla :: A party brawler rather than a one-on-one duel
+45 Overwatch :: Character roster with signature special moves
+80 Virtua Fighter :: Pioneering one-on-one 3D fighter
+80 Fatal Fury :: SNK's rival 2D fighter series
+65 Final Fight :: Capcom beat-'em-up set in the same universe
+
+## game_overwatch | medium | universe=game | ref=Overwatch | v=1 | added=2026-11-30
+prompt: Name a video game most like Overwatch.
+hint: Hero shooters, team play, characters — however you see it.
+dims: team hero shooter, unique abilities, objective modes, style
+why: Overwatch is a colourful team hero shooter built around characters with special abilities. Marvel Rivals and Paladins are the same formula; Team Fortress 2 is its class-based ancestor; Valorant and Apex Legends add abilities to shooting; League of Legends shares the hero roles.
+100 Marvel Rivals * :: The same team hero shooter, with Marvel heroes
+100 Paladins :: Hero shooter with abilities and roles
+90 Team Fortress 2 * :: Colourful class-based team shooter
+90 Valorant :: Team shooter of agents with abilities
+80 Apex Legends :: Shooter of legends with abilities
+80 Battleborn :: Team hero shooter
+65 Splatoon :: Colourful team shooter
+65 League of Legends :: Team game of heroes with roles and abilities
+65 Rainbow Six Siege :: Team shooter of operators with gadgets
+65 Destiny :: Shooter with special abilities
+45 Fortnite :: Colourful, cartoonish online shooter
+45 Counter-Strike :: Competitive team shooter built around objectives
+45 Halo :: Blizzard's game is also a first-person shooter
+65 Heroes of the Storm :: Blizzard's other hero game, starring Overwatch characters
+45 Borderlands :: Colourful, cartoonish shooter with character classes
+
+## game_lol | medium | universe=game | ref=League of Legends | v=1 | added=2026-11-30
+prompt: Name a video game most like League of Legends.
+hint: MOBAs, strategy, esports — any connection.
+dims: MOBA, team strategy, esports, developer
+why: League of Legends is a team MOBA of champions pushing lanes. Dota 2 is its great rival; Smite, Heroes of the Storm and the mobile MOBAs share the formula; Warcraft III is where the genre began; Teamfight Tactics and Valorant are from the same studio.
+100 Dota 2 * :: The rival MOBA
+90 Heroes of the Storm :: Blizzard's MOBA, starring its own heroes
+90 Smite :: MOBA played from behind your god's shoulder
+90 Pokémon Unite :: A MOBA starring Pokémon
+90 Mobile Legends :: League-style MOBA built for phones
+90 Arena of Valor :: League-style MOBA built for phones
+80 Warcraft III :: The game whose mods gave birth to the MOBA
+80 Teamfight Tactics :: Same studio and champions
+65 StarCraft :: Top-down strategy and esports
+65 Overwatch :: Team game of heroes and roles
+65 Valorant :: Riot's other esports game
+65 Clash Royale :: Pushing down lanes to destroy enemy towers
+65 Brawl Stars :: Team battles with heroes
+45 World of Warcraft :: Huge online fantasy world with a devoted playerbase
+45 Counter-Strike :: A pillar of competitive esports
+
+## game_halo | medium | universe=game | ref=Halo | v=1 | added=2026-11-30
+prompt: Name a video game most like Halo.
+hint: Shooters, sci-fi, Xbox — whatever you think of first.
+dims: sci-fi first-person shooter, Xbox, multiplayer, developer
+why: Halo is a sci-fi first-person shooter about a supersoldier fighting aliens. Destiny comes from the same studio; Gears of War is Xbox's other blockbuster; Killzone and Crysis share the sci-fi soldier; Doom and Half-Life share the alien shooting.
+100 Destiny * :: Same studio, Bungie — sci-fi shooter
+90 Gears of War :: Xbox's other big sci-fi shooter series
+90 Killzone :: Sci-fi soldier shooter
+90 Crysis :: Sci-fi suited supersoldier shooter
+90 Titanfall :: Sci-fi first-person shooter with supersoldiers
+80 Call of Duty * :: Multiplayer first-person shooter
+80 Doom :: Shooting aliens and demons
+80 Half-Life :: Story-driven sci-fi shooter against aliens
+80 Battlefield :: Big-team multiplayer shooter with vehicles
+65 Metroid :: Armoured hero against aliens
+65 Mass Effect :: Sci-fi soldier saga
+65 Apex Legends :: Sci-fi shooter from veterans of the genre
+45 Starfield :: Sci-fi epic on Xbox
+45 Overwatch :: Team first-person shooter
+45 Bioshock :: Story-driven first-person shooter
+
+## game_skyrim | medium | universe=game | ref=Skyrim | v=1 | added=2026-11-30
+prompt: Name a video game most like Skyrim.
+hint: Open worlds, dragons, RPGs — choose your angle.
+dims: open-world fantasy RPG, exploration, developer and series, dragons
+why: Skyrim is an open-world fantasy RPG of exploration, dungeons and dragons. Oblivion and Morrowind are earlier Elder Scrolls games; The Witcher 3 and Dragon's Dogma share the open fantasy RPG; Fallout shares the developer and freedom; Elden Ring shares the open exploration.
+100 The Elder Scrolls IV: Oblivion * :: The previous Elder Scrolls game
+90 The Elder Scrolls III: Morrowind :: Earlier Elder Scrolls game
+90 The Elder Scrolls Online :: Elder Scrolls online
+90 The Witcher 3 * :: Open-world fantasy RPG
+90 Dragon's Dogma :: Open-world fantasy RPG
+80 Fallout :: Same developer and the same freedom to explore
+80 Elden Ring :: Open-world fantasy exploration
+80 Dragon Age :: Sprawling fantasy RPG with dragons
+80 Kingdom Come: Deliverance :: Medieval open-world RPG
+80 Avowed :: First-person fantasy RPG
+80 Baldur's Gate 3 :: Huge fantasy RPG of choices and quests
+65 Breath of the Wild :: Open-world fantasy adventure
+65 World of Warcraft :: Vast fantasy world to explore
+65 Starfield :: Same studio and the same go-anywhere design, in space
+65 Dark Souls :: Fantasy action RPG
+45 Assassin's Creed :: Open-world adventure (Valhalla even has Vikings)
+45 Minecraft :: Exploring an endless world at your own pace
+
+## game_dark_souls | hard | universe=game | ref=Dark Souls | v=1 | added=2026-11-30
+prompt: Name a video game most like Dark Souls.
+hint: Hard games, dark fantasy, bosses — however you read it.
+dims: punishing combat, dark fantasy, developer, interconnected world
+why: Dark Souls is a punishing dark-fantasy action RPG. Elden Ring, Bloodborne, Sekiro and Demon's Souls share its developer; Lies of P and Nioh are "Soulslikes"; Hollow Knight shares the difficulty in 2D.
+100 Elden Ring * :: Same studio's open-world Souls game
+100 Demon's Souls :: The Souls series' forerunner
+90 Bloodborne * :: Same studio's gothic action RPG
+90 Sekiro :: Same studio's punishing action game
+90 Lies of P :: Soulslike: brutal combat, bonfire-style checkpoints and grim bosses
+90 Nioh :: Soulslike: brutal combat and samurai-era demons
+90 Lords of the Fallen :: Soulslike dark-fantasy action RPG
+80 Hollow Knight :: Punishing, mysterious 2D Soulslike
+80 Salt and Sanctuary :: Dark Souls reimagined in 2D
+80 Black Myth: Wukong :: Punishing action RPG
+80 Code Vein :: Soulslike with an anime style
+80 Remnant: From the Ashes :: Soulslike combat with guns
+65 Monster Hunter :: Big, punishing boss fights
+65 Skyrim :: Dark fantasy RPG
+65 Cuphead :: Punishing boss fights
+45 Celeste :: Famously hard game built on dying and retrying
+45 The Witcher 3 :: Dark fantasy RPG
+
+## game_fifa | easy | universe=game | ref=FIFA | v=1 | added=2026-11-30
+prompt: Name a video game most like FIFA.
+hint: Football, sports games, EA — any connection.
+dims: football simulation, sports games, annual series, developer
+why: FIFA is the leading football simulation. eFootball is its great rival; Football Manager covers the managing side; Madden and NBA 2K are other sports sims; Rocket League and Mario Strikers are football games with a twist.
+100 eFootball * :: The rival football simulation
+90 Football Manager :: Football from the manager's chair
+80 Madden NFL * :: EA's annual American football simulation
+80 NBA 2K :: Annual basketball simulation
+80 NHL :: EA's ice hockey simulation
+80 MLB The Show :: Annual sports simulation, for baseball
+80 Rocket League :: Football with cars
+80 Mario Strikers :: Football as an arcade game, with Nintendo characters
+65 Inazuma Eleven :: Football adventure RPG
+65 Wii Sports :: Video game version of real sports
+45 Fortnite :: Social game played by many
+45 Call of Duty :: Annual blockbuster series
+45 Tony Hawk's Pro Skater :: Hugely popular sports video game franchise
+45 Gran Turismo :: Realistic sports simulation, for motor racing
+45 Mario Tennis :: Nintendo's take on a real sport
+
+## game_wii_sports | easy | universe=game | ref=Wii Sports | v=1 | added=2026-11-30
+prompt: Name a video game most like Wii Sports.
+hint: Motion controls, family games, sports — what fits for you.
+dims: motion-controlled sports, family party game, Nintendo
+why: Wii Sports is a motion-controlled sports collection for the whole family. Wii Sports Resort and Switch Sports are its sequels; Kinect Sports copies the idea; Wii Fit and Ring Fit share the active play; Mario Tennis and Mario Golf share the friendly sports.
+100 Wii Sports Resort * :: Direct sequel with more motion sports
+100 Nintendo Switch Sports :: The modern successor
+90 Kinect Sports :: Motion-controlled sports collection
+80 Wii Fit :: Active motion game
+80 Wii Play :: Wii minigame collection bundled with the console
+80 Mario & Sonic at the Olympic Games :: Motion-controlled sports collection
+80 Mario Tennis :: Friendly sports game
+80 Mario Golf :: Friendly sports game
+65 Ring Fit Adventure :: Active motion game
+65 Just Dance :: Motion family game
+65 Arms :: Motion-controlled boxing, like Wii Sports boxing
+65 Mario Party * :: Family party game
+45 Beat Saber :: Swing-your-arms motion game
+45 FIFA :: Video game version of a real sport
+45 Nintendogs :: Casual Nintendo hit that brought new players into gaming
+
+## game_portal | hard | universe=game | ref=Portal | v=1 | added=2026-11-30
+prompt: Name a video game most like Portal.
+hint: Puzzles, physics, first-person, dark humour — whatever stands out.
+dims: first-person puzzle, physics and space bending, dark humour, developer
+why: Portal is a first-person physics puzzler with dark humour. The Talos Principle and Q.U.B.E. share first-person puzzle chambers; Superliminal and Viewfinder share the mind-bending space; Half-Life shares the studio; The Stanley Parable shares the narrator humour.
+100 The Talos Principle * :: First-person puzzle chambers with a philosophical voice
+90 Q.U.B.E. :: First-person puzzle chambers
+90 Superliminal :: First-person mind-bending puzzles
+90 Viewfinder :: First-person mind-bending puzzles
+80 Antichamber :: First-person mind-bending puzzles
+80 Half-Life * :: Same studio and world
+80 The Stanley Parable :: Dark, funny narrator
+80 Manifold Garden :: First-person puzzles in an impossible, looping space
+65 The Witness :: First-person puzzle game
+65 Braid :: Puzzles that bend the rules of time
+65 Baba Is You :: Puzzles that bend the rules of the game itself
+65 It Takes Two :: Co-op puzzle adventure, like Portal 2's co-op
+45 Bioshock :: First-person game with a voice guiding you through a sinister facility
+45 Tetris :: Pure spatial puzzle-solving, in falling-block form
+65 Myst :: First-person puzzle-exploration classic
+
+## game_smash | easy | universe=game | ref=Super Smash Bros. | v=1 | added=2026-11-30
+prompt: Name a video game most like Super Smash Bros.
+hint: Brawlers, crossovers, party fights — your choice.
+dims: platform fighter, crossover characters, party game
+why: Super Smash Bros. is a crossover platform fighter. Brawlhalla, MultiVersus and Rivals of Aether are the same formula; PlayStation All-Stars and Nickelodeon All-Star Brawl copy its crossovers; Street Fighter and Tekken share the fights; Mario Kart shares the cast.
+100 Brawlhalla * :: The same platform fighter formula
+100 MultiVersus :: Crossover platform fighter
+90 PlayStation All-Stars Battle Royale :: Crossover platform fighter
+90 Nickelodeon All-Star Brawl :: Crossover platform fighter
+90 Rivals of Aether :: Platform fighter where you knock opponents off the stage
+80 Marvel vs. Capcom :: Crossover fighter of famous characters
+65 Street Fighter * :: Fighting game (and Ryu fights in Smash)
+65 Tekken :: Fighting game (and Kazuya fights in Smash)
+65 Mortal Kombat :: One-on-one fighting game rather than a party brawler
+65 Mario Kart * :: Nintendo cast in party competition
+65 Mario Party :: Nintendo party game
+65 Gang Beasts :: Silly party brawler
+65 TowerFall :: Party arena fights
+45 Kirby :: From the same creator, Masahiro Sakurai
+45 Fall Guys :: Chaotic multiplayer party game

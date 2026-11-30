@@ -123,3 +123,25 @@ Pelota
 Tug of war
 Strongman
 Fistball
+# 2026-11-30 expansion
+Canadian football ; cfl
+Flag football
+Bodyboarding ; boogie boarding
+Stand-up paddleboarding ; paddleboarding ; sup
+Skittles ; ninepins
+Horseshoes
+Trampolining ; trampoline
+Dancesport ; ballroom dancing
+IndyCar ; indy 500 ; indianapolis 500
+Karting ; go-karting ; go karting
+Rallying ; rally ; rally racing
+MotoGP ; motorcycle racing
+Checkers ; draughts
+Go ; baduk ; weiqi
+Shogi ; japanese chess
+Backgammon
+Poker
+Bridge ; contract bridge
+Chess boxing ; chessboxing
+Roller skating ; artistic roller skating
+Sambo

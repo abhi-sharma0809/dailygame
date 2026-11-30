@@ -174,3 +174,342 @@ why: Gandalf is a wise, bearded wizard mentor guiding a young hero. Dumbledore a
 45 Aragorn :: Lord of the Rings hero
 45 Hagrid :: Gentle mentor at a magic school
 30 Sauron :: Same world
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## char_superman | easy | universe=character | ref=Superman | v=1 | added=2026-11-30
+prompt: Name a character most like Superman.
+hint: Superheroes, aliens, powers — whatever you'd say first.
+dims: superpowers, alien origin, heroic ideals, publisher
+why: Superman is the near-invincible alien hero raised to protect humanity. Supergirl is his Kryptonian cousin; Shazam, Homelander and Omni-Man are the same flying strongman (good or evil); Captain America shares the ideals; Goku shares the alien-raised-on-Earth origin.
+100 Supergirl :: His Kryptonian cousin, with the same powers
+90 Shazam :: The other flying, invincible DC strongman in a red-and-gold suit
+90 Homelander :: A dark parody of Superman
+90 Omni-Man :: An alien Superman figure with a dark secret
+90 Captain America * :: The same wholesome, all-American ideals
+80 Martian Manhunter :: Alien hero raised among humans
+80 Wonder Woman :: DC's other near-godlike hero
+80 Thor :: A near-godlike hero
+80 Captain Marvel :: A cosmic-powered flying hero
+80 Goku :: Alien raised on Earth with incredible strength
+80 Mr. Incredible :: Super-strong hero with a secret identity
+65 Batman * :: DC's other icon, and his Justice League partner
+65 Invincible :: A hero modelled on Superman
+65 Saitama :: Invincible hero who wins with a single punch
+65 Hercules :: Demigod of near-limitless strength, as famous for heroics as Superman
+45 Spider-Man :: Hero with a mild-mannered press job
+45 Lex Luthor :: His archnemesis — the other half of every Superman story
+
+## char_scooby | easy | universe=character | ref=Scooby-Doo | v=1 | added=2026-11-30
+prompt: Name a character most like Scooby-Doo.
+hint: Cartoon dogs, cowards, mysteries — any angle.
+dims: cartoon dog, cowardice and appetite, mysteries, creators
+why: Scooby-Doo is the cowardly, snack-loving cartoon Great Dane who solves mysteries. Courage is the other cowardly dog facing spooky threats; Astro is the same studio's talking Great Dane; Shaggy shares his personality; Snoopy and Goofy share the cartoon-dog stardom.
+100 Courage :: Cowardly cartoon dog facing spooky monsters
+90 Shaggy * :: His best friend: cowardly, hungry and always running away
+90 Astro :: Hanna-Barbera's other talking Great Dane, designed by the same artist
+90 Scrappy-Doo :: His feisty nephew and cartoon sidekick
+80 Snoopy * :: Iconic cartoon dog
+80 Goofy :: Iconic cartoon dog
+80 Pluto :: Iconic cartoon dog
+80 Muttley :: Hanna-Barbera dog with a signature laugh
+80 Clifford :: Giant cartoon dog
+65 Gromit :: A dog who solves mysteries with his human
+65 Snowy :: A dog sidekick on mystery adventures
+65 Brian Griffin :: Talking cartoon dog
+65 Dug :: Talking dog, easily distracted
+65 Bluey :: A beloved cartoon dog with a family of fans
+65 Odie :: A goofy, lovable cartoon dog
+45 Lassie :: Famous screen dog who helps solve problems
+45 Garfield :: Food-obsessed cartoon pet
+
+## char_mickey | easy | universe=character | ref=Mickey Mouse | v=1 | added=2026-11-30
+prompt: Name a character most like Mickey Mouse.
+hint: Mascots, cartoons, Disney — choose your angle.
+dims: cartoon mascot, Disney, classic animation, mouse
+why: Mickey is Disney's cheerful cartoon mascot. Bugs Bunny is the rival studio's equivalent; Minnie and Donald are his Disney gang; Oswald was Disney's mascot before him; Jerry and Mighty Mouse are fellow cartoon mice.
+100 Bugs Bunny * :: The rival studio's iconic cartoon mascot
+90 Minnie Mouse :: His partner, from the same cartoons
+90 Donald Duck * :: His Disney sidekick
+90 Oswald the Lucky Rabbit :: Walt Disney's mascot before Mickey
+80 Goofy :: His Disney pal
+80 Felix the Cat :: Classic cartoon star of the same era
+80 Jerry :: Classic cartoon mouse
+80 Mighty Mouse :: Classic cartoon mouse
+80 Pikachu :: A cute character who became a global brand mascot
+80 Hello Kitty :: A cute character who became a global brand mascot
+65 Pluto :: His pet dog, from the same cartoons
+65 Kermit the Frog :: Cheerful, high-voiced mascot of a beloved entertainment brand (and now Disney-owned)
+65 Stuart Little :: A famous, plucky little mouse hero
+65 Speedy Gonzales :: Classic cartoon mouse hero
+65 Daffy Duck :: Classic cartoon star
+65 Porky Pig :: Classic cartoon star
+65 Mario :: The video game world's cheerful, gloved mascot
+45 SpongeBob SquarePants :: Upbeat cartoon star who fronts a whole studio
+
+## char_pikachu | easy | universe=character | ref=Pikachu | v=1 | added=2026-11-30
+prompt: Name a character most like Pikachu.
+hint: Pokémon, mascots, cute creatures — your call.
+dims: Pokémon, cute mascot, electric powers
+why: Pikachu is the cute electric Pokémon mascot. Raichu and Pichu are its evolutions; Eevee is the other mascot Pokémon; other starters share the role; Kirby, Stitch and Totoro are fellow cute creature icons.
+100 Raichu * :: Its evolved form
+100 Pichu :: Its baby form
+90 Eevee :: The other mascot Pokémon
+80 Jigglypuff :: A round, cute Pokémon from the same first generation
+80 Meowth :: Talking Pokémon from the anime
+80 Charmander :: A first-generation starter Pokémon
+80 Squirtle :: A first-generation starter Pokémon
+80 Bulbasaur :: A first-generation starter Pokémon
+65 Kirby :: Cute Nintendo creature
+65 Stitch :: A small, cute, mischievous creature with big ears
+65 Totoro :: A cute, round creature who became a studio mascot
+65 Sonic :: A video game mascot on every kid's lunchbox
+65 Mario :: Nintendo's other face of the company
+65 Hello Kitty :: A cute Japanese character turned global merchandise icon
+65 Mickey Mouse :: The company mascot of a rival entertainment empire
+65 Agumon :: Digimon partner creature
+45 Ash Ketchum :: Its trainer and best friend in the anime
+45 Grogu :: A small, cute creature that sold mountains of merchandise
+
+## char_bond | easy | universe=character | ref=James Bond | v=1 | added=2026-11-30
+prompt: Name a character most like James Bond.
+hint: Spies, action heroes, gadgets — whatever fits.
+dims: spy, suave hero, gadgets, British
+why: James Bond is the suave British super-spy. Ethan Hunt and Jason Bourne are the other great movie spies; Harry Hart and Johnny English are British spies straight or spoofed; Austin Powers parodies him; Black Widow is a super-spy too.
+100 Ethan Hunt * :: Super-spy on impossible missions
+90 Jason Bourne * :: Rogue super-spy, grittier and gadget-free
+90 Harry Hart :: Suave British gentleman spy
+90 Jack Ryan :: CIA hero of a long-running spy-thriller franchise
+80 Austin Powers :: A parody of him
+80 Johnny English :: A comedy British spy
+80 Black Widow :: Highly trained super-spy and assassin
+80 Sterling Archer :: A cartoon parody of him
+80 Jack Bauer :: Agent racing to stop terrorist plots
+65 Nick Fury :: Eyepatched spymaster running a secret agency
+65 Indiana Jones :: Suave action hero
+65 John Wick :: Unstoppable action hero
+65 Lara Croft :: British action hero
+65 Solid Snake :: Video game super-spy sneaking through enemy bases
+45 Batman :: Hero whose gadgets come from his own "Q" (Lucius Fox)
+45 Inspector Gadget :: Cartoon secret agent made entirely of gadgets
+45 Agent 47 :: Suave, suited assassin travelling the globe
+45 Sherlock Holmes :: The other great British fictional hero
+
+## char_wonder_woman | easy | universe=character | ref=Wonder Woman | v=1 | added=2026-11-30
+prompt: Name a character most like Wonder Woman.
+hint: Superheroes, warriors, mythology — you decide.
+dims: superhero, warrior woman, mythological origin, publisher
+why: Wonder Woman is the Amazon warrior princess of DC Comics. Captain Marvel and Supergirl are fellow flagship superheroines; Xena is the other warrior princess; Thor and Hercules share the mythic origins.
+100 Captain Marvel * :: Marvel's flagship super-strong flying heroine
+90 Supergirl :: Fellow flagship DC superheroine
+90 Xena :: Warrior princess of myth
+90 Thor :: Warrior from a mythic realm
+80 She-Hulk :: Super-strong comic-book heroine
+80 Storm :: One of comics' most iconic powerful heroines
+80 Black Widow :: The Avengers' founding heroine, as Wonder Woman is the Justice League's
+80 Superman * :: DC's other Justice League icon
+80 Hercules :: Demigod hero of Greek myth
+65 Batgirl :: Fellow DC superheroine
+65 Achilles :: A demigod warrior of Greek myth
+65 Mulan :: A woman who fights in a war as a warrior
+65 Brienne of Tarth :: Honour-bound warrior woman who fights in armour
+65 Buffy Summers :: Heroine who fights evil
+65 Shazam :: Hero powered by Greek gods, like her
+45 Katniss Everdeen :: Heroine who fights for her people
+
+## char_hulk | easy | universe=character | ref=Hulk | v=1 | added=2026-11-30
+prompt: Name a character most like the Hulk.
+hint: Strength, rage, monsters — whatever stands out.
+dims: monstrous strength, rage, transformation, publisher
+why: The Hulk is Bruce Banner's rage-fuelled monstrous alter ego. The Thing is Marvel's other monstrous strongman; She-Hulk is his cousin; Mr. Hyde and Frankenstein's monster are the classic monsters that inspired him; Shrek shares the green giant look.
+100 The Thing * :: Marvel's other monstrous, super-strong hero
+90 She-Hulk :: His cousin, with the same powers
+90 Abomination :: A monstrous version of him
+90 Mr. Hyde :: The monstrous alter ego that inspired him
+80 Frankenstein's monster :: Misunderstood monster that inspired him
+80 Juggernaut :: Unstoppable Marvel strongman
+65 Shrek * :: Green, angry giant with a soft heart
+65 Wolverine :: Hero driven by uncontrollable rage
+65 Superman :: Hero with near-limitless strength
+65 Thor :: Fellow founding Avenger and powerhouse
+65 Bane :: Villain who becomes a hulking brute
+65 Venom :: Monstrous alter ego
+65 Kratos :: Warrior defined by unstoppable rage
+65 Drax :: Brutish, literal-minded Marvel strongman
+45 Groot :: A gentle giant who smashes when needed
+45 Mr. Incredible :: Super-strong hero who smashes through walls
+
+## char_joker | medium | universe=character | ref=Joker | v=1 | added=2026-11-30
+prompt: Name a character most like the Joker.
+hint: Villains, chaos, clowns — trust your instinct.
+dims: unhinged villain, archnemesis, clown, Batman rogues
+why: The Joker is Batman's cackling, chaotic archnemesis. The Green Goblin plays the same role for Spider-Man; Harley Quinn and the Riddler share Gotham; Pennywise shares the evil clown; Loki shares the chaos.
+100 Green Goblin * :: The cackling, unhinged archenemy of a hero
+90 Harley Quinn * :: His partner in crime
+90 The Riddler :: Taunting Batman villain
+90 Pennywise :: A grinning killer clown
+80 Two-Face :: Fellow Batman villain with a split, chaotic mind
+80 The Penguin :: Fellow theatrical Batman villain
+80 Lex Luthor :: DC's other great archnemesis
+80 Loki :: Agent of chaos and trickster
+65 Deadpool :: Manic, unhinged humour
+65 Hannibal Lecter :: Iconic, unsettlingly charming psychopath
+65 Freddy Krueger :: Wisecracking villain who enjoys tormenting his victims
+65 Mad Hatter :: Unhinged, giggling madman (and a Batman villain too)
+45 Voldemort :: A franchise's defining villain
+30 Darth Vader :: Pop culture's other most famous villain
+65 Chucky :: Grinning, cackling killer who treats murder as a joke
+65 Beetlejuice :: Chaotic, cackling trickster who loves causing mayhem
+
+## char_yoda | easy | universe=character | ref=Yoda | v=1 | added=2026-11-30
+prompt: Name a character most like Yoda.
+hint: Mentors, wise masters, Star Wars — anything goes.
+dims: wise mentor, small and ancient, Star Wars
+why: Yoda is the tiny, ancient, wise Jedi master. Grogu is his species; Master Oogway and Mr. Miyagi are the same tiny wise master; Obi-Wan, Gandalf and Dumbledore are wise mentors.
+100 Grogu * :: The same species: "Baby Yoda"
+90 Master Oogway :: Tiny, ancient, wise martial-arts master
+90 Mr. Miyagi :: Small, wise martial-arts mentor
+90 Obi-Wan Kenobi * :: Fellow Jedi Master and mentor
+90 Gandalf :: Wise wizard mentor
+90 Albus Dumbledore :: Wise wizard mentor
+80 Master Splinter :: Wise martial-arts master
+80 Merlin :: Wise wizard mentor
+80 Rafiki :: Wise mystic mentor
+65 Professor X :: Wise mentor who trains young heroes in their powers
+65 Luke Skywalker :: The Jedi he trained
+65 Morpheus :: Mentor who trains the chosen one
+45 Gollum :: Small, with unusual speech
+45 Dobby :: Small, with unusual speech
+45 Palpatine :: Ancient Force master
+30 Fozzie Bear :: Performed by Frank Oz, Yoda's puppeteer
+
+## char_jack_sparrow | easy | universe=character | ref=Captain Jack Sparrow | v=1 | added=2026-11-30
+prompt: Name a character most like Jack Sparrow.
+hint: Pirates, rogues, charm — however you see it.
+dims: pirate, lovable rogue, eccentric charm, actor
+why: Jack Sparrow is the eccentric, roguish pirate captain. Barbossa is his rival captain; Long John Silver and Captain Hook are the classic pirates; Han Solo and Flynn Rider share the lovable-rogue charm; Willy Wonka shares the eccentric Johnny Depp energy.
+100 Hector Barbossa :: His scheming rival pirate captain
+90 Long John Silver :: Classic charming, untrustworthy pirate
+90 Han Solo * :: Lovable, self-serving rogue with his own ship
+80 Captain Hook * :: Classic pirate captain
+80 Blackbeard :: Real-life pirate captain — and a Pirates of the Caribbean villain
+80 Will Turner :: His swashbuckling partner in the same films
+80 Flynn Rider :: Charming, cocky thief with a heart of gold
+80 Star-Lord :: Lovable rogue captain of a scrappy crew
+65 Monkey D. Luffy :: Carefree pirate captain chasing treasure
+65 Willy Wonka :: Eccentric Johnny Depp role
+65 Mad Hatter :: Eccentric Johnny Depp role
+65 Deadpool :: Chaotic, charming rogue
+65 Aladdin :: Charming street rat
+65 Indiana Jones :: Charming treasure-hunting adventurer
+65 Puss in Boots :: Swashbuckling charmer with a sword
+65 Zorro :: Dashing, sword-fighting swashbuckler
+45 Loki :: Charming trickster you can never trust
+
+## char_pooh | easy | universe=character | ref=Winnie the Pooh | v=1 | added=2026-11-30
+prompt: Name a character most like Winnie the Pooh.
+hint: Bears, children's books, gentle friends — whatever you think.
+dims: gentle bear, classic children's books, friends, food
+why: Pooh is the gentle, honey-loving bear of classic children's stories. Paddington is the other gentle British storybook bear; Baloo and Yogi share the food-loving bear; Piglet, Tigger and Eeyore are his friends.
+100 Paddington Bear * :: Gentle British storybook bear obsessed with a food
+90 Piglet :: His best friend from the Hundred Acre Wood
+90 Tigger :: His bouncy friend from the Hundred Acre Wood
+90 Eeyore :: His gloomy friend from the Hundred Acre Wood
+90 Baloo :: Easygoing, food-loving bear
+90 Yogi Bear :: Food-loving cartoon bear
+80 Corduroy :: A gentle teddy bear from a classic picture book
+65 Fozzie Bear :: Lovable, good-natured bear
+65 Christopher Robin :: His human best friend
+65 Peter Rabbit :: Classic children's book character
+65 Patrick Star :: Lovable, simple friend
+65 Totoro :: Gentle, round creature
+45 Garfield :: Lazy character whose life revolves around one food
+80 Rupert Bear :: Classic British storybook bear
+45 SpongeBob SquarePants :: Sweet, simple, endlessly optimistic friend
+
+## char_voldemort | easy | universe=character | ref=Voldemort | v=1 | added=2026-11-30
+prompt: Name a character most like Voldemort.
+hint: Dark lords, villains, wizards — your interpretation.
+dims: dark lord, villain, magic, immortality
+why: Voldemort is the dark wizard seeking power and immortality. Sauron is the other dark lord who survives through a hidden object; Grindelwald is the earlier dark wizard; Palpatine and Darth Vader are dark lords.
+100 Sauron * :: Dark lord whose life is bound to an object
+90 Darth Vader * :: Masked dark lord who fell from the light
+90 Palpatine :: Dark lord who cheats death to return
+90 Gellert Grindelwald :: The earlier dark wizard
+80 Thanos :: Villain seeking power
+80 Saruman :: Dark wizard hungry for power
+80 The Night King :: Cold, deathly dark lord leading an army
+65 Maleficent :: Powerful dark sorceress
+65 Dracula :: Pale, ageless villain who cheats death
+65 Doctor Doom :: Masked sorcerer-tyrant seeking ultimate power
+65 Lex Luthor :: Brilliant villain obsessed with defeating one hero
+65 Scar :: Villain who murders his way towards power
+65 Jafar :: Power-hungry sorcerer who wants to rule
+65 Kylo Ren :: Dark heir of a fallen family
+45 Joker :: Archnemesis obsessed with one hero
+45 Draco Malfoy :: His young Slytherin follower
+45 Gollum :: Obsessed with an object
+
+## char_wednesday | medium | universe=character | ref=Wednesday Addams | v=1 | added=2026-11-30
+prompt: Name a character most like Wednesday Addams.
+hint: Goth, deadpan, spooky — anything fits.
+dims: goth, deadpan wit, spooky, young heroine
+why: Wednesday is the deadpan, gothic daughter of the Addams Family. Lydia Deetz is the other goth teen; Morticia is her mother; Daria shares the deadpan; Coraline and Raven share the dark young heroine.
+100 Lydia Deetz * :: Deadpan goth teen
+90 Morticia Addams :: Her gothic, deadpan mother
+90 Daria :: Deadpan teen who sees through everyone
+80 Coraline :: Dark young heroine
+80 Raven :: Deadpan, dark-haired goth heroine
+80 Sabrina Spellman :: Spooky teen witch
+65 Elphaba :: Misunderstood outsider at a magic school
+65 Matilda :: Brilliant, unflinching girl who outwits adults
+65 Eleven :: Odd, intense girl with strange powers
+65 Edward Scissorhands :: Tim Burton's gothic outsider
+65 Jack Skellington :: Tim Burton's gothic hero
+45 Maleficent :: Dark, dramatic figure in black
+45 Hermione Granger :: Sharp, fearless schoolgirl
+80 Gomez Addams :: Her father, from the same gothic family
+80 Pugsley Addams :: Her brother and favourite victim
+45 Lisa Simpson :: Clever, serious girl at odds with everyone around her
+
+## char_grinch | easy | universe=character | ref=Grinch | v=1 | added=2026-11-30
+prompt: Name a character most like the Grinch.
+hint: Grumps, Christmas, villains — trust your gut.
+dims: grump, Christmas, redemption, green
+why: The Grinch is the grumpy hater of Christmas whose heart grows. Ebenezer Scrooge is the original Christmas grump; Oscar the Grouch shares the grumpiness; Jack Skellington and Krampus share the Christmas theft and menace; Shrek shares the green grump.
+100 Ebenezer Scrooge * :: The original Christmas-hating grump who has a change of heart
+90 Oscar the Grouch :: Green, permanently grumpy recluse
+80 Squidward :: Grump who hates his cheerful neighbours
+80 Jack Skellington :: Tries to take over Christmas
+80 Krampus :: Christmas's other menace
+80 Shrek * :: Green grump hermit who softens
+80 Carl Fredricksen :: Grumpy old man who softens
+80 Gru :: Villain turned softie
+65 Mr. Burns :: Miserly grump who sneers at everyone's happiness
+65 Grumpy :: A grump with a hidden soft side
+45 Eeyore :: Gloomy, joyless outlook
+45 Santa Claus :: The man he tries to beat
+80 Scrooge McDuck :: Tight-fisted, grumpy Disney duck named after Scrooge
+65 Gollum :: Bitter, green recluse living alone in a cave
+65 Beast :: Cranky recluse whose heart is softened
+
+## char_peter_pan | medium | universe=character | ref=Peter Pan | v=1 | added=2026-11-30
+prompt: Name a character most like Peter Pan.
+hint: Boys who never grow up, fairy tales — whichever you like.
+dims: boy who never grows up, fantasy world, adventure
+why: Peter Pan is the boy who won't grow up and leads the Lost Boys in Neverland. Max rules the Wild Things in a fantasy land; Mowgli is a wild boy; Wendy and Tinker Bell share his story; Bart Simpson never ages either.
+100 Max (Where the Wild Things Are) :: A boy who rules a wild fantasy land, wanting to stay a child
+90 Mowgli :: Wild boy living free in nature
+90 Wendy Darling :: From his story
+90 Tinker Bell * :: His fairy companion
+80 Robin Hood :: Leader of a merry band
+65 Captain Hook :: His enemy from the same story
+65 Pinocchio :: A boy in a fantasy tale
+65 Aladdin :: Adventurer who flies
+65 Christopher Robin :: A boy in a fantasy world
+65 Tarzan :: Wild boy raised outside society
+65 Alice :: A child in a fantasy world
+65 Dorothy Gale :: A child in a fantasy world
+65 Bart Simpson :: Mischievous boy who never ages
+45 Hiccup :: Flying boy hero
+45 Harry Potter :: Flying boy hero

@@ -12,6 +12,9 @@ for (const u of Object.values(ATLAS.universes)) console.log(`  universe ${u.id.p
 const byCat: Record<string, Record<string, number>> = {};
 for (const q of ATLAS.questions) { byCat[q.category] ??= {}; byCat[q.category][q.difficulty] = (byCat[q.category][q.difficulty] ?? 0) + 1; }
 for (const [c, d] of Object.entries(byCat)) console.log(`  ${c.padEnd(11)} ${JSON.stringify(d)}`);
+const byAdded: Record<string, { questions: number; ranked: number }> = {};
+for (const q of ATLAS.questions) { const k = q.added || 'original'; byAdded[k] ??= { questions: 0, ranked: 0 }; byAdded[k].questions++; byAdded[k].ranked += q.board.length; }
+for (const [k, v] of Object.entries(byAdded)) console.log(`  batch ${k.padEnd(10)} ${v.questions} questions · ${v.ranked} ranked answers`);
 console.log('');
 for (const i of issues) {
   if (i.severity === 'info' && !verbose) continue;

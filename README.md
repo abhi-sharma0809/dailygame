@@ -39,8 +39,8 @@ All content lives in plain text so editors can review diffs. The game, the valid
 
 | Files | What they hold |
 | --- | --- |
-| `src/data/atlas/universes/*.txt` | Every **valid** answer per kind (animal, tv, movie, country, city, food, game, sport, person, character, object), with aliases and tags. About 2,200 answers. Valid answers that aren't ranked are what make "Unranked Connection" possible instead of a rejection. |
-| `src/data/atlas/boards/*.txt` | One file per category: **101 questions, 1,300+ ranked answers**. Each question has a prompt, a player-facing interpretation, its similarity dimensions, a board rationale, review notes, optional exclusions (other foxes don't count for "fox") and accepted tags (drinks only for coffee). Every ranked answer has a tier, a written reason, and an optional `*` marking it as an "obvious first thought". |
+| `src/data/atlas/universes/*.txt` | Every **valid** answer per kind (animal, tv, movie, country, city, food, game, sport, person, character, object), with aliases and tags. About 3,200 answers. Valid answers that aren't ranked are what make "Unranked Connection" possible instead of a rejection. |
+| `src/data/atlas/boards/*.txt` | One file per category: **251 questions, 3,700+ ranked answers** (the original 101, plus 150 added on 2026-11-30). Each question has a prompt, a player-facing interpretation, its similarity dimensions, a board rationale, review notes, optional exclusions (other foxes don't count for "fox") and accepted tags (drinks only for coffee). Every ranked answer has a tier, a written reason, and an optional `*` marking it as an "obvious first thought". |
 
 Example board line:
 
@@ -51,6 +51,8 @@ Example board line:
 ```
 
 Scores are always read from the stored board, and boards never change mid-session (each question carries a `v=` version that the editor bumps on save).
+
+New questions carry `added=YYYY-MM-DD` in their header and join the daily rotation on that date. Every distinct `added=` date starts a new selection era: days before it are drawn exactly as before (so past Daily Quests, the Archives and any quest in progress never change), and from that date each category serves its unseen questions first, then the rest, oldest-seen first. To add more questions later, append them with a new `added=` date that's at least tomorrow.
 
 ### Board editor (development only)
 
@@ -73,8 +75,8 @@ If what you typed is exactly something from another category (*Iran*, *Ramen*), 
 
 | Command | What it checks |
 | --- | --- |
-| `npm test` | 55 tests: every tier, aliases, misspellings, cross-category rejection, accept tags, the editor round-trip, session timing/late locks/passes, daily determinism and category rotation, persistence (including migrating KINSHIP-era saves), streaks, achievements, share text. Also the flight engine: the ship never moves backwards, lands exactly on the score, chains answers that arrive mid-flight, and stronger tiers accelerate harder. Connection threads get longer, thinner, slower and dimmer as tiers weaken |
-| `npm run validate` | Duplicate questions, prompts, references and canonical names; alias collisions; missing prompts, hints, dimensions, rationale and explanations; empty or thin boards; no Perfect Match; contradictory mappings; reference on its own board; ranked-and-excluded entries; boards that reward only fame. Status: **0 errors, 0 warnings.** |
+| `npm test` | 102 tests: every tier, aliases, misspellings, cross-category rejection, accept tags, the editor round-trip, session timing/late locks/passes, daily determinism and category rotation, persistence (including migrating KINSHIP-era saves), streaks, achievements, share text. Also the flight engine: the ship never moves backwards, lands exactly on the score, chains answers that arrive mid-flight, and stronger tiers accelerate harder. Connection threads get longer, thinner, slower and dimmer as tiers weaken. The expansion suite checks the 150 new boards: every ranked answer and alias resolves to the right entity, answers in every tier across all categories, valid-unranked and invalid answers, exclusions, alias collisions, and that pre-expansion Daily Quests are unchanged |
+| `npm run validate` | Duplicate questions, prompts, references and canonical names; alias collisions; missing prompts, hints, dimensions, rationale and explanations; empty or thin boards; no Perfect Match; contradictory mappings; reference on its own board; ranked-and-excluded entries; boards that reward only fame; malformed `added=` dates; thin (under three words) explanations on expansion boards. It also reports counts per `added=` batch. Status: **0 errors, 0 warnings.** |
 | `npm run simulate` | 150 journeys over 10 strategies, typed through the real resolver and session reducer (see below). |
 | `npm run e2e` | Real Chrome (needs `npx vite preview --port 4173` on a fresh build). Plays today's quest as a new player with ranked, invalid-then-corrected, misspelled, passed, timed-out and unranked answers. After every answer it checks the ship came to rest exactly at `scoreToX(total)`. It also covers the one-time intro, leave-and-resume from home, the completed-today home, one attempt per day, the Archives, refresh-resume, that retired routes redirect home, branding, mobile layout and console errors. |
 | `npm run qa` | typecheck + test + validate + simulate |
@@ -83,20 +85,20 @@ Latest simulation results (average out of 700):
 
 | Strategy | Average |
 | --- | --- |
-| Expert | 663 |
-| Obvious answers only | 593 |
-| Bad speller | 580 |
-| Reasonable alternatives | 540 |
-| Casual | 435 |
-| Obscure | 237 |
+| Expert | 658 |
+| Obvious answers only | 629 |
+| Bad speller | 583 |
+| Reasonable alternatives | 537 |
+| Casual | 457 |
+| Obscure | 241 |
 | Misreads the reference | 244 |
-| Times out | 150 |
+| Times out | 154 |
 
 Fairness checks from the same run:
-- All 20,015 valid answers typed as named are accepted (or offered as a choice).
+- All 73,299 valid answers typed as named are accepted (or offered as a choice).
 - 0 of 930 typed answers resolved to an unintended entity.
 - 473 of 473 wrong-category, reference or gibberish attempts were rejected.
-- Obvious first-thought answers average 82 points; 70 of 183 are Perfect Matches.
+- Obvious first-thought answers average 87 points; 194 of 461 are Perfect Matches.
 
 ## Architecture
 
@@ -150,7 +152,7 @@ Development previews: `npm run dev`, then open `/journey?s=350` to fly the world
 
 ## Known limitations
 
-- **Boards are editorial.** They were drafted for this build and are internally consistent (each has stated dimensions and per-answer reasons). They have not yet been checked by independent human reviewers; the editor, reports and unranked-answer log exist for that.
+- **Boards are editorial.** They were drafted for this build (the 150 questions added on 2026-11-30 included) and are internally consistent (each has stated dimensions and per-answer reasons). They have not yet been checked by independent human reviewers; the editor, reports and unranked-answer log exist for that.
 - **Obvious answers score well on some boards.** Where the obvious answer genuinely is the closest relative (zebra/donkey for horse, Chicago/London for New York), it scores 100. The validator flags boards where *every* obvious answer is perfect; currently those are horse and New York.
 - **Unknown answers.** Answers outside a universe file can't be recognized. The player is told so and can report the answer, but it doesn't score.
 - **No server.** There are no accounts or leaderboards yet; progress lives in the browser.

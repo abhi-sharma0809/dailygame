@@ -181,3 +181,128 @@ Watch Dogs 2
 Mafia II ; mafia 2
 L.A. Noire ; la noire
 Just Cause
+# 2026-11-30 expansion
+SimCity ; sim city
+Second Life
+Spore
+inZOI ; inzoi
+House Flipper
+Cities: Skylines ; cities skylines
+RollerCoaster Tycoon ; roller coaster tycoon ; rct
+Two Point Hospital
+Theme Hospital
+Planet Coaster
+Habbo Hotel ; habbo
+BitLife
+Club Penguin
+Rec Room
+Super Mario Maker ; mario maker
+Animal Jam
+Super Mario World
+Super Mario Bros. Wonder ; super mario wonder ; mario wonder
+Super Mario 64 ; mario 64 ; sm64
+Yoshi's Island ; yoshis island
+Super Meat Boy
+Crash Bandicoot
+Rayman
+Mega Man ; megaman
+Donkey Kong Country ; dkc
+Donkey Kong
+Ms. Pac-Man ; ms pacman ; ms pac man
+Galaga
+Space Invaders
+Frogger
+Dig Dug
+Asteroids
+Snake ; snake game
+Centipede
+Q*bert ; qbert
+Bejeweled
+Royal Match
+Toon Blast
+Homescapes
+Gardenscapes
+Subway Surfers
+Fruit Ninja
+Bubble Shooter ; puzzle bobble ; bust-a-move
+Cut the Rope
+Zuma
+Wordle
+2048
+Temple Run
+Tekken
+The King of Fighters ; king of fighters ; kof
+Guilty Gear
+Soulcalibur ; soul calibur
+Dragon Ball FighterZ ; dragon ball fighterz ; dbfz
+Marvel vs. Capcom ; marvel vs capcom ; mvc
+Killer Instinct
+Dead or Alive ; doa
+Injustice ; injustice 2
+Brawlhalla
+Marvel Rivals
+Battleborn
+Heroes of the Storm ; hots
+Smite
+Arena of Valor
+Mobile Legends ; mobile legends: bang bang ; mlbb
+Pokémon Unite ; pokemon unite
+Warcraft III ; warcraft 3 ; warcraft
+Teamfight Tactics ; tft
+Gears of War
+Crysis
+Killzone
+Starfield
+The Elder Scrolls IV: Oblivion ; oblivion
+The Elder Scrolls III: Morrowind ; morrowind
+Dragon Age ; dragon age inquisition
+Dragon's Dogma ; dragons dogma
+Avowed
+Demon's Souls ; demons souls
+Lies of P
+Nioh
+Lords of the Fallen
+Salt and Sanctuary
+Remnant: From the Ashes ; remnant
+Black Myth: Wukong ; black myth wukong ; wukong
+Code Vein
+eFootball ; pes ; pro evolution soccer
+Football Manager
+Madden NFL ; madden
+NBA 2K ; nba2k
+NHL ; ea sports nhl
+MLB The Show
+Mario Strikers ; mario strikers battle league
+Inazuma Eleven
+Wii Fit
+Nintendo Switch Sports ; switch sports
+Wii Sports Resort
+Mario Tennis ; mario tennis aces
+Kinect Sports
+Wii Play
+Mario & Sonic at the Olympic Games ; mario and sonic
+Ring Fit Adventure ; ring fit
+Mario Golf
+Arms
+Beat Saber
+The Talos Principle ; talos principle
+Antichamber
+Superliminal
+Q.U.B.E. ; qube
+The Witness
+Viewfinder
+Baba Is You
+Braid
+Manifold Garden
+The Stanley Parable ; stanley parable
+MultiVersus
+PlayStation All-Stars Battle Royale ; playstation all-stars
+Nickelodeon All-Star Brawl
+Rivals of Aether
+Gang Beasts
+TowerFall
+Bomberman
+Virtua Fighter
+Fatal Fury
+Final Fight
+Myst

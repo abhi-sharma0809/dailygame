@@ -39,7 +39,7 @@ const STRATEGIES: Strategy[] = [
   } },
   { name: 'Alias typer', plan: (q, r) => { const withAlias = q.ranked.filter((x) => x.entity.aliases.length); const t = withAlias.length ? pick(withAlias, r) : pick(q.ranked, r); return { target: t.entity, text: t.entity.aliases.length ? pick(t.entity.aliases, r) : t.entity.name }; } },
   { name: 'Bad speller', plan: (q, r) => { const t = pick(q.ranked.slice(0, 8), r).entity; return { target: t, text: typo(t.name, r) }; } },
-  { name: 'Invalid then corrects', plan: (q, r) => ({ pre: ['asdfgh', 'the thing', q.def.ref], target: pick(q.ranked, r).entity }) },
+  { name: 'Invalid then corrects', plan: (q, r) => ({ pre: ['asdfgh', 'something like that', q.def.ref], target: pick(q.ranked, r).entity }) },
   { name: 'Slow / times out', plan: (q, r) => (r() < 0.5 ? { status: 'timeout' } : r() < 0.3 ? { status: 'skip' } : { target: pick(q.ranked, r).entity }) },
 ];
 

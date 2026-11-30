@@ -83,6 +83,8 @@ export interface QuestionDef {
   exclude: string[];
   /** source notes for editors */
   notes: string;
+  /** date (YYYY-MM-DD) the question joins the daily rotation; '' = in the original bank */
+  added: string;
 }
 
 /* ---------------------------------------------------------------- runtime */

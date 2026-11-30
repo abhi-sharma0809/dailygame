@@ -241,3 +241,346 @@ why: The okapi is the giraffe's only living relative. Other tall browsers of the
 45 Ostrich :: Long-necked, long-legged savanna resident
 30 Horse :: Hoofed animal
 30 Dinosaur ; brachiosaurus ; sauropod :: Long-necked giant
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## animal_elephant | easy | universe=animal | ref=Elephant | v=1 | added=2026-11-30
+prompt: Name an animal most like an elephant.
+hint: Size, looks, family tree or temperament — whatever comes to mind first.
+dims: size and build, family tree, habitat, intelligence and social life
+why: Elephants are giant, thick-skinned, trunked herbivores with deep family bonds. The mammoth was essentially a woolly elephant; rhinos and hippos share the heavyweight, grey-skinned savanna niche; manatees and hyraxes are surprising family-tree cousins.
+notes: Living relatives per the Afrotheria / Paenungulata grouping (elephants, sirenians, hyraxes).
+100 Woolly mammoth ; mammoth * :: An extinct elephant — same trunk, tusks and body plan under a shaggy coat
+90 Mastodon :: Extinct trunked cousin with tusks; only slightly further from today's elephants than the mammoth
+90 Rhinoceros * :: Massive, grey, thick-skinned plant eater sharing the same African and Asian savannas
+90 Hippopotamus * :: Another multi-tonne, thick-skinned African giant
+65 Tapir :: Barrel-bodied forest herbivore with a short, flexible trunk-like snout
+65 Manatee :: One of the elephant's closest living relatives — a slow, grey, gentle giant of the water
+65 Dugong :: The manatee's cousin, sharing the same surprising kinship with elephants
+65 Giraffe :: Fellow towering browser of the African savanna
+45 Rock hyrax :: Rabbit-sized, but among the elephant's closest living relatives
+45 Walrus :: Huge, wrinkled and tusked
+45 Elephant seal :: Named for its trunk-like nose and enormous bulk
+45 Whale :: Giant, long-lived, intelligent and deeply social
+45 Bison :: Herd-living heavyweight grazer
+45 Camel :: Large working animal ridden and loaded across Africa and Asia
+30 Aardvark :: A distant Afrotherian cousin with a long snout
+30 Anteater :: The long, probing snout is the main link
+30 Gorilla :: Gentle, intelligent giant living in family groups
+
+## animal_kangaroo | easy | universe=animal | ref=Kangaroo | v=1 | added=2026-11-30
+prompt: Name an animal most like a kangaroo.
+hint: Hopping, pouches, Australia — any of it counts.
+dims: family tree, hopping, pouch, Australian wildlife
+exclude: Tree kangaroo
+why: Kangaroos are big hopping marsupials. Wallabies and wallaroos are the same animal at a smaller scale; other marsupials share the pouch; rabbits and jerboas share the hop.
+100 Wallaby * :: A smaller kangaroo cousin with the same hop, tail and pouch
+90 Wallaroo :: Midway between a kangaroo and a wallaby — same family, same build
+90 Quokka :: A tiny, cheerful member of the kangaroo family
+80 Koala * :: Fellow Australian marsupial that raises its young in a pouch
+80 Wombat :: Australian marsupial with a pouch, the koala's closest relative
+65 Tasmanian devil :: Fellow Australian marsupial that carries its young in a pouch
+65 Sugar glider :: Pouched Australian marsupial
+65 Opossum :: The Americas' pouched marsupial
+65 Rabbit * :: Long-footed hopping grazer
+65 Hare :: Powerful hind legs built for bounding
+65 Jerboa :: Desert rodent that hops upright on long hind legs and balances with its tail
+65 Kangaroo rat :: Named for hopping on its hind legs like a tiny kangaroo
+45 Emu :: Shares Australia's coat of arms and outback plains
+45 Platypus :: Australia's other iconic oddball mammal
+30 Dingo :: Shares the outback, as the kangaroo's main predator
+30 Deer :: Grazing herbivore of open country
+30 Grasshopper :: A jumping champion
+
+## animal_octopus | medium | universe=animal | ref=Octopus | v=1 | added=2026-11-30
+prompt: Name an animal most like an octopus.
+hint: Arms, brains, camouflage or family tree — your call.
+dims: family tree, body plan, intelligence, camouflage
+why: Octopuses are intelligent, soft-bodied cephalopod molluscs. Squid and cuttlefish share the arms, ink, jet propulsion and colour-changing skin; snails and slugs are distant molluscan kin; jellyfish only share the tentacled look.
+100 Squid * :: Fellow cephalopod — arms, ink, jet propulsion and colour-changing skin
+100 Cuttlefish :: Cephalopod that rivals the octopus for camouflage and intelligence
+90 Nautilus :: A shelled cephalopod — the octopus's ancient cousin
+65 Jellyfish * :: Soft-bodied, boneless and tentacled, though not related
+65 Slug :: A shell-less mollusc, like the octopus
+65 Snail :: Fellow mollusc — the octopus is a snail relative that lost its shell
+65 Starfish :: Many-armed sea invertebrate that can regrow lost arms
+45 Oyster :: A distant mollusc relative
+45 Sea anemone :: Tentacled, soft-bodied creature of the same rock pools
+45 Chameleon :: The land's master of colour-changing camouflage
+45 Crab :: Clever rock-pool invertebrate, and the octopus's favourite prey
+45 Lobster :: Sea-floor invertebrate of the same rocky reefs
+30 Spider :: Eight legs is the link
+30 Eel :: Slips through gaps between reef rocks
+30 Dolphin :: The other famously brainy animal of the sea
+30 Crow :: Problem-solving intelligence on a par with the octopus
+
+## animal_eagle | easy | universe=animal | ref=Eagle | v=1 | added=2026-11-30
+prompt: Name an animal most like an eagle.
+hint: Think birds of prey — or anything else that soars and hunts.
+dims: family tree, hunting style, size, flight
+exclude: Bald eagle, Harpy eagle
+why: Eagles are big, soaring hawks. Hawks and buzzards are the same family and hunt the same way; falcons look and hunt alike but are actually closer to parrots; owls are the night-shift raptor.
+100 Hawk * :: Same family, same hooked beak, talons and soaring hunt — just smaller
+100 Buzzard :: A broad-winged hawk that soars and hunts exactly like a small eagle
+90 Falcon * :: Fast, sharp-taloned raptor, though falcons evolved separately from eagles
+90 Osprey :: A fish-hunting raptor that plunges feet-first, like a sea eagle
+90 Red kite :: Same hawk family; a soaring raptor with a forked tail
+80 Kestrel :: Small falcon that hunts from the air
+80 Vulture :: Old World vultures belong to the eagle's own family and soar the same way
+65 Owl * :: The night-shift bird of prey
+65 Condor :: Enormous soaring bird with a hooked beak
+45 Albatross :: A master of effortless soaring on huge wings
+30 Pelican :: Big-winged fish catcher
+30 Seagull :: Hovers and plunges for fish along the coast
+30 Crow :: A big, bold, dark bird
+30 Parrot :: Hooked beak — and parrots are falcons' closest living relatives
+30 Bat :: The other skilled night-flying hunter
+
+## animal_bee | easy | universe=animal | ref=Bee | v=1 | added=2026-11-30
+prompt: Name an animal most like a bee.
+hint: Stripes, stings, colonies, flowers — anything goes.
+dims: family tree, colony life, pollination, stinging
+why: Bees are flower-feeding descendants of wasps that live in queen-led colonies. Wasps and ants are the same insect order; hoverflies copy the stripes; butterflies share the pollinating job.
+100 Wasp * :: Bees evolved from wasps — same body, flight and sting
+90 Ant :: Same insect order and the same queen-and-worker colony life
+65 Hoverfly :: A fly that mimics a bee's stripes to fool predators
+65 Termite :: Lives in a huge colony built around a queen
+65 Butterfly * :: Fellow flower-visiting pollinator
+45 Moth :: Pollinates flowers too, working the night shift
+45 Hummingbird :: Hovers at flowers to sip nectar
+45 Fly :: Buzzing, flying insect
+45 Mosquito :: Small buzzing insect that pierces skin
+45 Ladybug :: A small, beloved garden insect
+30 Dragonfly :: Quick, flying insect
+30 Beetle :: An insect, and some beetles pollinate too
+30 Firefly :: A small flying insect
+30 Grasshopper :: A common insect of the same meadows
+30 Bat :: Some bats pollinate flowers too
+
+## animal_hippo | medium | universe=animal | ref=Hippopotamus | v=1 | added=2026-11-30
+prompt: Name an animal most like a hippo.
+hint: Bulk, water, temperament or family tree — trust your instinct.
+dims: size and build, semi-aquatic life, family tree, temperament
+exclude: Pygmy hippopotamus
+why: Hippos are enormous, barrel-bodied, semi-aquatic African grazers. Rhinos and elephants share the bulk and range; tapirs live a similar wallowing life; surprisingly, whales and dolphins are the hippo's closest living relatives.
+notes: Whippomorpha: hippos and cetaceans are sister groups.
+100 Rhinoceros * :: Huge, short-legged, thick-skinned African grazer
+90 Elephant * :: Fellow thick-skinned African giant that loves to wallow
+90 Tapir :: Barrel-bodied herbivore that spends much of its life in water
+80 Whale :: The hippo's closest living relatives
+80 Pig :: Similar barrel body and snout; long thought to be close kin
+80 Walrus :: Massive, tusked, semi-aquatic heavyweight
+80 Manatee :: Rotund, slow, water-dwelling grazer
+65 Elephant seal :: Blubbery giant that hauls out in noisy crowds
+65 Capybara :: Semi-aquatic grazer that spends its days in the water
+65 Buffalo :: Water buffalo wallow in rivers and mud
+65 Warthog :: Tusked African cousin of the pig
+65 Dugong :: Slow, heavy sea grazer
+45 Crocodile :: Shares the same rivers — and the deadly reputation
+45 Dolphin :: Whale-family cousin of the hippo
+30 Horse :: "Hippopotamus" means river horse
+30 Bull :: A heavy, bad-tempered grazer
+
+## animal_cat | easy | universe=animal | ref=Cat | v=1 | added=2026-11-30
+prompt: Name an animal most like a cat.
+hint: Wild relatives, fellow pets — any connection counts.
+dims: family tree, size, hunting style, life as a pet
+why: The house cat is a small, solitary ambush hunter descended from the wildcat. Small wild cats are near-identical; big cats are the same family at a larger scale; dogs and ferrets share its place in our homes.
+100 Wildcat :: The house cat's direct wild ancestor
+90 Bobcat :: A small, short-tailed wild cat
+90 Serval :: A small, spotted, big-eared African wild cat
+90 Ocelot :: A small spotted wild cat of the Americas
+80 Lynx :: A medium-sized wild cat with tufted ears
+80 Caracal :: A wild cat with tufted ears
+80 Lion * :: Same family, scaled up
+80 Tiger * :: Same family and hunting style, much bigger
+80 Leopard :: A big cat that stalks and climbs like a house cat
+80 Mountain lion :: The largest cat that purrs rather than roars
+65 Dog * :: The other great household pet
+65 Fox :: Small, solitary night hunter that stalks and pounces
+65 Ferret :: A playful, sleepy household pet and hunter
+45 Raccoon :: Clever, nocturnal neighbour of the same backyards
+45 Mongoose :: Fast, small carnivore that hunts snakes and rodents
+45 Rabbit :: A popular household pet
+30 Hamster :: A popular small pet
+30 Owl :: Night hunter of mice
+
+## animal_dog | easy | universe=animal | ref=Dog | v=1 | added=2026-11-30
+prompt: Name an animal most like a dog.
+hint: Wild relatives, fellow pets — whichever you think of first.
+dims: family tree, social life, life as a pet
+why: Dogs are domesticated wolves. Wolves, dingoes and coyotes are near-identical; other canids are family; cats share the pet role, and seals and bears are surprising cousins on the dog branch of the carnivores.
+100 Wolf * :: Dogs are domesticated wolves — the same species
+90 Dingo :: A wild-living dog lineage
+90 Coyote :: Close relative that can even interbreed with dogs
+80 Jackal :: Wild dog-family cousin
+80 Fox :: Smaller dog-family relative
+80 African wild dog ; painted dog ; cape hunting dog :: Wild, pack-hunting canid
+80 Dhole :: Asia's pack-hunting wild dog
+65 Raccoon dog :: Fox-like wild canid
+65 Cat * :: The other great household pet
+65 Hyena :: Dog-like scavenger, though closer to cats
+45 Sea lion :: Barks, loves to play and is a distant dog-branch cousin
+45 Seal :: Dog-like face, and the same branch of the carnivore family tree
+45 Bear :: A distant relative on the dog branch of the carnivores
+30 Horse :: Loyal working companion of humans
+30 Pig :: Smart, trainable domesticated animal
+30 Ferret :: A playful household pet
+
+## animal_rabbit | easy | universe=animal | ref=Rabbit | v=1 | added=2026-11-30
+prompt: Name an animal most like a rabbit.
+hint: Ears, hopping, family tree or life as a pet — it's up to you.
+dims: family tree, size, hopping, life as a pet
+why: Rabbits are small, long-eared, grass-eating lagomorphs. Hares are near-identical and pikas complete the family; small rodents share the size and the pet life; kangaroos and jerboas share the hop.
+100 Hare * :: Same family; a slightly bigger rabbit with longer ears
+90 Arctic hare :: A hare of the far north
+90 Pika :: The rabbit's small, round-eared cousin
+65 Guinea pig * :: Small grazing pet of the same size and diet
+65 Chinchilla :: Soft-furred plant-eating pet
+65 Hamster * :: Small, popular, gnawing pet
+45 Kangaroo :: Bounds on big hind feet
+45 Wallaby :: Small hopping grazer
+45 Jerboa :: Big-footed hopping desert animal
+45 Kangaroo rat :: Small hopping rodent
+45 Squirrel :: Small, gnawing backyard mammal
+45 Mouse :: Small, timid prey animal with big ears
+45 Gerbil :: Small pet that thumps its feet like a rabbit
+45 Capybara :: A gentle, grazing giant rodent
+30 Deer :: Shy grazing prey animal of the same meadows
+30 Rat :: A gnawing mammal
+
+## animal_snake | medium | universe=animal | ref=Snake | v=1 | added=2026-11-30
+prompt: Name an animal most like a snake.
+hint: Shape, scales or family tree — any reading works.
+dims: family tree, body shape, scales, venom
+exclude: Python, Cobra, Rattlesnake, Anaconda, Boa constrictor
+why: Snakes are legless lizards in the evolutionary sense. Lizards are their closest relatives, and legless lizards look identical; monitors share the forked tongue; eels and worms only share the shape.
+100 Lizard * :: Snakes evolved from lizards — same scales, skin-shedding and family
+90 Legless lizard ; glass lizard ; slowworm :: A lizard that lost its legs and looks just like a snake
+90 Monitor lizard :: Forked tongue and lizard family very close to snakes
+90 Komodo dragon :: Giant monitor lizard with a forked tongue and venom
+80 Gila monster :: A venomous lizard
+80 Iguana :: Scaly, skin-shedding lizard relative
+80 Gecko :: A small lizard relative
+80 Chameleon :: Lizard relative, with a famous tongue
+65 Eel * :: Long, legless and slithering, but a fish
+65 Worm :: Long and legless
+65 Crocodile :: Scaly, cold-blooded reptile that also swallows prey whole
+45 Salamander :: Long, low and lizard-like, but an amphibian
+45 Turtle :: Fellow cold-blooded, egg-laying reptile
+45 Alligator :: Scaly, cold-blooded, egg-laying reptile
+30 Centipede :: Long and creepy
+30 Slug :: Slides along on its belly
+
+## animal_gorilla | medium | universe=animal | ref=Gorilla | v=1 | added=2026-11-30
+prompt: Name an animal most like a gorilla.
+hint: Family tree, size, strength — whatever you'd say first.
+dims: family tree, size and strength, family groups, diet
+why: Gorillas are the largest great apes. Chimpanzees and bonobos are the closest relatives after humans; orangutans complete the great apes; monkeys are more distant primates.
+100 Chimpanzee * :: Fellow African great ape and one of the gorilla's closest relatives
+90 Bonobo :: Fellow African great ape
+90 Orangutan * :: Great ape of Asia's forests, and a big plant eater
+90 Ape :: A gorilla is a great ape
+80 Human :: A great ape — we share about 98% of our DNA with gorillas
+80 Gibbon :: A smaller ape
+65 Baboon :: Big, powerful, ground-living primate in family troops
+65 Mandrill :: The largest monkey, with a powerful build
+65 Monkey * :: A primate cousin
+45 Capuchin monkey :: Clever, tool-using primate
+45 Lemur :: A distant primate cousin
+30 Tarsier :: A tiny primate
+30 Bear :: Huge, powerful forest giant
+45 Elephant :: Gentle, intelligent giant living in close family groups
+30 Bison :: Massive, powerful but mostly peaceful plant eater
+30 Lion tamarin :: A small, social primate of the rainforest
+
+## animal_sloth | medium | universe=animal | ref=Sloth | v=1 | added=2026-11-30
+prompt: Name an animal most like a sloth.
+hint: Slow, sleepy, tree-dwelling — or the family tree.
+dims: lifestyle, speed, tree-dwelling, family tree
+exclude: Sloth bear
+why: Sloths are slow, sleepy leaf-eaters that hang from rainforest trees. Koalas and slow lorises share the lifestyle; anteaters and armadillos are the family-tree cousins; tortoises and snails share the pace.
+100 Koala * :: Slow, sleepy tree-hugger that lives on leaves and sleeps most of the day
+90 Slow loris ; loris :: Slow, deliberate tree-dweller that creeps along branches
+90 Anteater :: The sloth's closest living relative
+80 Armadillo :: Same unusual South American mammal group as sloths
+65 Orangutan :: Long-armed, slow-moving tree dweller
+65 Tree kangaroo :: Slow, leaf-eating tree dweller
+65 Lemur :: Tree-dwelling leaf and fruit eater
+65 Giant panda :: Slow, sleepy plant eater
+45 Opossum :: Hangs by its tail and famously "plays dead"
+45 Monkey :: Rainforest tree dweller
+45 Kinkajou :: Rainforest tree dweller
+45 Tortoise :: Equally famous for doing everything slowly
+45 Galapagos tortoise :: Very slow and very long-lived
+45 Snail * :: The classic symbol of slowness
+30 Bat :: Also hangs upside down
+30 Tarsier :: A small tree dweller
+
+## animal_bat | medium | universe=animal | ref=Bat | v=1 | added=2026-11-30
+prompt: Name an animal most like a bat.
+hint: Night, wings, gliding — any connection counts.
+dims: flight, nocturnal life, family tree, echolocation
+exclude: Vampire bat
+why: Bats are the only truly flying mammals. Flying squirrels, sugar gliders and colugos are night-time gliding mammals; owls share the night hunt; moths share the night sky.
+100 Flying squirrel :: Nocturnal mammal that glides between trees on skin flaps
+100 Sugar glider :: Nocturnal mammal that glides on stretched skin
+90 Colugo ; flying lemur :: A gliding mammal whose wing membrane stretches like a bat's
+80 Owl * :: Night-flying hunter that finds prey by sound
+65 Bird :: The other animals that truly fly on wings
+65 Moth :: Night-flying insect of the same dusk skies — and a favourite bat snack
+65 Mouse * :: Small, furry mammal of similar size
+65 Swallow :: Catches insects on the wing at dusk
+65 Shrew :: Tiny, insect-eating mammal
+45 Dolphin :: Also uses echolocation
+45 Hedgehog :: Small insect-eating mammal of the night
+30 Hummingbird :: A tiny, hovering, nectar-drinking flyer
+30 Dragonfly :: A flying insect hunter
+30 Crow :: A dark-winged flyer
+30 Butterfly :: Delicate, fluttering wings and a taste for nectar
+
+## animal_turtle | easy | universe=animal | ref=Turtle | v=1 | added=2026-11-30
+prompt: Name an animal most like a turtle.
+hint: Shells, reptiles, slowness — whatever fits best for you.
+dims: shell, family tree, speed, habitat
+exclude: Sea turtle, Snapping turtle, Terrapin
+why: Turtles are shelled reptiles. Tortoises are land turtles; armadillos and pangolins wear armour; crocodiles and lizards are reptile kin; snails share the shell and the slowness.
+100 Tortoise * :: A land-dwelling turtle
+90 Galapagos tortoise :: A giant tortoise
+80 Armadillo :: Armoured shell and slow, steady pace
+65 Pangolin :: Armoured in hard scales and curls up for defence
+65 Crocodile :: Reptile, egg layer and river dweller
+65 Alligator :: Reptile and egg layer
+65 Lizard :: Fellow scaly, cold-blooded, egg-laying reptile
+65 Iguana :: Scaly, sunbathing reptile
+65 Snail * :: Carries its house on its back and moves slowly
+45 Crab :: Hard-shelled shore dweller
+45 Hedgehog :: Defensive armour of spines
+45 Porcupine :: Defensive armour of quills
+45 Snake :: Fellow scaly, cold-blooded reptile
+45 Sloth :: Also famous for moving slowly
+30 Frog :: Fellow pond dweller
+30 Manatee :: Slow, gentle grazer of the sea
+
+## animal_parrot | medium | universe=animal | ref=Parrot | v=1 | added=2026-11-30
+prompt: Name an animal most like a parrot.
+hint: Other parrots don't count — think colour, talking or brains.
+dims: colour, speech mimicry, intelligence, family tree
+exclude: Macaw, Cockatoo, Budgerigar
+why: Parrots are bright, intelligent, talking tropical birds. Toucans share the colours, curved beaks and rainforests; mynas and crows share the brains and the talking; falcons are their surprising closest relatives.
+100 Toucan * :: Bright, big-beaked tropical bird of the same rainforests
+90 Myna ; mynah :: A brilliant mimic of human speech
+80 Crow :: Equally intelligent, and can learn to mimic words
+80 Magpie :: Clever, bold, and a skilled mimic
+65 Canary :: The other classic cage bird
+65 Lyrebird :: Copies almost any sound
+65 Falcon :: Parrots' closest living relatives
+45 Woodpecker :: Shares the parrot's two-toes-forward, two-back grip
+45 Hummingbird :: Small, brilliantly coloured bird
+45 Peacock :: Another bird known for spectacular colours
+45 Kingfisher :: Brightly coloured bird
+45 Flamingo :: Brightly coloured bird
+30 Eagle :: Shares the strong hooked beak
+30 Dove :: A common pet bird
+80 Hornbill :: Huge curved beak and tropical forests — Asia's answer to the toucan
+65 Starling :: An expert mimic of sounds and even words

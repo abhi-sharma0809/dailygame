@@ -271,3 +271,38 @@ Woodpecker  #bird
 Worm ; earthworm  #invertebrate
 Yak  #mammal
 Zebra  #mammal
+# 2026-11-30 expansion
+Woolly mammoth ; mammoth  #mammal
+Mastodon  #mammal
+Rock hyrax ; hyrax ; dassie  #mammal
+Wallaby  #mammal
+Wallaroo  #mammal
+Kangaroo rat  #mammal
+Jerboa  #mammal
+Nautilus  #invertebrate
+Sea anemone ; anemone  #invertebrate
+Osprey  #bird
+Buzzard  #bird
+Red kite ; kite  #bird
+Kestrel  #bird
+Seagull ; gull  #bird
+Hoverfly ; hover fly  #insect
+Fly ; housefly ; house fly  #insect
+Pygmy hippopotamus ; pygmy hippo  #mammal
+Wildcat ; african wildcat ; european wildcat  #mammal
+African wild dog ; painted dog ; cape hunting dog  #mammal
+Legless lizard ; glass lizard ; slowworm ; slow worm  #reptile
+Slow loris ; loris  #mammal
+Colugo ; flying lemur  #mammal
+Shrew  #mammal
+Swallow  #bird
+Terrapin  #reptile
+Myna ; mynah ; hill myna  #bird
+Lyrebird  #bird
+Canary  #bird
+Bird ; birds  #bird
+Mole rat ; naked mole rat  #mammal
+Hermit crab  #invertebrate
+Lion tamarin ; golden lion tamarin  #mammal
+Hornbill  #bird
+Starling  #bird

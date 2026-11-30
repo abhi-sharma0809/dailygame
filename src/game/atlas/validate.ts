@@ -46,6 +46,7 @@ export function validateQuestion(def: QuestionDef, atlas: Atlas): Issue[] {
   if (!def.dims.length) err('missing similarity dimensions');
   if (!def.rationale) err('missing board rationale (why:)');
   if (!(def.version >= 1)) err('version must be ≥ 1');
+  if (def.added && (!/^\d{4}-\d{2}-\d{2}$/.test(def.added) || Number.isNaN(Date.parse(def.added)))) err(`added=${def.added} is not a YYYY-MM-DD date`);
   const u = atlas.universes[def.universe];
   if (!u) { err(`unknown universe "${def.universe}"`); return issues; }
 
@@ -64,6 +65,8 @@ export function validateQuestion(def: QuestionDef, atlas: Atlas): Issue[] {
   for (const b of def.board) {
     if (!b.name) err('board entry missing a canonical name');
     if (!b.why) err(`"${b.name}" has no explanation`);
+    // expansion boards (added=…) must say what the connection actually is
+    else if (def.added && b.why.trim().split(/\s+/).length < 3) warn(`"${b.name}" has a thin explanation ("${b.why}")`);
     const e = q.universe.entities.find((x) => compact(normalize(x.name)) === compact(normalize(b.name)));
     if (!e) { err(`"${b.name}" does not resolve to a ${u.noun}`); continue; }
     if (seen.has(e.id)) err(`contradictory mapping: "${b.name}" appears twice (also as "${seen.get(e.id)}")`);

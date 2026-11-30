@@ -223,3 +223,350 @@ why: Ramen is wheat noodles in a rich broth with toppings. Pho and udon are nood
 45 Dumplings :: Asian comfort food
 45 Pasta :: Noodles
 30 Sushi :: Japanese dish
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## food_pancakes | easy | universe=food | ref=Pancakes | v=1 | added=2026-11-30
+prompt: Name a food most like pancakes.
+hint: Breakfast, batter, griddles, syrup — any connection counts.
+dims: batter cooked on a griddle, breakfast role, sweet toppings, shape
+why: Pancakes are griddle-cooked batter rounds, usually served sweet for breakfast. Waffles and crêpes are the same batter cooked differently; French toast shares the syrup-soaked breakfast; savoury pancakes around the world (dosa, okonomiyaki, latkes, blini) share the form.
+100 Waffles * :: The same batter and syrup, cooked in an iron
+90 Crêpe :: A thin French pancake
+90 French toast :: Griddle-cooked breakfast served with syrup
+80 Dorayaki :: Two small Japanese pancakes sandwiching sweet bean paste
+80 Blini :: Small Russian pancakes
+80 Okonomiyaki :: Japan's savoury griddle pancake
+80 Dosa :: South India's thin, crisp pancake
+80 Latkes :: Fried potato pancakes
+65 Omelette :: Flat breakfast staple cooked in a pan
+65 Muffin :: Sweet breakfast batter, baked
+45 Churros :: Fried sweet batter
+45 Donut :: Sweet fried breakfast dough
+45 Banana bread :: Sweet breakfast batter, baked
+45 Flatbread :: Flat round cooked on a hot surface
+45 Bagel :: Another classic breakfast-table staple
+45 Cereal :: Another classic breakfast-table staple
+30 Cupcake :: Sweet batter, baked instead of griddled
+
+## food_hot_dog | easy | universe=food | ref=Hot dog | v=1 | added=2026-11-30
+prompt: Name a food most like a hot dog.
+hint: Sausages, cookouts, ballparks, buns — your call.
+dims: sausage in bread, cookout and ballpark food, handheld, American fast food
+why: A hot dog is a sausage in a bun, the classic ballpark and cookout food. Corn dogs and bratwursts are the same sausage served differently; the hamburger is its cookout partner; other handhelds share the grab-and-go form.
+100 Corn dog * :: The same frankfurter, battered and fried on a stick
+90 Bratwurst :: A grilled sausage, often served in a bun
+90 Sausage :: A hot dog is a sausage
+90 Pigs in a blanket :: Little sausages wrapped in dough
+90 Hamburger * :: The other classic cookout and ballpark food
+80 Sausage roll :: A sausage wrapped in pastry
+65 Sandwich :: Filling in bread
+65 Sloppy joe :: Meat in a bun
+65 Philly cheesesteak :: Meat in a long roll
+65 Kebab :: Street-food meat in bread
+65 Gyro :: Street-food meat in bread
+65 Burrito :: A handheld wrapped meal
+65 Taco :: A handheld street food
+45 Banh mi :: Meat in a crusty roll
+45 Pretzel :: Sold next to hot dogs at every ballpark
+45 Nachos :: Sold next to hot dogs at every ballpark
+45 Chicken nuggets :: Kids' fast food
+45 Corn on the cob :: Grilled next to hot dogs at every cookout
+
+## food_fried_chicken | easy | universe=food | ref=Fried chicken | v=1 | added=2026-11-30
+prompt: Name a food most like fried chicken.
+hint: Crispy, battered, fast food — whatever you'd say.
+dims: breaded and fried, chicken, fast food, comfort food
+why: Fried chicken is crispy, breaded, deep-fried chicken. Nuggets, tenders and wings are the same thing in other shapes; schnitzel and katsu are breaded fried cutlets; fish and chips and tempura share the batter.
+100 Chicken tenders :: Breaded, deep-fried strips of chicken
+100 Chicken nuggets * :: Breaded, deep-fried chicken in bite-size form
+90 Chicken wings :: Fried chicken pieces
+90 Chicken sandwich :: Fried chicken in a bun
+80 Schnitzel :: A breaded, fried cutlet
+80 Katsu :: Japan's breaded, fried cutlet
+80 Fish and chips :: Battered and deep-fried
+65 Tempura :: Light batter, deep-fried
+65 Corn dog :: Battered and deep-fried
+65 French fries * :: The classic fried side
+65 Onion rings :: Battered and deep-fried
+65 Hamburger :: Fast food staple
+45 Waffles :: Its partner in "chicken and waffles"
+45 Mac and cheese :: Its soul-food side dish
+45 Falafel :: Another crispy, golden, deep-fried bite
+45 Butter chicken :: A chicken dish
+
+## food_donut | easy | universe=food | ref=Donut | v=1 | added=2026-11-30
+prompt: Name a food most like a donut.
+hint: Pastry, fried dough, sweet treats — trust your instinct.
+dims: fried sweet dough, pastry, shape, breakfast treat
+why: A donut is a ring of sweet fried dough, glazed or sugared. Beignets, churros and funnel cake are the same fried sugared dough; cinnamon rolls and Danishes share the sweet-pastry breakfast; bagels share the ring.
+100 Beignet :: Square of fried dough dusted with powdered sugar
+90 Churros :: Sweet fried dough rolled in sugar
+90 Funnel cake :: Fried batter covered in sugar
+90 Cronut :: A donut–croissant hybrid
+90 Cinnamon roll :: Sweet, glazed breakfast pastry
+80 Cupcake * :: Small, sweet, frosted treat
+80 Danish :: Sweet breakfast pastry
+80 Muffin :: Sweet breakfast bakery treat
+80 Eclair :: Glazed, filled pastry
+65 Bagel * :: The same ring shape
+65 Croissant :: Another bakery-counter breakfast pastry
+65 Cookie :: Another sweet, sugary bakery treat
+45 Pancakes :: Sweet fried-dough breakfast, cooked on a griddle
+45 Waffles :: Sweet batter breakfast with sugary toppings
+45 Brownie :: Another sweet, sugary bakery treat
+45 Pretzel :: Dough twisted into a ring-like shape
+
+## food_croissant | easy | universe=food | ref=Croissant | v=1 | added=2026-11-30
+prompt: Name a food most like a croissant.
+hint: Pastry, French bakery, breakfast — however you picture it.
+dims: flaky laminated pastry, French bakery, breakfast
+why: A croissant is a buttery, flaky French breakfast pastry. Pain au chocolat is the same dough with chocolate; Danishes share the laminated pastry; brioche and baguettes complete the French bakery.
+100 Pain au chocolat * :: The same buttery croissant dough, wrapped round chocolate
+90 Danish :: Flaky, layered breakfast pastry
+90 Cronut :: Made from croissant dough
+80 Brioche :: Rich, buttery French bread
+80 Baguette :: The French bakery's other icon
+80 Cinnamon roll :: Sweet, rolled breakfast pastry
+65 Crêpe :: French breakfast classic
+65 Muffin :: Breakfast bakery staple
+65 Bagel * :: Breakfast bakery staple
+65 Scone :: Breakfast bakery treat
+65 Donut :: Another sweet breakfast pastry from the bakery counter
+65 Eclair :: Another classic French pâtisserie pastry
+65 Baklava :: Flaky, layered pastry
+45 Toast :: The other breakfast bread you butter
+45 Macaron :: French bakery treat
+30 Pretzel :: Curved baked dough
+
+## food_curry | medium | universe=food | ref=Curry | v=1 | added=2026-11-30
+prompt: Name a food most like curry.
+hint: Spices, stews, Indian food — whichever way you read it.
+dims: spiced sauce or gravy, served with rice or bread, cuisine, slow-cooked
+exclude: Butter chicken
+why: Curry is a spiced, sauce-rich dish served with rice or bread. Dal is India's everyday spiced lentil dish; stews, chili, tagine and goulash are spiced slow-cooked dishes from other cuisines; biryani shares the spices; gumbo shares the stew-over-rice form.
+100 Dal :: India's spiced lentil dish, eaten with rice and bread
+90 Stew * :: Slow-cooked meat and vegetables in sauce
+90 Chili :: Spicy, slow-cooked stew
+90 Tagine :: Spiced, slow-cooked North African stew
+80 Goulash :: Hungary's paprika-spiced meat stew
+80 Gumbo :: Spiced stew served over rice
+80 Mole :: Rich, complex, spiced Mexican sauce
+80 Biryani :: Spiced Indian rice dish
+65 Shakshuka :: Eggs in a spiced sauce
+65 Soup :: A dish of liquid and spice
+65 Samosa :: Spiced Indian snack
+65 Flatbread :: Naan, curry's bread
+45 Pho :: Vietnamese noodle soup in an aromatic spiced broth
+45 Ramen :: Asian dish in a rich broth
+45 Paella :: Spiced rice dish
+45 Pad thai :: A takeaway favourite from the same part of Asia
+45 Kebab :: Spiced meat from the same takeaway menus
+45 Rice :: Curry's partner on the plate
+
+## food_dumplings | medium | universe=food | ref=Dumplings | v=1 | added=2026-11-30
+prompt: Name a food most like dumplings.
+hint: Dough, fillings, steamed, fried — anything goes.
+dims: filled dough parcels, steamed or boiled, cuisine
+why: Dumplings are parcels of dough wrapped around a filling. Pierogi and ravioli are the same idea in Polish and Italian; bao and dim sum share the Chinese steamer; samosas, empanadas and spring rolls are filled parcels, fried or baked.
+100 Pierogi * :: Poland's boiled, filled dough parcels
+90 Ravioli * :: Italy's pasta dumplings
+90 Bao :: Chinese steamed buns
+90 Dim sum :: Steamed Chinese small plates
+90 Pork buns :: Steamed, filled dough
+80 Samosa :: Fried pastry parcel
+80 Empanada :: Filled pastry parcel
+80 Spring rolls :: Filled, wrapped and fried
+80 Gnocchi :: Italy's potato "dumplings"
+65 Tamales :: Steamed, filled dough
+65 Calzone :: Folded, stuffed dough
+45 Pasta :: The same flour-and-water dough, unfilled
+45 Noodles :: The same flour-and-water dough, unfilled
+45 Soup :: Often served in broth
+45 Onigiri :: A handheld rice parcel wrapped round a filling
+45 Sushi :: Filling wrapped in rice and seaweed
+30 Ramen :: Often ordered alongside
+
+## food_fries | easy | universe=food | ref=French fries | v=1 | added=2026-11-30
+prompt: Name a food most like French fries.
+hint: Potatoes, frying, fast-food sides — your choice.
+dims: fried potato, side dish, fast food
+why: French fries are deep-fried potato sticks, the classic fast-food side. Wedges, tater tots and hash browns are the same fried potato in other shapes; onion rings are the other fried side; chips are their thin, crisp cousin.
+100 Potato wedges * :: Thick-cut fried potato
+90 Tater tots :: Fried potato bites
+90 Hash browns :: Fried shredded potato
+90 Patatas bravas :: Fried potatoes in sauce
+90 Onion rings :: The other fried side order
+80 Chips * :: Thin, crisp fried potato
+80 Poutine :: Fries smothered in gravy and cheese curds
+80 Fish and chips :: Comes with fries
+65 Mozzarella sticks :: Fried side snack
+65 Mashed potatoes :: Potato side dish
+65 Baked potato :: Potato side dish
+65 Chicken nuggets :: Fried fast-food staple ordered alongside fries
+65 Tortilla chips :: Fried, salty snack
+45 Hamburger :: Fries' partner in every fast-food meal
+45 Hot dog :: Fast-food staple served with fries
+45 Pretzel :: Another salty, carb-heavy snack
+
+## food_grilled_cheese | medium | universe=food | ref=Grilled cheese | v=1 | added=2026-11-30
+prompt: Name a food most like a grilled cheese.
+hint: Melted cheese, toasted bread, comfort food — follow your gut.
+dims: melted cheese, toasted bread, comfort food
+why: A grilled cheese is toasted bread around melted cheese. The quesadilla is the same with a tortilla; the croque monsieur and panini are toasted cheese sandwiches; mac and cheese and fondue share the comforting melted cheese.
+100 Quesadilla * :: Melted cheese toasted inside a tortilla
+100 Croque monsieur :: France's toasted ham-and-cheese sandwich
+90 Panini :: Toasted, pressed sandwich
+90 Patty melt :: Grilled sandwich with melted cheese
+80 Sandwich * :: A grilled cheese is a sandwich
+80 Mac and cheese :: Comforting melted cheese
+80 Khachapuri :: Bread filled with melted cheese
+80 Cuban sandwich :: Pressed, toasted sandwich
+80 Philly cheesesteak :: Melted cheese on bread
+65 Pizza :: Melted cheese on bread
+65 Pizza bagel :: Melted cheese on bread
+65 Garlic bread :: Toasted, buttery bread straight from the pan or oven
+65 Fondue :: Melted cheese for dipping bread
+65 Raclette :: Melted cheese over bread and potatoes
+65 Toast :: The same toasted, buttered bread, minus the cheese
+65 Club sandwich :: A toasted, stacked sandwich
+45 Tomato soup :: Grilled cheese's classic partner
+45 Cheeseburger :: Cheese in bread
+45 Nachos :: Snack built on melted cheese
+
+## food_steak | medium | universe=food | ref=Steak | v=1 | added=2026-11-30
+prompt: Name a food most like steak.
+hint: Meat, grilling, dinner — however you see it.
+dims: thick cut of meat, grilled, beef, dinner centrepiece
+why: Steak is a thick, grilled cut of beef. Pork chops and lamb chops are the same cut from other animals; roast beef and brisket share the beef; ribs and burgers share the grill.
+100 Pork chop * :: A thick, grilled cut of pork
+90 Lamb chops :: A grilled cut of lamb
+90 Roast beef :: The same beef, roasted in one piece
+80 Brisket :: Beef cut cooked low and slow
+80 Ribs :: Meat cooked on the barbecue
+65 Hamburger * :: Grilled beef, minced
+65 Kebab :: Chunks of grilled meat
+65 Fajitas :: Sizzling grilled steak strips
+65 Philly cheesesteak :: Thinly sliced steak
+65 Schnitzel :: A cut of meat
+45 Meatballs :: Meat as the centre of the meal
+45 Meatloaf :: Meat as the centre of the meal
+45 Jerky :: Strips of dried, chewy beef
+45 Fried chicken :: Meat main course
+30 Tofu :: A meat substitute
+
+## food_mac_cheese | easy | universe=food | ref=Mac and cheese | v=1 | added=2026-11-30
+prompt: Name a food most like mac and cheese.
+hint: Cheese, pasta, comfort food — your interpretation.
+dims: pasta in cheese sauce, comfort food, baked dish
+why: Mac and cheese is pasta in a rich cheese sauce. Alfredo and cacio e pepe are cheesy pasta dishes; carbonara shares the creaminess; lasagna and potato gratin share the bubbling baked cheese; grilled cheese and fondue share the comfort.
+100 Fettuccine Alfredo :: Pasta in a rich, cheesy cream sauce
+90 Cacio e pepe :: Pasta in a cheese sauce
+90 Carbonara :: Creamy, cheesy pasta
+90 Pasta * :: Mac and cheese is pasta
+80 Lasagna :: Baked pasta with bubbling cheese
+80 Potato gratin :: Baked in creamy cheese sauce
+80 Grilled cheese * :: Comforting melted cheese
+80 Risotto :: Creamy comfort food
+80 Fondue :: Melted cheese as the star
+65 Ravioli :: Pasta with cheese
+65 Gnocchi :: Pasta-like comfort food
+65 Pizza :: Cheesy comfort food
+65 Nachos :: Smothered in melted cheese
+65 Quesadilla :: Oozing with melted cheese
+65 Mashed potatoes :: Creamy side dish
+65 Instant noodles :: Boxed weeknight staple
+45 Poutine :: Cheesy comfort food
+45 Mac salad :: Made with the same elbow macaroni
+
+## food_coca_cola | easy | universe=food | ref=Coca-Cola | v=1 | added=2026-11-30 | accept=#drink
+prompt: Name a drink most like Coca-Cola.
+hint: Any drink works — soda, fizz, caffeine or something else.
+dims: cola flavour, fizzy soft drink, caffeine, brand
+exclude: Diet Coke
+why: Coca-Cola is the original sweet, caffeinated cola soda. Pepsi is the same drink from its great rival; Dr Pepper and root beer are its fellow dark sodas; other soft drinks share the sugar and fizz.
+100 Pepsi * :: The same caffeinated cola from its great rival
+90 Dr Pepper :: Dark, sweet, caffeinated soda
+90 Root beer :: Dark, sweet soda
+90 Soda :: Coca-Cola is a soda
+80 Sprite :: Coca-Cola's lemon-lime soda
+80 Fanta :: Coca-Cola's fruit soda
+80 Mountain Dew :: Sweet, caffeinated soda
+80 Cream soda :: Sweet, fizzy soda
+80 Ginger ale :: Fizzy soft drink
+65 Iced tea :: Sweet, caffeinated cold drink
+65 Energy drink :: Sweet, caffeinated fizzy drink
+65 Sparkling water :: Same carbonated fizz, without the sugar
+65 Kombucha :: Naturally fizzy, bottled soft drink
+65 Lemonade :: Sweet, cold drink
+45 Beer :: Fizzy drink served ice-cold
+45 Coffee :: The other everyday caffeine fix
+45 Iced coffee :: Caffeinated cold drink
+30 Milkshake :: Sweet drink served with fast food
+
+## food_banana | easy | universe=food | ref=Banana | v=1 | added=2026-11-30 | accept=#fruit
+prompt: Name a fruit most like a banana.
+hint: Any fruit works — tropical, soft, sweet or everyday.
+dims: botanical family, taste and texture, tropical fruit, everyday fruit
+why: A banana is a sweet, soft, tropical everyday fruit. Plantains are its starchy cousin; pawpaw tastes like banana custard; jackfruit and mangoes share the tropical sweetness; apples and oranges share its place in the lunchbox.
+100 Plantain * :: A starchy cooking banana
+90 Pawpaw :: Creamy, banana-flavoured fruit nicknamed the "prairie banana"
+80 Jackfruit :: Tropical fruit with a banana-like taste
+80 Mango :: Sweet, soft, tropical fruit
+80 Papaya :: Sweet, soft, tropical fruit
+65 Avocado :: Soft, creamy flesh
+65 Coconut :: Another tropical fruit that grows on a tall palm-like plant
+65 Pineapple :: Another sweet tropical fruit
+65 Apple * :: Everyday lunchbox fruit
+65 Orange * :: Everyday peel-and-eat fruit
+45 Peach :: Soft, sweet fruit
+45 Pear :: Soft, sweet fruit
+45 Dates :: Sweet, soft, energy-rich fruit
+45 Fig :: Soft, sweet fruit
+45 Kiwi :: Soft, sweet fruit you peel
+30 Durian :: Soft, creamy-fleshed tropical fruit
+
+## food_lemon | easy | universe=food | ref=Lemon | v=1 | added=2026-11-30 | accept=#fruit
+prompt: Name a fruit most like a lemon.
+hint: Any fruit works — sour, citrus, yellow, zesty.
+dims: citrus family, sourness, colour
+why: A lemon is a sour, yellow citrus fruit. Limes are its nearest twin; yuzu, citron and grapefruit share the tart citrus; oranges and mandarins are its sweet cousins; tamarind and passion fruit share the sourness from other families.
+100 Lime * :: Near-identical sour citrus
+90 Yuzu :: Fragrant, sour citrus
+90 Citron :: Ancient, thick-skinned citrus and one of the lemon's parents
+90 Grapefruit :: Another sour citrus fruit
+80 Orange * :: Citrus family, but sweeter
+80 Mandarin :: Sweet citrus family
+80 Pomelo :: The largest citrus fruit
+80 Kumquat :: Tart, tiny citrus
+65 Passion fruit :: Sour tropical fruit
+45 Tamarind :: Sour fruit used, like lemon, to add tang to cooking
+45 Cranberry :: Tart, mouth-puckering fruit
+45 Kiwi :: Tangy, sharp-tasting fruit
+45 Pineapple :: Tangy, acidic fruit
+45 Star fruit :: Tart, juicy fruit that's often more sour than sweet
+45 Gooseberry :: Sour, mouth-puckering fruit
+30 Apple :: Green apples are tart
+
+## food_cheesecake | medium | universe=food | ref=Cheesecake | v=1 | added=2026-11-30 | accept=#dessert
+prompt: Name a dessert most like cheesecake.
+hint: Any dessert works — creamy, cheesy, pie-like.
+dims: creamy cheese base, crust or pie form, custard texture
+why: Cheesecake is a rich, creamy cheese dessert on a biscuit crust. Tiramisu shares the creamy soft cheese; key lime and banoffee pies share the creamy filling on a crust; cannoli are filled with sweet ricotta; flan and crème brûlée share the custard.
+100 Tiramisu * :: Rich, creamy soft-cheese dessert
+90 Key lime pie :: Creamy filling on a graham-cracker crust
+90 Cannoli :: Filled with sweet ricotta cheese
+80 Flan :: Rich, smooth, creamy custard
+80 Banoffee pie :: Creamy filling on a biscuit base
+80 Pumpkin pie :: Smooth, creamy pie
+80 Pie * :: A creamy filling in a crust
+65 Crème brûlée :: Rich, creamy baked custard
+65 Panna cotta :: Creamy set dessert
+65 Carrot cake :: Topped with cream cheese frosting
+65 Red velvet cake :: Topped with cream cheese frosting
+65 Danish :: Often filled with sweet cheese
+65 Chocolate mousse :: Rich, creamy dessert
+45 Pudding :: Soft, creamy, spoonable dessert
+45 Ice cream cake :: Rich, chilled cake
+45 Sponge cake :: Another cake sliced and served in wedges
+30 Frozen yogurt :: Tangy creamy dessert

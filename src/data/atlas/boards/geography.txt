@@ -216,3 +216,374 @@ why: Venice is a historic city of canals, bridges and romance. Amsterdam and Bru
 45 Rome :: Italian historic city
 45 Paris :: Romantic destination
 30 Las Vegas :: Has a Venetian-themed resort
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## country_india | easy | universe=country | ref=India | v=1 | added=2026-11-30
+prompt: Name a country most like India.
+hint: Culture, history, food, size — whatever you'd say first.
+dims: shared history and culture, region, size and population, cuisine
+why: India is a vast, diverse South Asian democracy. Pakistan and Bangladesh were part of the same country until 1947 and share languages, food and cricket; Nepal and Sri Lanka share its culture and religions; China is the other population giant.
+100 Pakistan * :: Part of the same country until 1947 — shared languages, food, music and cricket
+90 Bangladesh :: Also part of British India — shared Bengali culture and cuisine
+90 Nepal :: Hindu-majority Himalayan neighbour with deep cultural ties
+90 Sri Lanka :: South Asian island neighbour sharing food, religion and cricket
+80 China * :: The other population giant and ancient civilisation
+65 Bhutan :: Himalayan neighbour with a shared Buddhist-Hindu heritage
+65 Myanmar :: Neighbour with a long shared colonial history
+65 Indonesia :: Huge, diverse, populous democracy
+65 Mauritius :: Most of its people have Indian roots
+65 Brazil :: Fellow huge, diverse emerging power
+45 Fiji :: Large Indo-Fijian community
+45 United Kingdom :: Former colonial ruler — and a shared love of cricket and tea
+45 Thailand :: Spicy food, temples and Hindu-Buddhist heritage
+45 Malaysia :: Large Indian community
+45 Nigeria :: Hugely populous, diverse former British colony
+30 Guyana :: The largest group in its population has Indian roots
+30 Trinidad and Tobago :: Large Indo-Trinidadian community
+
+## country_greece | easy | universe=country | ref=Greece | v=1 | added=2026-11-30
+prompt: Name a country most like Greece.
+hint: Islands, ancient history, food, sunshine — your call.
+dims: Mediterranean islands and coast, ancient history, culture and religion, cuisine
+why: Greece is a sunny Mediterranean country of islands, ancient ruins and Orthodox Christianity. Cyprus is Greek-speaking; Italy shares the classical civilisation; Türkiye shares the Aegean, the cuisine and centuries of history.
+100 Cyprus * :: Greek-speaking, Orthodox Mediterranean island
+90 Italy * :: The other great classical civilisation of the Mediterranean
+80 Türkiye :: Shares the Aegean, the coffee, the cuisine and centuries of history
+80 Malta :: Sunny Mediterranean island nation
+80 Croatia :: Island-dotted Mediterranean coastline of sailing holidays
+65 Albania :: Neighbour with a sunny coast
+65 North Macedonia :: Neighbour with a shared history
+65 Bulgaria :: Orthodox Balkan neighbour
+65 Montenegro :: Mediterranean Balkan coast
+65 Spain :: Sunny southern European holiday nation
+65 Portugal :: Southern European, hard-hit by the same debt crisis
+65 Egypt :: Ancient civilisation on the Mediterranean
+45 Lebanon :: Mediterranean cuisine and coast
+45 Israel :: Mediterranean coast and ancient history
+45 Serbia :: Orthodox Christian Balkan country
+45 Tunisia :: Mediterranean coast and ancient ruins
+
+## country_ireland | easy | universe=country | ref=Ireland | v=1 | added=2026-11-30
+prompt: Name a country most like Ireland.
+hint: Green, Celtic, rainy, friendly — however you picture it.
+dims: shared island and Celtic culture, landscape, size, diaspora
+why: Ireland is a small, green, rainy island with Celtic heritage. The United Kingdom shares the island, language and much of its history; New Zealand and Iceland share the small, green, rugged island life.
+100 United Kingdom * :: Shares the island and much of its history; Scotland and Wales share its Celtic culture
+80 New Zealand :: Small, green, sheep-filled island nation that loves rugby
+80 Iceland :: Small, rugged North Atlantic island nation
+65 Denmark :: Small, prosperous northern European country
+65 Norway :: Rugged Atlantic coastline
+65 Portugal :: Small Atlantic EU nation that emigrated widely
+65 Malta :: Small, Catholic, English-speaking EU island
+65 Canada :: Atlantic Canada has strong Celtic heritage
+45 Australia :: Huge Irish diaspora
+45 United States :: Huge Irish diaspora
+45 Poland :: Devoutly Catholic European nation
+45 Luxembourg :: Small, wealthy EU base for global companies
+45 Netherlands :: Small, wealthy, rainy northern European nation
+30 Belgium :: Small, rainy European nation
+45 Finland :: Small, prosperous nation that won independence from a larger neighbour
+
+## country_norway | medium | universe=country | ref=Norway | v=1 | added=2026-11-30
+prompt: Name a country most like Norway.
+hint: Scandinavia, fjords, wealth, cold — any angle counts.
+dims: Nordic culture and language, landscape, wealth, climate
+why: Norway is a wealthy Nordic country of fjords, mountains and oil. Sweden and Denmark share its language roots, monarchy and welfare state; Iceland and Finland complete the Nordics; New Zealand and Chile share the fjords.
+100 Sweden * :: Nordic neighbour with a near-identical language, culture and welfare state
+90 Denmark :: Nordic, with a closely related language, and once united with Norway
+90 Iceland :: Settled by Norwegians; rugged North Atlantic Nordic nation
+90 Finland * :: Nordic neighbour sharing the Arctic north
+80 New Zealand :: Fjords, mountains and a small, wealthy population
+80 Switzerland :: Rich, mountainous and outside the EU
+65 Canada :: Cold, wild, northern-lit and oil-rich
+65 United Kingdom :: Scotland shares the North Sea oil, the Highlands and Viking history
+65 Chile :: A long, narrow country with a fjord-carved coast
+65 Greenland :: Arctic fjords and ice
+45 Austria :: Wealthy, mountainous and outdoorsy
+45 Russia :: Arctic neighbour across the far north
+45 Estonia :: Northern European neighbour
+45 Netherlands :: Wealthy North Sea nation
+30 Qatar :: Like Norway, turned its oil and gas wealth into a giant national fund
+
+## country_thailand | medium | universe=country | ref=Thailand | v=1 | added=2026-11-30
+prompt: Name a country most like Thailand.
+hint: Food, beaches, temples, culture — you choose.
+dims: language and culture, religion, cuisine, beaches and tourism
+why: Thailand is a Buddhist kingdom of temples, street food and beaches. Laos speaks a closely related language; Cambodia and Myanmar share its Buddhism and temple architecture; Vietnam shares the street food; Indonesia and the Philippines share the island tourism.
+100 Laos :: Closely related language and the same Theravada Buddhist culture
+90 Cambodia :: Neighbour with the same Buddhism and temple traditions
+90 Vietnam * :: Southeast Asian neighbour famous for street food
+90 Myanmar :: Buddhist neighbour with golden temples
+80 Malaysia :: Southeast Asian neighbour with beaches and spicy food
+80 Indonesia * :: Tropical islands and beach tourism, like Bali
+80 Philippines :: Tropical islands and beaches
+65 Sri Lanka :: Tropical, Theravada Buddhist island
+65 Singapore :: Southeast Asian neighbour
+45 Maldives :: Tropical beach-holiday paradise
+45 Bhutan :: Buddhist kingdom with a revered monarchy
+45 Japan :: An Asian monarchy
+45 India :: Spicy food and Hindu-Buddhist heritage
+45 China :: Neighbouring giant with deep cultural influence
+30 Mexico :: Spicy street food and beach tourism
+
+## country_iceland | medium | universe=country | ref=Iceland | v=1 | added=2026-11-30
+prompt: Name a country most like Iceland.
+hint: Ice, volcanoes, Vikings, northern lights — whatever comes to mind.
+dims: Nordic heritage, volcanic landscape, Arctic climate, small island nation
+why: Iceland is a tiny, volcanic North Atlantic island settled by Norse Vikings. Norway gave it its settlers and language; Greenland shares the Arctic ice; New Zealand shares the volcanoes, geysers and dramatic landscapes.
+100 Norway * :: Settled from Norway; same Norse roots and rugged North Atlantic nature
+90 Greenland :: Neighbouring Arctic island of ice
+90 New Zealand :: Volcanoes, geysers, hot springs and epic landscapes
+80 Denmark :: Its former ruler and fellow Nordic country
+80 Sweden :: Fellow Nordic country
+80 Finland * :: Fellow Nordic country with northern lights
+65 Ireland :: Small North Atlantic island nation
+65 Canada :: Cold, wild and northern-lit
+65 Japan :: Volcanic island nation of hot springs
+45 Chile :: Volcanoes and glaciers
+45 Switzerland :: Small, wealthy nation outside the EU
+30 Russia :: Cold and northern
+30 Mongolia :: Vast, sparsely populated wilderness
+30 United Kingdom :: North Atlantic island neighbour
+30 Estonia :: Small, tech-savvy northern European nation
+30 Malta :: Tiny island nation with a small, close-knit population
+
+## country_argentina | medium | universe=country | ref=Argentina | v=1 | added=2026-11-30
+prompt: Name a country most like Argentina.
+hint: South America, football, food, culture — trust your instinct.
+dims: shared culture and history, language, region, food and football
+why: Argentina is a Spanish-speaking South American country of tango, steak, mate and football. Uruguay shares all of it, down to the accent; Chile shares the Andes and Patagonia; Italy and Spain gave it most of its ancestors; Brazil is its great football rival.
+100 Uruguay * :: Shares tango, mate, steak, gauchos and the same Spanish accent
+90 Chile :: Shares the Andes, Patagonia and a long border
+80 Brazil * :: Neighbouring football superpower and rival
+80 Paraguay :: Neighbour that also drinks mate
+80 Italy :: Many Argentines have Italian ancestry — it shows in the accent and the food
+80 Spain :: Spanish language and heritage
+65 Mexico :: Spanish-speaking Latin American nation
+65 Colombia :: Spanish-speaking South American nation
+65 Bolivia :: Andean neighbour that shares the Spanish language and South American culture
+65 Peru :: Andean South American nation
+45 Australia :: Big, open southern land of cattle ranches and wine
+45 South Africa :: Southern-hemisphere nation of wine, rugby and grilled meat
+45 Portugal :: Iberian heritage, like the Spanish roots of most Argentines
+45 Venezuela :: Spanish-speaking South American nation
+45 France :: Buenos Aires' grand boulevards earned it the nickname "Paris of South America"
+
+## country_new_zealand | easy | universe=country | ref=New Zealand | v=1 | added=2026-11-30
+prompt: Name a country most like New Zealand.
+hint: Landscapes, rugby, Commonwealth, islands — your interpretation.
+dims: neighbour and shared history, landscape, culture, size
+why: New Zealand is a small, green, mountainous Pacific island nation of British and Māori heritage. Australia is its closest neighbour and cousin; Iceland shares the volcanoes and drama; Ireland and the UK share the green fields, sheep and rugby; Pacific nations share Polynesian culture.
+100 Australia * :: Closest neighbour, sharing British heritage, sport and culture
+90 Iceland :: Volcanoes, geysers and spectacular, empty landscapes
+80 Ireland :: Green, rainy, sheep-filled and rugby-mad
+80 United Kingdom :: British heritage, rugby and green countryside
+80 Canada :: Friendly Commonwealth nation overshadowed by a bigger neighbour
+80 Norway :: Fjords and mountains
+65 Chile :: Pacific coast, mountains, fjords and wine
+65 Switzerland :: Alpine scenery and adventure tourism
+65 Fiji :: Pacific island nation that loves rugby
+65 Samoa :: Polynesian culture, like the Māori
+65 Tonga :: Polynesian culture and rugby
+45 South Africa :: Rugby, wine and Commonwealth heritage
+45 Japan :: Volcanic island nation with hot springs
+30 Argentina :: Southern-hemisphere farming country
+30 Denmark :: Small, egalitarian, outdoorsy nation
+
+## country_germany | easy | universe=country | ref=Germany | v=1 | added=2026-11-30
+prompt: Name a country most like Germany.
+hint: Language, culture, engineering, beer — whatever stands out.
+dims: language and culture, region, economy, history
+why: Germany is Central Europe's economic powerhouse. Austria and Switzerland share its language and culture; the Netherlands and Czechia share its borders, beer and cities; Japan shares the post-war rise and precision engineering.
+100 Austria * :: German-speaking neighbour with a shared culture
+90 Switzerland :: Largely German-speaking, orderly and efficient
+80 Netherlands :: Northern European neighbour
+80 Czechia :: Central European neighbour with castles and beer
+80 Luxembourg :: Speaks German and a German dialect
+65 Liechtenstein :: German-speaking Alpine microstate
+65 Denmark :: Northern neighbour with a similar orderly, prosperous reputation
+65 Belgium :: Western neighbour, partly German-speaking
+65 Poland :: Eastern neighbour with a long, tangled shared history
+65 Sweden :: Efficient, engineering-driven economy
+65 Japan :: Post-war economic powerhouse famous for cars and engineering
+65 France :: EU power, old rival turned partner
+45 Hungary :: Central European nation
+45 United Kingdom :: Major European power
+45 Norway :: Northern European nation
+30 United States :: Fellow industrial and car-making powerhouse
+
+## city_london | easy | universe=city | ref=London | v=1 | added=2026-11-30
+prompt: Name a city most like London.
+hint: Global capitals, history, finance — any connection.
+dims: global capital, finance, history and culture, British heritage
+why: London is a huge, historic global capital of finance and culture. New York is its fellow global finance capital; Paris and Berlin are its European peers; Edinburgh and Dublin share the history and the rain; Hong Kong and Singapore share the British legacy and finance.
+100 New York City * :: The other great global capital of finance and culture
+90 Paris * :: Europe's other great historic capital
+80 Tokyo :: Huge, global, cosmopolitan capital
+80 Berlin :: Major European capital
+80 Edinburgh :: Historic British capital
+65 Dublin :: Rainy, historic, English-speaking capital
+65 Boston :: Old, Anglo, historic city
+65 Toronto :: Big, multicultural Commonwealth city
+65 Hong Kong :: Finance hub with a British legacy
+65 Singapore :: Finance hub with a British legacy
+65 Madrid :: Grand, historic European capital
+65 Rome :: Historic European capital
+65 Amsterdam :: Historic European city
+45 Mumbai :: Finance capital with British colonial architecture
+45 Washington, D.C. :: Seat of a powerful national government
+45 Moscow :: Vast, historic European capital
+45 Chicago :: Big global city
+
+## city_tokyo | easy | universe=city | ref=Tokyo | v=1 | added=2026-11-30
+prompt: Name a city most like Tokyo.
+hint: Neon megacities, Japan, efficiency — whatever you think.
+dims: Japanese culture, megacity scale, technology and neon, East Asia
+why: Tokyo is a vast, neon-lit, hyper-efficient Japanese megacity. Osaka and Yokohama share its culture and food; Seoul, Taipei and Shanghai share the East Asian high-tech megacity; New York shares the scale.
+100 Osaka * :: Japan's other great city: neon, food and trains
+90 Yokohama :: Part of the same giant metropolitan area
+90 Seoul * :: Neon, high-tech East Asian capital
+80 Shanghai :: Futuristic East Asian megacity
+80 Hong Kong :: Dense, neon, skyscraper city
+80 Taipei :: East Asian city of night markets and trains
+80 Singapore :: Clean, efficient, high-tech Asian city
+80 New York City :: Huge, global megacity
+65 Kyoto :: Japanese culture, in a traditional city
+65 Beijing :: East Asian capital
+65 Shenzhen :: Futuristic tech megacity
+65 London :: Huge, global capital
+45 Bangkok :: Busy Asian capital
+45 Busan :: Big East Asian city
+45 Los Angeles :: Huge, sprawling metropolis
+30 Nara :: Japanese city, but small and traditional
+
+## city_las_vegas | easy | universe=city | ref=Las Vegas | v=1 | added=2026-11-30
+prompt: Name a city most like Las Vegas.
+hint: Casinos, nightlife, desert glitz — anything goes.
+dims: casinos and gambling, party and nightlife, desert setting, spectacle
+why: Las Vegas is the desert city of casinos, neon and nonstop partying. Macau and Atlantic City are its fellow gambling capitals; Reno is its Nevada sibling; Dubai shares the glitzy desert spectacle; Monte Carlo shares the casino glamour.
+100 Macau * :: Asia's gambling capital, with even bigger casino revenues
+90 Atlantic City :: America's other classic casino city
+90 Reno :: Nevada's other casino city
+80 Monte Carlo :: The original glamorous casino city
+80 Dubai * :: Glitzy, superlative spectacle rising from the desert
+65 Orlando :: A city built around themed resorts and entertainment
+65 Los Angeles :: Showbiz capital of celebrities and spectacle
+65 Miami :: Nightclub and pool-party city
+65 New Orleans :: Famous for all-night partying
+45 Bangkok :: Party reputation (and the setting of The Hangover Part II)
+45 Singapore :: Marina Bay Sands is one of the world's biggest casino resorts
+45 Abu Dhabi :: Lavish desert city
+45 Nashville :: Neon-lit strip of bars and a top bachelor-party destination
+45 Palm Springs :: Desert resort city
+45 Cancún :: Party resort city
+30 Phoenix :: Sprawling desert city
+
+## city_dubai | easy | universe=city | ref=Dubai | v=1 | added=2026-11-30
+prompt: Name a city most like Dubai.
+hint: Skyscrapers, luxury, desert, the Gulf — whichever you like.
+dims: Gulf region, futuristic skyline, luxury, desert setting
+why: Dubai is a glittering Gulf city of superlative skyscrapers, luxury and desert. Abu Dhabi and Doha are its Gulf siblings; Las Vegas shares the desert glitz; Singapore and Hong Kong share the gleaming trade-hub skyline.
+100 Abu Dhabi * :: Neighbouring Emirati city of oil wealth and luxury
+90 Doha :: Gulf city transformed by wealth into a futuristic skyline
+80 Kuwait City :: Oil-rich Gulf city
+80 Manama :: Gulf city with a modern skyline
+80 Las Vegas * :: Glitzy spectacle in the desert
+80 Singapore :: Gleaming global trade hub
+65 Riyadh :: Gulf capital of oil wealth and new skyscrapers
+65 Muscat :: Gulf capital on the Arabian coast
+65 Hong Kong :: Skyscraper trade hub
+65 Shanghai :: Futuristic skyline of record-breaking towers
+65 Monte Carlo :: A playground of the super-rich
+65 Miami :: Luxury and glamour
+45 Istanbul :: Crossroads between continents
+45 Macau :: Glitzy city of luxury resorts
+30 Cairo :: Middle Eastern city
+
+## city_rome | easy | universe=city | ref=Rome | v=1 | added=2026-11-30
+prompt: Name a city most like Rome.
+hint: Ancient history, Italy, food, ruins — follow your gut.
+dims: ancient history, Italian culture, architecture, faith
+why: Rome is the ancient capital of an empire, layered with ruins, churches and food. Athens is the other classical capital; Florence and Naples share its Italian heart; Istanbul was Constantinople, the later Roman capital.
+100 Athens * :: The other great ancient capital, full of classical ruins
+90 Florence :: Italian city of art and history
+80 Istanbul :: As Constantinople, it was the capital of the later Roman Empire
+80 Naples :: Italian city of history and food
+80 Paris :: Historic European capital of art and culture
+65 Jerusalem :: Ancient holy city layered with history
+65 Venice :: Historic Italian city
+65 Milan :: Another great Italian city
+65 Madrid :: Southern European capital
+65 Barcelona :: Sunny, historic Mediterranean city
+65 Vienna :: Grand imperial capital
+65 Cairo :: Ancient wonders beside a modern capital
+65 Lisbon :: Hilly, historic southern European capital
+65 Prague :: Historic European city
+45 Verona :: Has its own Roman arena
+45 Seville :: Historic southern European city
+45 Kyoto :: Ancient capital full of temples
+
+## city_amsterdam | medium | universe=city | ref=Amsterdam | v=1 | added=2026-11-30
+prompt: Name a city most like Amsterdam.
+hint: Canals, bikes, liberal culture — any of it.
+dims: canals and waterways, cycling, liberal culture, Dutch heritage
+why: Amsterdam is a liberal, cycling city of canals and gabled houses. Copenhagen shares the bikes, canals and attitude; Utrecht and Rotterdam share its Dutch culture; Bruges, Ghent and Venice share the canals.
+100 Copenhagen * :: Canals, bikes and laid-back liberal culture
+90 Utrecht :: Dutch canal city just down the line
+90 Bruges :: Canals and gabled houses
+90 Ghent :: Canals and old guild houses
+90 Venice * :: The world's most famous canal city
+80 Rotterdam :: Dutch port city
+80 Stockholm :: City spread across water
+80 Hamburg :: Canals and a busy port
+65 Brussels :: Low Countries capital
+65 Berlin :: Famously liberal, late-night city
+65 Prague :: Historic European city
+65 Strasbourg :: Canals and timbered houses
+65 St. Petersburg :: Canals — "the Venice of the North"
+45 Portland :: Bikes and liberal culture
+45 Dublin :: Northern European capital
+45 Lisbon :: Compact, charming European capital on the water
+
+## city_los_angeles | easy | universe=city | ref=Los Angeles | v=1 | added=2026-11-30
+prompt: Name a city most like Los Angeles.
+hint: Sun, beaches, Hollywood, sprawl — your choice.
+dims: sun and beaches, entertainment industry, sprawl and car culture, California
+why: Los Angeles is a sunny, sprawling, car-centric beach city and the home of Hollywood. Miami shares the sun, celebrities and Latin culture; San Diego shares Southern California; Sydney shares the beach-city lifestyle; Mumbai shares the film industry.
+100 Miami * :: Sun, beaches, celebrities and Latin culture
+90 San Diego :: Southern Californian beach city
+80 San Francisco * :: California's other big city
+80 Sydney :: Sunny, beach-loving city
+65 Las Vegas :: Entertainment and showbiz city
+65 Houston :: Sprawling, freeway city
+65 Phoenix :: Sprawling, sunny city
+65 Mexico City :: Huge, Latin-influenced metropolis
+65 Mumbai :: Home of the world's biggest film industry
+65 Rio de Janeiro :: Sprawling city of famous beaches
+45 Honolulu :: Sunny beach city
+45 Barcelona :: Sunny beach city
+45 Atlanta :: Major film and TV production hub
+45 Dubai :: Glitzy, car-centric city
+45 Tel Aviv :: Sunny beach city with a laid-back, health-conscious lifestyle
+
+## city_rio | medium | universe=city | ref=Rio de Janeiro | v=1 | added=2026-11-30
+prompt: Name a city most like Rio de Janeiro.
+hint: Beaches, carnival, mountains, Brazil — whatever fits.
+dims: beaches and mountains, carnival, Brazilian culture, harbour setting
+why: Rio is a dramatic city of beaches, mountains and carnival. Cape Town shares the mountain-meets-ocean setting; Salvador shares Brazilian carnival and beach culture; São Paulo is Brazil's other giant; Sydney shares the harbour and beaches.
+100 Cape Town * :: Mountains plunging into the ocean, beaches and a vibrant culture
+90 Salvador :: Brazilian beach city famous for its carnival
+80 Barcelona :: Beach, mountains and city in one
+80 Sydney :: Harbour city of beaches
+80 São Paulo * :: Brazil's other giant city
+65 Buenos Aires :: South American city
+65 Havana :: Latin American city of music and dance
+65 Miami :: Beach city with Latin American culture
+65 Los Angeles :: Sprawling city of famous beaches
+65 Lisbon :: Portuguese-speaking — and the royal court moved from Lisbon to Rio in 1808
+65 New Orleans :: Famous for its Carnival-style Mardi Gras
+65 Honolulu :: Beaches below mountains
+45 Hong Kong :: Harbour and hills
+45 Cartagena :: Colourful Caribbean coastal city of music and dance
+45 Mumbai :: Seafront megacity where luxury and slums sit side by side

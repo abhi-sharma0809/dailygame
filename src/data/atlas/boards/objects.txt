@@ -169,3 +169,285 @@ why: A watch tells time on your wrist. Smartwatches and clocks are the closest.
 45 Calculator :: Small digital device
 45 Compass :: Small dial instrument
 30 Calendar :: Tracks time
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## obj_car | easy | universe=object | ref=Car | v=1 | added=2026-11-30
+prompt: Name something most like a car.
+hint: Vehicles, wheels, engines — whatever comes to mind.
+dims: motor vehicle, wheels, carrying people, everyday transport
+why: A car is a four-wheeled motor vehicle for everyday travel. Vans and trucks are the same thing built bigger; go-karts and golf carts are smaller; motorcycles and buses share the road; bikes and trains share the commute.
+100 Van :: A four-wheeled motor vehicle, just bigger
+90 Truck * :: A four-wheeled motor vehicle built for hauling
+90 Go-kart :: A tiny four-wheeled motor vehicle
+80 Golf cart :: A small four-wheeled motor vehicle
+80 Bus :: Motor vehicle carrying people on the road
+80 Motorcycle * :: Motor vehicle on the same roads
+80 Tractor :: Four-wheeled motor vehicle
+65 Moped :: Small motor vehicle on the same roads
+65 Scooter (motor) :: Small motor vehicle on the same roads
+65 Bicycle * :: Everyday transport on wheels
+65 Train :: Everyday way to commute
+45 Electric scooter :: Everyday transport on wheels
+45 Segway :: Motorised personal transport
+45 Boat :: A vehicle, for water
+45 Airplane :: A vehicle, for the sky
+45 Wagon :: Four wheels and a load to carry
+30 Stroller :: Wheeled carrier for people
+30 Skateboard :: Four wheels and a ride
+
+## obj_guitar | easy | universe=object | ref=Guitar | v=1 | added=2026-11-30
+prompt: Name an object most like a guitar.
+hint: Instruments, strings, music — your call.
+dims: stringed instrument, plucked or strummed, music
+why: A guitar is a plucked and strummed stringed instrument. The ukulele and banjo are its closest strummed cousins; the bass, mandolin and sitar are plucked string instruments; violins and cellos are bowed string instruments; the piano is the other great everyday instrument.
+100 Ukulele * :: A small, strummed four-string guitar cousin
+100 Banjo :: Strummed and plucked stringed instrument
+90 Bass guitar :: The guitar's low-pitched sibling
+90 Mandolin :: Plucked stringed instrument
+90 Sitar :: Plucked stringed instrument with a long neck
+90 Violin :: Stringed instrument, played with a bow
+80 Harp :: Plucked stringed instrument
+80 Cello :: Stringed instrument with the same hollow wooden body
+65 Piano * :: The other great everyday instrument
+45 Drum :: Fellow core instrument of a rock band
+45 Microphone :: Fellow piece of a band's stage kit
+45 Harmonica :: Folk instrument often played alongside
+45 Flute :: A musical instrument, though played by blowing
+45 Saxophone :: A musical instrument, though played by blowing
+45 Trumpet :: A musical instrument, though played by blowing
+30 Record player :: Makes music in your living room
+
+## obj_piano | easy | universe=object | ref=Piano | v=1 | added=2026-11-30
+prompt: Name an object most like a piano.
+hint: Keys, instruments, music — trust your instinct.
+dims: keyboard instrument, hammers and strings, music
+why: A piano is a keyboard instrument whose keys strike strings. The electric keyboard, organ and harpsichord share the keys; the accordion has keys too; inside, a piano is a harp on its side struck by hammers like a xylophone.
+100 Electric keyboard * :: The same keys, electronic
+100 Organ :: Keyboard instrument played the same way
+90 Harpsichord :: The keyboard instrument the piano replaced
+80 Accordion :: Keyboard instrument with keys and bellows
+80 Harp :: Its strings are a harp's, laid on their side
+80 Xylophone :: Notes struck by hammers, laid out like keys
+65 Guitar * :: The other great everyday instrument
+65 Typewriter :: Keys that swing hammers
+65 Keyboard :: Rows of keys
+65 Drum :: Pianos are technically percussion instruments
+65 Music box :: Plays a melody
+45 Violin :: Stringed instrument of the classical orchestra
+45 Cello :: Stringed instrument of the classical orchestra
+45 Metronome :: Ticks away on top of the piano during practice
+30 Calculator :: Rows of keys you press
+
+## obj_book | easy | universe=object | ref=Book | v=1 | added=2026-11-30
+prompt: Name an object most like a book.
+hint: Reading, pages, stories — any connection.
+dims: pages to read, stories and information, paper
+why: A book is bound pages of writing to read. The e-reader is the digital book; notebooks, diaries and magazines are bound pages too; comic books share the stories; scrolls are the ancient book.
+100 E-reader * :: A digital book
+90 Notebook :: Bound pages between covers
+90 Magazine :: Bound pages to read
+90 Comic book :: Bound pages telling a story
+80 Diary :: Bound pages of writing
+80 Newspaper :: Pages to read
+80 Scroll :: The ancient form of a book
+80 Tablet :: Read on screen
+65 Photo album :: Bound pages of memories
+65 Calendar :: Bound pages you flip through
+65 Map :: Paper of information
+45 Letter :: Writing to read
+45 Bookshelf :: Where it lives
+45 Smartphone :: Reading on screen
+30 Pen :: What books are written with
+
+## obj_laptop | easy | universe=object | ref=Laptop | v=1 | added=2026-11-30
+prompt: Name an object most like a laptop.
+hint: Computers, screens, work — however you see it.
+dims: computer, portability, screen and keyboard
+why: A laptop is a portable computer with a screen and keyboard. A desktop computer is the same machine; a tablet is the same portable computer without the keyboard; smartphones share the portable computing; typewriters share the keyboard and the folding work machine.
+100 Computer * :: The same machine
+90 Tablet * :: Portable computer with a touchscreen
+80 Smartphone :: Pocket-sized portable computer
+65 Typewriter :: Keyboard-driven writing machine
+65 Keyboard :: The same rows of keys
+65 Monitor :: The same screen, on a desk
+65 E-reader :: Portable screen you carry around
+65 Handheld console :: Folding portable screen
+45 Television :: Screen you watch shows on
+45 Calculator :: Electronic computing device
+45 Briefcase :: Carried to work
+45 Notebook :: Opens like a notebook (laptops were once called notebook computers)
+45 Smartwatch :: Tiny wearable computer
+30 Desk :: Where it sits
+30 Projector :: Puts presentations on a screen
+
+## obj_candle | medium | universe=object | ref=Candle | v=1 | added=2026-11-30
+prompt: Name an object most like a candle.
+hint: Light, flame, wax, scent — whatever stands out.
+dims: flame, light source, wax, scent and mood
+why: A candle is a wax light with a flame, used for light, scent and mood. Lanterns and oil lamps are flame lights; lamps and torches are modern lights; incense and diffusers share the scent; crayons share the wax.
+100 Lantern * :: A flame-lit light
+90 Oil lamp :: A flame-lit light
+90 Lamp * :: Gives light to a room
+80 Flashlight :: A portable light for the dark
+80 Light bulb :: The everyday light that replaced the candle
+80 Incense :: Burned for scent
+65 Match :: Burns with a small flame
+65 Lighter :: Makes a small flame
+65 Fireplace :: Flame and mood
+65 Lava lamp :: Soft, mood-setting light
+65 Fairy lights :: Soft, cosy mood lighting
+65 Glow stick :: A small, soft light
+65 Diffuser :: Fills a room with scent, like a scented candle
+65 Air freshener :: Fills a room with scent, like a scented candle
+45 Crayon :: Made of wax
+
+## obj_couch | easy | universe=object | ref=Couch | v=1 | added=2026-11-30
+prompt: Name an object most like a couch.
+hint: Furniture, comfort, sitting — your interpretation.
+dims: upholstered seating, comfort, furniture
+why: A couch is upholstered seating for several people. The armchair is the same for one; the futon and recliner are couches by another name; the bed shares the comfort; chairs and benches share the sitting.
+100 Armchair * :: Upholstered seat for one
+90 Futon :: Couch that folds into a bed
+90 Recliner :: Padded, upholstered living-room seat
+90 Bed * :: Soft furniture for lounging and lying down
+80 Chair :: Furniture for sitting
+80 Bench :: Seat for several
+80 Bean bag :: Soft living-room seat for lounging
+65 Mattress :: Soft, padded furniture for lying on
+65 Hammock :: Somewhere to lounge and nap
+65 Ottoman :: Padded living-room furniture
+45 Stool :: Furniture for sitting
+45 Pillow :: Soft cushion, like a couch's cushions
+45 Blanket :: Cosy companion for a night on the couch
+30 Carpet :: Furniture in the living room
+80 Rocking chair :: Comfortable living-room seat
+
+## obj_pen | easy | universe=object | ref=Pen | v=1 | added=2026-11-30
+prompt: Name an object most like a pen.
+hint: Writing, drawing, office supplies — whatever fits.
+dims: writing tool, ink, stationery
+why: A pen is an ink writing tool. The pencil and marker share the writing; the quill is the original pen; crayons and chalk share the drawing; styluses write on screens.
+100 Pencil * :: Writing tool held the same way
+100 Marker :: Ink writing tool
+90 Quill :: The original ink pen
+90 Crayon :: Drawing tool held the same way
+80 Chalk :: Writing tool for boards and pavements
+80 Stylus :: Writing tool for screens
+80 Paintbrush :: Hand-held tool for making marks
+65 Typewriter :: Machine for writing
+45 Keyboard :: How we write today
+45 Eraser :: Sits next to it in every pencil case
+45 Ruler :: Sits next to it in every pencil case
+45 Notebook :: What you write in
+45 Lipstick :: Twist-up, capped tube
+30 Stapler :: Desk and office supply
+30 Chopsticks :: Thin stick held in the fingers
+
+## obj_toothbrush | easy | universe=object | ref=Toothbrush | v=1 | added=2026-11-30
+prompt: Name an object most like a toothbrush.
+hint: Brushes, bathrooms, teeth — any angle counts.
+dims: brush, dental hygiene, bathroom
+why: A toothbrush is a small bristled brush for cleaning teeth. Floss does the same job; hairbrushes, scrub brushes and makeup brushes share the bristles; toothpaste and mouthwash share the bathroom routine.
+100 Dental floss * :: Cleans your teeth too
+90 Hairbrush :: Bristled brush for grooming
+90 Scrub brush :: Bristled cleaning brush
+80 Comb :: Daily bathroom grooming tool
+80 Toothpaste :: Part of the same routine
+80 Mouthwash :: Part of the same routine
+80 Razor :: Bathroom grooming tool
+80 Paintbrush * :: Bristles on a handle
+80 Makeup brush :: Bristles on a handle
+65 Broom :: Bristles on a handle, for sweeping
+65 Cotton swab :: Small bathroom-cabinet hygiene tool
+65 Soap :: Part of the daily wash routine
+45 Sponge :: Used for scrubbing things clean
+45 Mop :: Used for scrubbing things clean
+30 Spoon :: Long handle for the mouth
+30 Pen :: Long thin handle
+
+## obj_microwave | easy | universe=object | ref=Microwave | v=1 | added=2026-11-30
+prompt: Name an object most like a microwave.
+hint: Kitchen appliances, heating, cooking — trust your gut.
+dims: heats food, kitchen appliance, box with a door
+why: A microwave is a box-shaped appliance for heating food. The oven and toaster oven do the same; the air fryer and toaster share the countertop heating; the fridge shares the box-with-a-door kitchen role.
+100 Oven * :: Heats food in a box
+100 Toaster oven :: Heats food in a box on the counter
+90 Air fryer :: Heats food on the counter
+90 Toaster :: Heats food on the counter
+80 Kettle :: Heats on the counter
+80 Slow cooker :: Cooks on the counter
+80 Rice cooker :: Cooks on the counter
+65 Refrigerator :: Kitchen box with a door
+65 Mini fridge :: Box with a door
+65 Dishwasher :: Built-in kitchen appliance with a door
+65 Blender :: Countertop kitchen appliance
+65 Coffee maker :: Countertop kitchen appliance
+65 Grill :: Cooks and heats food
+45 Television :: Box with a glowing window
+45 Washing machine :: Box with a door and a spinning inside
+30 Vending machine :: Box of food
+
+## obj_vacuum | easy | universe=object | ref=Vacuum cleaner | v=1 | added=2026-11-30
+prompt: Name something most like a vacuum cleaner.
+hint: Cleaning, suction, appliances — however you read it.
+dims: cleaning floors, suction and air, household appliance
+exclude: Robot vacuum
+why: A vacuum cleaner is a motorised appliance that sucks up dirt. The broom, mop and dustpan do the same job; leaf blowers and hairdryers move air with a motor; lawn mowers share the push-along chore.
+100 Broom * :: Cleans the floor
+90 Mop :: Cleans the floor
+90 Dustpan :: Picks up dirt
+90 Leaf blower :: Motorised air for cleaning up
+80 Feather duster :: Cleans dust from the house
+80 Pressure washer :: Motorised cleaning machine
+80 Lawn mower :: Noisy, push-along chore
+80 Hairdryer :: Motorised fan pushing air through a nozzle
+65 Fan :: Motor spinning to move air
+65 Air purifier :: Sucks in and filters air
+65 Washing machine :: Household cleaning appliance
+65 Dishwasher :: Household cleaning appliance
+45 Air conditioner :: Appliance that moves air around the house
+45 Straw :: Works by suction
+30 Carpet :: What it spends its life cleaning
+
+## obj_headphones | easy | universe=object | ref=Headphones | v=1 | added=2026-11-30
+prompt: Name an object most like headphones.
+hint: Music, ears, gadgets — choose your angle.
+dims: plays sound, worn on the ears, gadget
+why: Headphones play sound over your ears. A Bluetooth speaker plays the same music out loud; earmuffs, hearing aids and earplugs are also worn on the ears; Walkmans and radios share the music.
+100 Bluetooth speaker * :: Plays your music, out loud
+90 Earmuffs :: Worn over the ears
+90 Hearing aid :: Sound in your ear
+80 Earplugs :: In the ears
+80 Walkman :: The original personal music player
+65 Microphone :: Audio gear, for recording instead of listening
+65 Radio :: Plays music and talk
+65 Record player :: Plays your music
+65 Stethoscope :: Earpieces for listening closely
+65 Home phone :: Held to the ear
+65 Walkie-talkie :: Lets you hear voices from far away
+65 Smartphone * :: What headphones plug into
+45 Smartwatch :: Wearable tech gadget
+45 Sunglasses :: Accessory worn on the head
+45 Hat :: On your head
+
+## obj_sunglasses | easy | universe=object | ref=Sunglasses | v=1 | added=2026-11-30
+prompt: Name an object most like sunglasses.
+hint: Eyes, sun, accessories — anything goes.
+dims: worn over the eyes, sun protection, accessory
+why: Sunglasses shade your eyes from the sun. Glasses and goggles share the frames over the eyes; visors and hats share the shade; sunscreen and umbrellas share the sun protection.
+100 Glasses * :: Lenses on frames over the eyes
+100 Goggles :: Lenses over the eyes
+90 Visor :: Shades the eyes
+80 Contact lenses :: Lenses for the eyes
+80 Monocle :: Lens for the eye
+80 Hat * :: Shades the eyes
+80 Sunscreen :: Protects you from the sun
+80 Umbrella :: Shades you from the sun
+65 Binoculars :: Lenses for the eyes
+65 Mask :: Worn over the face
+65 VR headset :: Worn over the eyes
+45 Telescope :: Lenses you look through
+45 Camera :: Lenses that handle light
+45 Headphones :: Accessory worn on the head
+45 Watch :: Everyday fashion accessory

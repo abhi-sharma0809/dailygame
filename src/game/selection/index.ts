@@ -71,23 +71,62 @@ export function dailyCategories(n: number): CategoryId[] {
   return Array.from({ length: k }, (_, i) => cats[(((n * k + i) % cats.length) + cats.length) % cats.length]);
 }
 
+/* Questions join the rotation in "eras": the original bank is era 0, and every
+ * distinct `added=` date starts a new era. A day's draw only ever uses the
+ * questions of its era, and each era keeps every pick made before it began,
+ * so adding questions never changes a past (or today's) Daily Quest. */
+
+/** Day numbers on which each era starts (era 0 starts at the epoch). */
+function eraStarts(): number[] {
+  const days = [...new Set(QUESTIONS.map((q) => q.added).filter(Boolean))].map(dayNumber).filter((d) => d > 0).sort((a, b) => a - b);
+  return [0, ...days];
+}
+
+function eraOf(n: number): number {
+  const starts = eraStarts();
+  let e = 0;
+  while (e + 1 < starts.length && starts[e + 1] <= n) e++;
+  return e;
+}
+
+/** A category's questions available in an era, in a stable order. */
+function eraPool(cat: CategoryId, era: number): QuestionDef[] {
+  const start = eraStarts()[era];
+  return QUESTIONS.filter((q) => q.category === cat && (!q.added || dayNumber(q.added) <= start)).sort((a, b) => a.id.localeCompare(b.id));
+}
+
+/** Interleave the pool's difficulty buckets (shuffled) so a cycle mixes easy, medium and hard. */
+function interleave(pool: QuestionDef[], rand: () => number): QuestionDef[] {
+  const buckets = DIFFS.map((d) => shuffle(pool.filter((q) => q.difficulty === d), rand));
+  const order = shuffle([0, 1, 2], rand);
+  const out: QuestionDef[] = [];
+  while (buckets.some((b) => b.length)) for (const i of order) if (buckets[i].length) out.push(buckets[i].shift()!);
+  return out;
+}
+
 const seqCache = new Map<string, QuestionDef[]>();
 
-/** A category's question order for one cycle; later cycles reshuffle only within small chunks, so repeats stay far apart. */
-function categorySequence(cat: CategoryId, cycle: number, salt: string): QuestionDef[] {
-  const key = `${salt}|${cat}|${cycle}`;
+/** An era's question order for one cycle; later cycles reshuffle only within small chunks, so repeats stay far apart. */
+function categorySequence(cat: CategoryId, era: number, cycle: number, salt: string): QuestionDef[] {
+  const key = `${salt}|${cat}|${era}|${cycle}`;
   const hit = seqCache.get(key);
   if (hit) return hit;
   let out: QuestionDef[];
-  if (cycle === 0) {
-    const rand = mulberry32(hashString(`${salt}:${cat}`));
-    const buckets = DIFFS.map((d) => shuffle(QUESTIONS.filter((q) => q.category === cat && q.difficulty === d).sort((a, b) => a.id.localeCompare(b.id)), rand));
-    const order = shuffle([0, 1, 2], rand);
-    out = [];
-    while (buckets.some((b) => b.length)) for (const i of order) if (buckets[i].length) out.push(buckets[i].shift()!);
+  if (cycle === 0 && era === 0) {
+    // the original draw — byte-for-byte what every pre-expansion day used
+    out = interleave(eraPool(cat, 0), mulberry32(hashString(`${salt}:${cat}`)));
+  } else if (cycle === 0) {
+    // unseen questions first (new ones and any the last era never reached), then the rest oldest-seen first
+    const before = usesBefore(cat, eraStarts()[era]);
+    const lastSeen = new Map<string, number>();
+    for (let k = 0; k < before; k++) lastSeen.set(pick(cat, k, salt, era - 1).id, k);
+    const pool = eraPool(cat, era);
+    const fresh = interleave(pool.filter((q) => !lastSeen.has(q.id)), mulberry32(hashString(`${salt}:${cat}:era${era}`)));
+    const seen = pool.filter((q) => lastSeen.has(q.id)).sort((a, b) => lastSeen.get(a.id)! - lastSeen.get(b.id)!);
+    out = [...fresh, ...seen];
   } else {
-    const prev = categorySequence(cat, cycle - 1, salt);
-    const rand = mulberry32(hashString(`${salt}:${cat}:${cycle}`));
+    const prev = categorySequence(cat, era, cycle - 1, salt);
+    const rand = mulberry32(hashString(era === 0 ? `${salt}:${cat}:${cycle}` : `${salt}:${cat}:era${era}:${cycle}`));
     out = [];
     const chunk = Math.max(2, Math.floor(prev.length / 4));
     for (let i = 0; i < prev.length; i += chunk) out.push(...shuffle(prev.slice(i, i + chunk), rand));
@@ -108,9 +147,13 @@ function usesBefore(cat: CategoryId, n: number): number {
   return count;
 }
 
-function pick(cat: CategoryId, k: number, salt: string): QuestionDef {
-  const len = QUESTIONS.filter((q) => q.category === cat).length;
-  return categorySequence(cat, Math.floor(k / len), salt)[k % len];
+/** The k-th question drawn for a category, under the rules of `era`. */
+function pick(cat: CategoryId, k: number, salt: string, era: number): QuestionDef {
+  const before = era === 0 ? 0 : usesBefore(cat, eraStarts()[era]);
+  if (k < before) return pick(cat, k, salt, era - 1);
+  const j = k - before;
+  const len = eraPool(cat, era).length;
+  return categorySequence(cat, era, Math.floor(j / len), salt)[j % len];
 }
 
 /**
@@ -124,7 +167,7 @@ export const DAILY_SEED = 'kinship-daily-v1';
 export function dailyQuestionIds(key: string, salt = DAILY_SEED): string[] {
   const n = Math.max(0, dayNumber(key));
   return dailyCategories(n)
-    .map((cat, i) => ({ q: pick(cat, usesBefore(cat, n), salt), i }))
+    .map((cat, i) => ({ q: pick(cat, usesBefore(cat, n), salt, eraOf(n)), i }))
     .sort((a, b) => DIFF_RANK[a.q.difficulty] - DIFF_RANK[b.q.difficulty] || a.i - b.i)
     .map(({ q }) => q.id);
 }

@@ -159,3 +159,298 @@ why: Alpine skiing is racing down snowy slopes on skis. Snowboarding is its sibl
 45 Ice hockey :: Winter sport
 45 Figure skating :: Winter sport
 30 Cycling :: Downhill speed
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## sport_american_football | easy | universe=sport | ref=American football | v=1 | added=2026-11-30
+prompt: Name a sport most like American football.
+hint: Tackles, oval balls, touchdowns — any connection counts.
+dims: shared rules and origin, tackling and contact, oval ball, team play
+why: American football is a full-contact game of downs, passes and tackles. Canadian football is nearly the same game; flag football is its non-contact version; both rugby codes share the oval ball and the tackling it grew out of.
+100 Canadian football * :: Nearly identical game, with three downs and a bigger field
+90 Flag football :: The same plays and passes, with flags instead of tackles
+90 Rugby union * :: The game American football grew out of: oval ball, tackles, tries
+90 Rugby league :: Oval ball, sets of tackles a lot like downs
+80 Australian rules football :: Hard-hitting contact game with an oval ball
+65 Gaelic football :: Contact football played with the hands and feet
+65 Lacrosse :: Physical, padded, helmeted field sport
+65 Ice hockey :: Hard-hitting, helmeted team sport
+45 Soccer :: Shares the name "football"
+45 Basketball :: Big American pro league sport
+45 Baseball :: Big American pro league sport
+45 Kabaddi :: A raider tries to break through tacklers
+45 Wrestling :: Linemen grapple like wrestlers
+30 Sumo :: Huge players pushing each other back
+65 Ultimate frisbee :: Throwing downfield to a receiver in an end zone
+
+## sport_rugby | medium | universe=sport | ref=Rugby union | v=1 | added=2026-11-30
+prompt: Name a sport most like rugby.
+hint: Tackles, scrums, oval balls — however you see it.
+dims: shared origin and rules, tackling, oval ball, team play
+why: Rugby union is a full-contact team game of passing backwards, tackling and scrums. Rugby league split from it in 1895; American and Canadian football grew out of it; Aussie rules and Gaelic football share the hand-and-foot contact game.
+100 Rugby league * :: The same game after an 1895 split, with fewer players and no rucks
+90 American football * :: Grew out of rugby: oval ball, tackles, touchdowns
+80 Canadian football :: Also grew out of rugby
+80 Australian rules football :: Hard-hitting, oval-ball contact game
+80 Gaelic football :: Contact football using hands and feet
+65 Soccer :: Born at the same English schools
+65 Flag football :: Running and passing an oval ball
+45 Lacrosse :: Physical field team sport
+45 Ice hockey :: Physical team sport
+45 Hurling :: Fast, physical Irish field sport
+45 Water polo :: Brutally physical team sport
+45 Handball :: Physical team ball game
+30 Netball :: Commonwealth team sport
+45 Kabaddi :: Tackling to stop a raider breaking through
+45 Wrestling :: Grappling power, like in rucks and tackles
+
+## sport_cricket | medium | universe=sport | ref=Cricket | v=1 | added=2026-11-30
+prompt: Name a sport most like cricket.
+hint: Bats, balls, innings — your call.
+dims: bat-and-ball game, innings, bowling or pitching, culture
+why: Cricket is a bat-and-ball game of innings, bowling and running between wickets. Baseball and rounders share the batting, fielding and innings; softball and stickball are baseball's cousins; polo and croquet share its leisurely, upper-class English lawn heritage.
+100 Baseball * :: Bat, ball, innings, fielding and runs
+100 Rounders :: The English bat-and-ball game cricket grew alongside
+90 Softball :: Bat-and-ball game of innings
+80 Stickball :: Street bat-and-ball game
+65 Kickball :: Bat-and-ball rules, with a kick
+45 Golf :: Long, gentlemanly and tradition-bound
+45 Croquet :: Genteel English lawn game
+45 Field hockey :: Commonwealth stick-and-ball game
+45 Polo :: Upper-class English summer game
+45 Tennis :: Genteel, white-clothed summer sport
+45 Hurling :: A stick-and-ball game
+30 Darts :: A British pub favourite
+30 Chess :: A long, slow game of strategy that can last for days
+30 Bowling :: The bowler knocks over the wicket, like pins
+30 Badminton :: Garden-party sport spread by the British Empire
+
+## sport_swimming | easy | universe=sport | ref=Swimming | v=1 | added=2026-11-30
+prompt: Name a sport most like swimming.
+hint: Water, racing, Olympics — whatever comes first.
+dims: in the water, racing, Olympic aquatics, endurance
+why: Swimming is racing through water under your own power. Diving, water polo and artistic swimming share the pool and Olympic aquatics; triathlon includes a swim; rowing and canoeing race on water; running and cycling share the endurance racing.
+100 Diving * :: Same pool and the same Olympic aquatics programme
+90 Water polo :: A team game played while swimming
+90 Synchronized swimming :: Swimming as a judged art
+90 Triathlon :: Starts with a swim
+80 Rowing :: Racing on water
+65 Canoeing :: Racing on water
+65 Surfing :: Paddling out through the waves
+65 Marathon * :: Endurance racing over long distances
+65 Track and field :: Olympic racing against the clock
+65 Cycling :: Endurance racing against the clock
+65 Speed skating :: Racing in lanes against the clock
+45 Water skiing :: Sport on the water
+45 Sailing :: Sport on the water
+45 Windsurfing :: Sport on the water
+45 Kitesurfing :: Sport on the water
+
+## sport_surfing | easy | universe=sport | ref=Surfing | v=1 | added=2026-11-30
+prompt: Name a sport most like surfing.
+hint: Boards, waves, tricks — anything goes.
+dims: riding a board, waves, balance, board-sport culture
+why: Surfing is riding waves on a board. Bodyboarding and paddleboarding ride the same waves; windsurfing, kitesurfing and wakeboarding ride the water with help; skateboarding and snowboarding grew out of surfing.
+100 Bodyboarding * :: Riding the same waves on a smaller board
+90 Stand-up paddleboarding :: Standing on a board on the water
+90 Windsurfing :: Riding a board on the water
+90 Kitesurfing :: Riding a board on the water
+90 Wakeboarding :: Riding a board on the water
+90 Skateboarding * :: Invented by surfers to "surf" the streets
+90 Snowboarding :: Riding a board down a mountain
+80 Water skiing :: Riding the water
+65 Sailing :: Sport on the open sea, riding wind and waves
+65 Skiing :: Balance and carving
+65 Swimming :: In the water
+45 Canoeing :: On the water
+45 Diving :: In the water
+45 BMX :: Tricks and board-sport style culture
+30 Climbing :: Outdoor adventure sport
+
+## sport_table_tennis | easy | universe=sport | ref=Table tennis | v=1 | added=2026-11-30
+prompt: Name a sport most like table tennis.
+hint: Rackets, nets, tables — trust your gut.
+dims: racket sport, net, small court or table, speed and spin
+why: Table tennis is fast racket play across a net on a table. Tennis is its full-size model; badminton, pickleball and padel share the racket-and-net rally; squash shares the speed; teqball even shares the curved table.
+100 Tennis * :: Its full-size model
+90 Badminton * :: Fast racket-and-net rallies
+90 Pickleball :: Paddle-and-net rallies on a small court
+80 Paddle tennis :: Paddle racket sport
+80 Squash :: Fast, close-quarters racket sport
+80 Racquetball :: Fast, close-quarters racket sport
+80 Platform tennis :: Paddle racket sport
+80 Teqball :: Played over a curved table, like a ping-pong table
+65 Real tennis :: Original racket sport
+45 Volleyball :: Rallying a ball across a net
+45 Pool :: Also played on a table, often in the same rec room
+45 Sepak takraw :: Net rally sport
+30 Darts :: Bar-room precision sport
+45 Fencing :: Lightning-fast one-on-one reflex duels
+30 Shuffleboard :: Table-sized precision game
+
+## sport_bowling | easy | universe=sport | ref=Bowling | v=1 | added=2026-11-30
+prompt: Name a sport most like bowling.
+hint: Rolling, pins, bar games, precision — your choice.
+dims: rolling a ball at a target, precision, social bar sport
+why: Bowling is rolling a ball to knock down pins. Skittles is its ancestor; lawn bowls and bocce share the rolling; curling shares the sliding throw; darts, pool and cornhole share the casual precision.
+100 Skittles :: The original game of rolling a ball at pins
+90 Lawn bowls * :: Rolling balls at a target
+90 Bocce :: Rolling balls at a target
+90 Curling * :: Sliding a stone down a lane at a target
+80 Shuffleboard :: Sliding discs down a lane at a target
+80 Darts :: Casual pub precision sport
+80 Pool :: Casual bar precision sport
+80 Cornhole :: Casual precision sport
+80 Horseshoes :: Casual throwing at a target
+65 Mini golf :: Casual precision fun
+65 Golf :: Precision sport of getting a ball to a target
+65 Croquet :: Knocking balls at targets
+45 Archery :: Precision aiming at a target
+45 Disc golf :: Casual precision throwing at a target
+30 Shooting :: Pure aim-and-release precision
+
+## sport_mma | medium | universe=sport | ref=Mixed martial arts | v=1 | added=2026-11-30
+prompt: Name a sport most like MMA.
+hint: Combat sports, striking, grappling — any angle.
+dims: full-contact combat, striking, grappling
+why: MMA mixes striking and grappling in full-contact fights. Kickboxing and Muay Thai are its stand-up game; jiu-jitsu and wrestling are its ground game; boxing is the classic combat sport; judo and karate are the martial arts it borrows from.
+100 Kickboxing * :: Full-contact fist and foot striking, like MMA's stand-up game
+90 Muay Thai :: Elbows, knees and clinches
+90 Brazilian jiu-jitsu :: The ground game of MMA
+90 Wrestling :: The takedown game of MMA
+90 Boxing * :: The classic full-contact combat sport
+80 Judo :: Throws and holds
+80 Karate :: Striking martial art many MMA fighters train in
+80 Taekwondo :: Kicking martial art
+65 Sumo :: Full-contact combat sport of strength and grappling
+65 Capoeira :: Brazilian martial art of kicks and acrobatics
+45 Kendo :: Combat sport, though with bamboo swords
+45 Fencing :: Combat sport, though with swords
+45 Arm wrestling :: One-on-one strength contest
+80 Sambo :: Russian combat sport of throws and holds, a common MMA base
+30 Tug of war :: Raw contest of strength
+
+## sport_cycling | easy | universe=sport | ref=Cycling | v=1 | added=2026-11-30
+prompt: Name a sport most like cycling.
+hint: Bikes, endurance, racing — whatever fits.
+dims: bikes, endurance racing, team tactics, aerodynamics
+why: Cycling is endurance racing on a bike. BMX is racing on a bike too; triathlon includes a ride; running, rowing and cross-country skiing share the endurance; speed skating shares the tuck and the draft.
+100 BMX * :: Racing on a bike
+90 Triathlon :: Includes a long ride
+80 Marathon * :: Endurance road racing
+80 Speed skating :: Low aerodynamic tuck and drafting
+80 Rowing :: Endurance racing that burns the legs and lungs
+80 Cross-country skiing :: Endurance racing that burns the legs and lungs
+65 Motocross :: Racing on two wheels
+65 Skateboarding :: Wheels and tricks
+65 Swimming :: Endurance racing against the clock
+65 Track and field :: Racing against the clock
+45 Roller derby :: Racing on wheels
+45 Horse racing :: Racing at speed
+45 Formula 1 :: Racing with team tactics and slipstreaming
+30 Climbing :: Lung-burning endurance effort uphill
+30 Rallying :: Racing long stages on open roads
+
+## sport_gymnastics | medium | universe=sport | ref=Gymnastics | v=1 | added=2026-11-30
+prompt: Name a sport most like gymnastics.
+hint: Flips, judging, acrobatics — trust your instinct.
+dims: acrobatic flips, judged routines, Olympic sport
+why: Gymnastics is acrobatic, judged routines. Trampolining is its Olympic sibling; diving and figure skating share the judged flips and spins; cheerleading and parkour share the tumbling.
+100 Trampolining :: Gymnastics' Olympic sibling: judged flips in the air
+90 Diving :: Judged flips and twists
+90 Figure skating * :: Judged acrobatic routines
+90 Cheerleading :: Tumbling and stunts
+80 Parkour :: Acrobatic flips and vaults
+80 Synchronized swimming :: Judged, choreographed routines
+65 Dancesport :: Judged, choreographed routines
+65 Capoeira :: Acrobatic martial art
+45 Ski jumping :: Judged on flight and landing
+45 Weightlifting :: Olympic sport of strength and technique
+45 Climbing :: Strength and body control
+45 Skateboarding :: Judged on tricks and flips
+45 Snowboarding :: Judged aerial flips and twists
+45 BMX :: Judged freestyle flips
+30 Track and field :: The other Olympic showpiece sport
+
+## sport_f1 | medium | universe=sport | ref=Formula 1 | v=1 | added=2026-11-30
+prompt: Name a sport most like Formula 1.
+hint: Speed, motors, racing — any connection.
+dims: motor racing, open-wheel cars, speed, technology
+why: Formula 1 is open-wheel motor racing at the top of the technology tree. IndyCar is open-wheel racing too; NASCAR and MotoGP share the motor racing; karting is where drivers start; bobsleigh shares the speed and tiny margins.
+100 IndyCar * :: Open-wheel single-seater racing
+90 NASCAR * :: Motor racing at top speed on a circuit
+90 MotoGP :: Top-class motor racing on two wheels
+80 Karting :: Where almost every F1 driver started
+80 Rallying :: Motor racing against the clock
+65 Motocross :: Motor racing, on dirt bikes
+65 Cycling :: Team tactics and slipstreaming
+65 Horse racing :: Racing, with a champion and a team behind them
+65 Bobsleigh :: Speed and tiny margins
+45 Luge :: Extreme speed where hundredths of a second count
+45 Skeleton :: Extreme speed where hundredths of a second count
+45 Sailing :: High-tech, big-money racing
+30 Esports :: Sim racing is F1's virtual twin
+30 Speed skating :: Racing round a circuit at high speed
+
+## sport_chess | medium | universe=sport | ref=Chess | v=1 | added=2026-11-30
+prompt: Name a sport most like chess.
+hint: Strategy, boards, mind games — whichever you like.
+dims: strategy board game, mind sport, competition
+why: Chess is a strategic board game. Checkers, Go and shogi are its fellow strategy board games; backgammon and bridge share the competitive mind game; curling is nicknamed "chess on ice".
+100 Checkers * :: Strategy board game
+100 Go :: Ancient strategy board game
+90 Shogi :: The Japanese form of chess
+80 Backgammon :: Board game of strategy
+65 Bridge :: Competitive mind sport played in tournaments
+65 Poker :: Mind game of reading your opponent
+65 Esports :: Competitive strategy on screen
+65 Curling :: Nicknamed "chess on ice"
+65 Chess boxing :: Rounds of chess alternating with rounds of boxing
+45 Fencing :: Move and counter-move
+45 Pool :: Angles and planning
+30 Tennis :: A cerebral one-on-one sport
+45 Boxing :: One-on-one battle of wits, sometimes called "chess with fists"
+30 Table tennis :: Fast one-on-one duel of anticipation
+30 Golf :: Thinking several shots ahead
+
+## sport_curling | hard | universe=sport | ref=Curling | v=1 | added=2026-11-30
+prompt: Name a sport most like curling.
+hint: Ice, sliding, targets — your interpretation.
+dims: sliding at a target, precision, ice, team strategy
+why: Curling is sliding stones to a target on ice. Shuffleboard is the same sliding-to-target game; lawn bowls and bocce share the throwing close to a target; bowling shares the lane; chess shares the strategy.
+100 Shuffleboard :: Sliding discs at a scoring target
+90 Lawn bowls * :: Rolling balls close to a target
+90 Bocce :: Throwing balls close to a target
+80 Bowling * :: Sending a ball down a lane
+80 Cornhole :: Throwing at a target
+65 Ice hockey :: Ice and team sport
+65 Darts :: Precision aiming at a target with rings
+65 Pool :: Precision and planning several shots ahead
+65 Golf :: Precision and etiquette
+65 Chess :: Strategy — curling is called "chess on ice"
+45 Figure skating :: Winter sport on ice
+45 Speed skating :: Winter sport on ice
+45 Bobsleigh :: Winter sliding sport
+45 Archery :: Precision aiming at a target of rings
+30 Mini golf :: Gentle precision sport
+
+## sport_figure_skating | medium | universe=sport | ref=Figure skating | v=1 | added=2026-11-30
+prompt: Name a sport most like figure skating.
+hint: Ice, artistry, jumps — whatever stands out.
+dims: judged artistry, skating, jumps and spins
+why: Figure skating is judged artistic skating with jumps and spins. Artistic roller skating is the same on wheels; gymnastics and dancesport share the judged artistry; speed skating and ice hockey share the ice.
+100 Roller skating :: Artistic skating on wheels
+90 Gymnastics * :: Judged acrobatic artistry
+90 Dancesport :: Judged partner dancing
+80 Synchronized swimming :: Judged artistry set to music
+80 Speed skating :: Skating on ice
+80 Diving :: Judged acrobatics with spins
+65 Cheerleading :: Tumbling and stunts
+65 Ice hockey * :: Sport on skates
+65 Snowboarding :: Judged spins and jumps
+65 Skateboarding :: Judged spins and jumps
+65 Trampolining :: Judged flips and twists
+45 Skiing :: Graceful winter sport in the mountains
+45 Ski jumping :: Winter sport judged on style
+45 Curling :: Winter sport on ice
+30 Water skiing :: Judged tricks gliding over a surface

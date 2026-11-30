@@ -210,3 +210,347 @@ why: Toy Story is a Pixar buddy adventure about the secret life of toys. Monster
 45 Finding Nemo :: Pixar quest
 45 Despicable Me :: Animated comedy
 30 Big :: Toys and childhood
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## movie_star_wars | easy | universe=movie | ref=Star Wars | v=1 | added=2026-11-30
+prompt: Name a movie most like Star Wars.
+hint: Space opera, chosen ones, epic adventure — any connection counts.
+dims: space opera, hero's journey, franchise, influences
+why: Star Wars is a space-opera hero's journey: a farm boy, a wise mentor, rebels and an evil empire. Its own sequels match best; Dune, Flash Gordon and The Hidden Fortress are what it borrowed from; Guardians of the Galaxy and Star Trek share the space adventure; The Lord of the Rings shares the hero's journey.
+100 The Empire Strikes Back * :: The direct sequel, continuing the same story
+90 Rogue One :: Set just before it, leading straight into its opening scene
+90 Star Wars: The Force Awakens :: Deliberately retells the same story for a new generation
+90 Dune :: Desert planet, chosen one and galactic empire — a key influence on Star Wars
+80 Guardians of the Galaxy :: Ragtag rogues on a fun space adventure
+80 Star Trek (2009) :: Big-screen space adventure
+80 The Lord of the Rings: The Fellowship of the Ring :: Humble hero, wise wizard mentor, quest against a dark lord
+65 Flash Gordon :: The space serial George Lucas wanted to remake before he made Star Wars
+65 The Hidden Fortress :: The Kurosawa film whose two bickering peasants inspired R2-D2 and C-3PO
+65 Spaceballs :: Mel Brooks' parody of it
+65 The Fifth Element :: Colourful space-opera adventure
+65 Avatar :: Epic sci-fi adventure on another world
+65 The Matrix :: Chosen one and mentor against an empire
+65 Indiana Jones and the Raiders of the Lost Ark :: George Lucas and Harrison Ford's other adventure classic
+45 Harry Potter and the Philosopher's Stone :: Orphan chosen one against a dark lord
+45 Galaxy Quest :: Space-adventure comedy that lovingly spoofs the genre
+45 2001: A Space Odyssey :: Landmark space film
+45 Blade Runner :: Harrison Ford sci-fi classic
+30 E.T. the Extra-Terrestrial :: Sci-fi blockbuster from the same era
+
+## movie_jaws | easy | universe=movie | ref=Jaws | v=1 | added=2026-11-30
+prompt: Name a movie most like Jaws.
+hint: Sharks, killer creatures, suspense — trust your first thought.
+dims: shark attack, creature suspense, director, man versus nature
+why: Jaws is Spielberg's shark-terror thriller about a beach town hunted by a great white. Its sequel and other shark films are closest; Jurassic Park and Alien share the hidden-predator suspense; Orca and The Birds share the nature-attacks premise.
+100 Jaws 2 :: Direct sequel: the same town, another great white
+90 The Meg * :: A giant prehistoric shark terrorising swimmers
+90 Deep Blue Sea :: Sharks hunting people
+90 The Shallows :: A lone surfer stalked by a great white
+80 Jurassic Park * :: Spielberg's other creature-terror blockbuster
+80 Alien :: An unseen predator picking off victims one by one
+80 Orca :: A killer whale hunting the men who hunt it
+80 Piranha :: Killer fish turned loose on a holiday crowd
+80 Open Water :: Divers stranded among sharks
+65 Lake Placid :: A giant crocodile terrorising a lake
+65 Crawl :: Alligators hunting people in a flood
+65 Anaconda :: A giant snake hunting an expedition
+65 Tremors :: Hidden monsters attacking from underneath
+65 The Birds :: Nature turning on a small coastal town
+65 Moby Dick :: A captain's obsessive hunt for a great sea beast
+45 Sharknado :: Sharks, played for laughs
+45 Godzilla :: A monster rising from the sea
+45 King Kong :: A giant beast terrorising humans
+30 Finding Nemo :: Its shark Bruce is named after Jaws' mechanical shark
+
+## movie_godfather | medium | universe=movie | ref=The Godfather | v=1 | added=2026-11-30
+prompt: Name a movie most like The Godfather.
+hint: Mob families, crime sagas, classic cinema — whatever you'd say.
+dims: mafia family, crime saga, era and style, cast and director
+why: The Godfather is an epic about a Mafia family and a son who becomes its ruthless head. Its sequel is closest; Goodfellas, The Irishman and Once Upon a Time in America are the other great mob sagas; Scarface and American Gangster follow a criminal's rise.
+100 The Godfather Part II * :: The direct sequel, continuing the Corleone story
+90 Goodfellas * :: The other great mob epic
+90 The Irishman :: A sprawling, ageing mob saga with Al Pacino and Robert De Niro
+90 Once Upon a Time in America :: Decades-spanning gangster epic
+80 Scarface :: Al Pacino as a ruthless crime boss on the rise
+80 Casino :: Scorsese's mob epic
+80 The Departed :: Mob crime thriller
+80 Donnie Brasco :: Al Pacino in an intimate mob story
+80 Road to Perdition :: A mob family torn apart by loyalty and betrayal
+65 Gangs of New York :: Crime gangs in the making of America
+65 The Untouchables :: Prohibition-era gangsters versus the law
+65 American Gangster :: A criminal's rise to power
+65 Mean Streets :: Scorsese's early film about small-time New York mobsters
+45 Pulp Fiction :: Crime classic about mob bosses and hitmen
+45 Heat :: Al Pacino and Robert De Niro crime classic
+
+## movie_elf | easy | universe=movie | ref=Elf | v=1 | added=2026-11-30
+prompt: Name a movie most like Elf.
+hint: Christmas comedy, fish out of water, Will Ferrell — your pick.
+dims: Christmas comedy, innocent outsider, New York setting, Santa lore
+why: Elf is a Christmas comedy about an innocent man raised by elves who goes to New York to find his father. The Santa Clause and Miracle on 34th Street share the Santa-in-the-real-world fun; Enchanted is the same innocent fairy-tale outsider loose in New York; Christmas Vacation and Home Alone 2 share the festive comedy.
+100 The Santa Clause * :: Comedy about Santa's world colliding with ordinary life
+90 Miracle on 34th Street :: Santa in New York, defended in court and working in a department store
+90 Enchanted :: An innocent fairy-tale character loose in New York
+90 National Lampoon's Christmas Vacation :: Beloved Christmas comedy
+80 Home Alone 2: Lost in New York :: Christmas comedy in New York City
+80 Fred Claus :: Christmas comedy about Santa's family
+80 Arthur Christmas :: Funny animated look at life at the North Pole
+80 How the Grinch Stole Christmas (2000) :: Live-action Christmas comedy with a big comic lead
+80 Jingle All the Way :: Frantic Christmas comedy
+80 Big :: A childlike man in New York
+80 Klaus :: Charming Santa origin story
+65 Home Alone * :: Christmas comedy classic
+65 The Polar Express :: Christmas adventure to the North Pole
+65 A Christmas Story :: Christmas comedy classic
+65 Step Brothers :: Will Ferrell playing a man-child again
+65 Love Actually :: Christmas favourite watched every December
+45 Bad Santa :: Christmas comedy, but crude
+
+## movie_barbie | easy | universe=movie | ref=Barbie | v=1 | added=2026-11-30
+prompt: Name a movie most like Barbie.
+hint: Toys, pink comedy, fantasy versus reality — whatever you see.
+dims: toy-brand comedy, fantasy world meets reality, feminist comedy, director
+why: Barbie is a candy-coloured comedy in which a doll leaves her perfect world for the real one. The Lego Movie is the same toy-brand meta comedy; Enchanted and The Truman Show share the perfect-world-meets-reality premise; Legally Blonde shares the pink, girl-power comedy.
+100 The Lego Movie * :: A toy-brand comedy where a toy world collides with the real one
+90 Enchanted :: A perfect fantasy heroine thrown into the real world
+90 Legally Blonde * :: Pink, smart, girl-power comedy
+80 The Truman Show :: Discovering your perfect world isn't real
+80 Pleasantville :: An idealised world thrown off balance by change
+80 Toy Story :: Toys come to life
+80 Mean Girls :: Pink-clad comedy about girls and social roles
+80 Clueless :: Bright, satirical comedy about a privileged blonde heroine
+65 Oppenheimer :: Its "Barbenheimer" release-day partner
+65 Little Women (2019) :: Greta Gerwig's previous film
+65 Lady Bird :: Greta Gerwig's film about growing up
+65 Free Guy :: A character discovers his world is artificial
+65 Poor Things :: A woman discovering the world and herself
+65 Mamma Mia! :: Bright, joyful musical comedy
+45 The Wizard of Oz :: A journey from a colourful fantasy land
+45 The Devil Wears Prada :: Fashion-forward comedy about a woman finding herself
+
+## movie_bttf | easy | universe=movie | ref=Back to the Future | v=1 | added=2026-11-30
+prompt: Name a movie most like Back to the Future.
+hint: Time travel, '80s adventure, comedy — any of it.
+dims: time-travel comedy, '80s blockbuster, teen hero, Amblin adventure
+why: Back to the Future is a time-travel comedy about a teen stranded in his parents' high-school years. Its sequel is closest; Peggy Sue Got Married shares the trip back to high school in an earlier decade; Bill & Ted and Hot Tub Time Machine share the time-travel comedy.
+100 Back to the Future Part II * :: The direct sequel, with more time-travel comedy
+90 Peggy Sue Got Married :: A grown woman is sent back to her own 1960s high-school days
+90 Bill & Ted's Excellent Adventure :: Teen time-travel comedy
+80 Hot Tub Time Machine :: Time-travel comedy back to the 1980s
+80 About Time :: Time travel used to fix your own life
+65 Groundhog Day :: Comedy where a man relives the same time and changes his fate
+65 The Terminator :: Time travel to change the future
+65 Looper :: Time travel and meeting yourself
+65 17 Again :: An adult sent back to high school
+65 Pleasantville :: Teens transported to a 1950s world
+65 Midnight in Paris :: Visiting the past at night
+65 The Goonies :: Teen adventure produced by Spielberg's Amblin
+65 E.T. the Extra-Terrestrial :: Amblin family adventure classic
+65 Ghostbusters :: '80s sci-fi comedy hit
+45 Big :: '80s fantasy comedy
+45 Freaky Friday :: Body-swap comedy about parents and kids
+45 Gremlins :: Amblin-produced '80s favourite
+
+## movie_mean_girls | easy | universe=movie | ref=Mean Girls | v=1 | added=2026-11-30
+prompt: Name a movie most like Mean Girls.
+hint: High school, cliques, comedy — your choice.
+dims: high-school cliques, satirical comedy, teen heroine, era
+why: Mean Girls is a satirical high-school comedy about cliques and a ruthless queen bee. Clueless and Heathers are the defining teen-clique satires; Easy A and John Tucker Must Die share the sharp teen comedy; Legally Blonde shares the pink.
+100 Clueless * :: Satirical comedy about popularity and fashion
+90 Heathers :: The original dark comedy about a ruthless clique
+90 Easy A :: Sharp, witty high-school comedy about reputation
+80 Legally Blonde :: Pink-powered comedy about being underestimated
+80 10 Things I Hate About You :: Classic high-school comedy
+80 John Tucker Must Die :: Teen comedy about scheming girls
+80 Booksmart :: Witty modern high-school comedy
+65 She's All That :: Teen comedy about popularity
+65 Bring It On :: High-school comedy about rival cliques
+65 Freaky Friday :: Lindsay Lohan's other teen comedy hit
+65 The Breakfast Club :: High-school cliques forced together
+65 Superbad :: Classic high-school comedy about popularity and parties
+65 Pitch Perfect :: Comedy of rival groups
+45 The Princess Diaries :: Teen comedy about an awkward girl transformed
+45 Barbie :: Pink-drenched comedy about girls and social roles
+45 Ferris Bueller's Day Off :: Classic high-school comedy about a teen who rules the school
+45 Lady Bird :: Coming-of-age story about a teen girl
+30 Grease :: High-school cliques, in song
+
+## movie_notebook | easy | universe=movie | ref=The Notebook | v=1 | added=2026-11-30
+prompt: Name a movie most like The Notebook.
+hint: Romance, tearjerkers, Nicholas Sparks — however you see it.
+dims: epic romance, tearjerker, source author, period setting
+why: The Notebook is a sweeping, tearjerking love story adapted from Nicholas Sparks. Other Sparks adaptations are closest; Titanic and Atonement share the period romance across class lines; Me Before You and The Fault in Our Stars share the tears.
+100 A Walk to Remember * :: Another Nicholas Sparks tearjerker
+90 Dear John :: Nicholas Sparks romance torn apart by war
+90 Safe Haven :: Nicholas Sparks romance
+90 The Longest Ride :: A Sparks romance with an elderly man recalling his great love
+90 Titanic * :: Epic period romance across class lines
+80 Atonement :: Period romance broken by war and fate
+80 The Vow :: Romance where memory is lost
+80 Me Before You :: Tearjerking romance about love against the odds
+80 The Fault in Our Stars :: Tearjerking romance about love against the odds
+80 P.S. I Love You :: Love that outlasts death
+65 Pride & Prejudice (2005) :: Classic romance across class lines
+65 Love Story :: The original tearjerker
+65 Ghost :: Love beyond death
+65 Romeo + Juliet :: Lovers kept apart
+65 Dirty Dancing :: Summer romance across class lines
+65 Somewhere in Time :: Love that defies time
+65 La La Land :: Ryan Gosling romance
+45 Crazy, Stupid, Love :: Ryan Gosling romantic comedy
+45 Pretty Woman :: Romance classic across class lines
+
+## movie_indiana_jones | easy | universe=movie | ref=Indiana Jones and the Raiders of the Lost Ark | v=1 | added=2026-11-30
+prompt: Name a movie most like Indiana Jones.
+hint: Treasure hunts, adventure, archaeology — go with your instinct.
+dims: treasure-hunting adventure, archaeology, pulp action, director
+why: Raiders of the Lost Ark is a pulpy adventure about an archaeologist racing villains to an ancient relic. Its sequel and The Mummy are closest; National Treasure, Uncharted and Tomb Raider are relic hunts; Romancing the Stone and The Lost City share the jungle treasure romp.
+100 Indiana Jones and the Last Crusade :: Indy's next quest, for the Holy Grail
+100 The Mummy * :: Pulpy adventure about archaeologists, ancient curses and Egyptian relics
+90 National Treasure * :: A hunt for hidden treasure through historical clues
+90 Uncharted :: A treasure hunter racing rivals to a lost fortune
+90 Lara Croft: Tomb Raider :: An adventurer raiding ancient tombs
+90 Romancing the Stone :: Jungle treasure hunt with romance and peril
+80 The Lost City :: Jungle treasure-hunt comedy
+80 Jungle Cruise :: Old-fashioned jungle adventure for a mythical prize
+80 The Goonies :: Kids hunting for treasure, from Spielberg's company
+80 Pirates of the Caribbean: The Curse of the Black Pearl :: Swashbuckling treasure adventure
+65 The Da Vinci Code :: Professor solving ancient mysteries
+65 Sahara :: Treasure hunt in the desert
+65 Jumanji :: Jungle adventure full of traps
+65 Star Wars :: George Lucas and Harrison Ford's other classic
+65 Jurassic Park :: Spielberg adventure blockbuster of perils and narrow escapes
+45 King Kong :: Expedition into the unknown
+45 Atlantis: The Lost Empire :: Animated expedition to a lost civilisation
+
+## movie_forrest_gump | medium | universe=movie | ref=Forrest Gump | v=1 | added=2026-11-30
+prompt: Name a movie most like Forrest Gump.
+hint: Life stories, Tom Hanks, sweeping history — whatever comes first.
+dims: life told across decades, gentle hero, Tom Hanks, American history
+why: Forrest Gump follows a kind, simple man through decades of American history and one great love. Benjamin Button tells a life across the same history; Big Fish and Zelig share the tall-tale life; Being There shares the innocent man stumbling into influence; The Green Mile shares Tom Hanks and a gentle soul.
+100 The Curious Case of Benjamin Button * :: An unusual life told across decades of history, built around one great love
+90 Big Fish :: A tall-tale life told as a series of fantastical stories
+80 Being There :: A simple man stumbles into fame and influence
+80 Zelig :: A man who keeps turning up at historic moments
+80 The Green Mile :: Tom Hanks and a gentle, innocent soul
+80 Cast Away * :: Tom Hanks enduring years alone
+80 Rain Man :: A man with an unusual mind changes those around him
+80 The Shawshank Redemption :: A beloved story of hope, from the same year
+65 Big :: Tom Hanks as a childlike man in an adult world
+65 Saving Private Ryan :: Tom Hanks in wartime
+65 Life of Pi :: An extraordinary life story
+45 A Beautiful Mind :: Life story of an unusual man
+45 Good Will Hunting :: An underestimated man revealed as extraordinary
+45 The Notebook :: Lifelong love story
+45 Titanic :: Epic romance set against history
+
+## movie_gladiator | medium | universe=movie | ref=Gladiator | v=1 | added=2026-11-30
+prompt: Name a movie most like Gladiator.
+hint: Ancient epics, swords, revenge — your choice.
+dims: ancient epic, revenge, battle scenes, arena combat
+why: Gladiator is an ancient-Rome epic about a betrayed general who wins revenge in the arena. Its sequel is closest; Ben-Hur and Spartacus share Rome and its arenas; Braveheart, Troy and 300 share the sword-and-sandal battle epic.
+100 Gladiator II * :: Direct sequel, back in the Colosseum
+90 Ben-Hur :: An enslaved man fights back against Rome in the arena
+90 Spartacus :: An enslaved gladiator rising up against Rome
+90 Braveheart * :: Revenge-driven historical battle epic
+90 Troy :: Ancient sword-and-sandal epic
+90 300 :: Ancient warriors in stylised battle
+80 Kingdom of Heaven :: Ridley Scott's other historical epic
+80 The Last Samurai :: A warrior's honour in a historical epic
+80 The Northman :: Brutal ancient revenge epic
+65 The Hunger Games :: Fighting to the death for the crowd's entertainment
+45 Rocky :: Underdog fighting in front of a roaring crowd
+45 The Lord of the Rings: The Fellowship of the Ring :: Epic battles and a hero's quest
+80 Alexander :: Ancient epic of a conquering general
+65 The Last Duel :: Ridley Scott's medieval fight-to-the-death epic
+45 John Wick :: Revenge on everyone who destroyed his family
+
+## movie_rocky | easy | universe=movie | ref=Rocky | v=1 | added=2026-11-30
+prompt: Name a movie most like Rocky.
+hint: Boxing, underdogs, sports — whatever fits.
+dims: boxing, underdog story, training montage, franchise
+why: Rocky is the ultimate underdog boxing film. Creed continues its story; Raging Bull, Million Dollar Baby and Cinderella Man are the other great boxing dramas; The Karate Kid and Warrior share the underdog-trains-to-fight arc.
+100 Creed * :: Continues the Rocky story, with Rocky as trainer
+90 Million Dollar Baby :: Boxing underdog drama
+90 Cinderella Man :: True story of a boxing underdog
+90 The Fighter :: True underdog boxing story
+90 Southpaw :: Boxing comeback drama
+90 Raging Bull * :: The great boxing biopic
+80 Warrior :: Underdog fighters training for one big fight
+80 The Karate Kid :: Underdog trains to fight
+80 Ali :: Boxing legend biopic
+65 Real Steel :: Underdog boxing — with robots
+65 Rudy :: Underdog sports story
+45 Remember the Titans :: Inspirational sports story
+45 Gladiator :: Fighting in front of a roaring crowd
+100 Rocky II :: Direct sequel and title rematch
+80 The Wrestler :: A battered fighter's last shot at glory
+65 Bloodsport :: Underdog fighter in a brutal tournament
+
+## movie_die_hard | easy | universe=movie | ref=Die Hard | v=1 | added=2026-11-30
+prompt: Name a movie most like Die Hard.
+hint: Action heroes, hostage takers, Christmas — you decide.
+dims: lone hero versus terrorists, single location, '80s–'90s action, Christmas setting
+why: Die Hard is the one-man-against-terrorists action film set in a single building. Films sold as "Die Hard on a ship / plane / mountain / White House" are its closest copies; Lethal Weapon shares the era and the wisecracking cop; Home Alone shares the Christmas home defence.
+100 Under Siege :: "Die Hard on a battleship" — one man against hijackers
+90 Air Force One :: "Die Hard on a plane" — one man against hijackers
+90 Olympus Has Fallen :: "Die Hard in the White House"
+90 White House Down :: Another lone hero versus terrorists in the White House
+90 Skyscraper :: One man against villains in a towering building
+90 Speed * :: One cop against a bomber, in a single tense setting
+80 Cliffhanger :: "Die Hard on a mountain"
+80 The Rock :: Hostage action thriller in one location
+80 The Raid :: Fighting floor by floor up a criminal-held tower
+80 Lethal Weapon * :: Wisecracking cop action at Christmas
+65 John Wick :: One unstoppable man against an army of criminals
+65 Con Air :: Lone hero against criminals on a plane
+65 Mission: Impossible :: Action blockbuster of a lone hero against impossible odds
+65 Home Alone :: One person defending a building against crooks at Christmas
+80 Passenger 57 :: "Die Hard on a plane": one man against hijackers
+
+## movie_scream | easy | universe=movie | ref=Scream | v=1 | added=2026-11-30
+prompt: Name a movie most like Scream.
+hint: Slashers, teen horror, meta-humour — any angle.
+dims: teen slasher, masked killer, self-aware humour, director
+why: Scream is a self-aware teen slasher with a masked killer and a whodunit twist. I Know What You Did Last Summer and Urban Legend are its direct teen-slasher siblings; Halloween and Nightmare on Elm Street are the slashers it references; Cabin in the Woods and Scary Movie share the meta-humour.
+100 I Know What You Did Last Summer * :: Same writer and the same late-'90s teen slasher mystery
+90 Urban Legend :: '90s teen slasher with a hidden killer
+90 Halloween * :: The masked-killer slasher Scream openly references
+90 A Nightmare on Elm Street :: Wes Craven's earlier slasher classic
+90 The Cabin in the Woods :: Self-aware horror that plays with the genre's rules
+80 Scary Movie :: A comedy spoof of Scream itself
+80 Friday the 13th :: Classic masked slasher
+80 Happy Death Day :: Playful teen slasher whodunit
+80 Final Destination :: Teen horror franchise
+65 Black Christmas :: Early slasher classic
+65 The Texas Chain Saw Massacre :: Classic slasher Scream's characters reference
+65 Ready or Not :: Darkly funny horror
+65 Saw :: Horror franchise with a hidden killer
+45 Knives Out :: A twisty whodunit full of suspects
+45 Get Out :: Smart, modern horror hit
+45 It :: Horror hit about teens hunted by a killer
+30 The Sixth Sense :: Thriller famous for its twist ending
+
+## movie_top_gun | easy | universe=movie | ref=Top Gun | v=1 | added=2026-11-30
+prompt: Name a movie most like Top Gun.
+hint: Fighter jets, Tom Cruise, '80s action — whatever comes first.
+dims: fighter pilots, Tom Cruise, '80s blockbuster, military
+why: Top Gun is an '80s blockbuster about a hotshot fighter pilot. Its sequel is closest; Days of Thunder is the same team's same film with race cars; Iron Eagle and Stealth share the fighter jets; Hot Shots! spoofs it; An Officer and a Gentleman shares the military-training romance.
+100 Top Gun: Maverick * :: The direct sequel
+90 Days of Thunder :: Same star, director and producers, with race cars instead of jets
+90 Iron Eagle :: '80s fighter-pilot action
+80 Hot Shots! :: A direct parody of it
+80 Stealth :: Hotshot fighter-pilot action
+80 Pearl Harbor :: Fighter pilots and romance
+80 An Officer and a Gentleman :: Military training and romance
+65 Independence Day :: A fighter pilot saves the day
+65 Flyboys :: Fighter pilots in WWI
+65 Red Tails :: Fighter pilots in WWII
+65 Midway :: Naval aviators in WWII
+65 Armageddon :: Bruckheimer action blockbuster
+65 Mission: Impossible :: Tom Cruise action blockbuster
+45 Jerry Maguire :: Tom Cruise hit
+45 Dunkirk :: Fighter-pilot scenes in WWII
+45 Sully :: Story about a pilot
+45 Iron Man :: A hero who flies and loves the thrill

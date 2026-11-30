@@ -187,7 +187,7 @@ Türkiye ; Republic of Türkiye ; Turkiye ; Republic of Turkey ; Türkiye Cumhur
 Uganda ; Republic of Uganda ; Jamhuri ya Uganda  #africa
 Ukraine ; Ukrayina  #europe
 United Arab Emirates ; Emirates ; UAE  #asia
-United Kingdom ; United Kingdom of Great Britain and Northern Ireland ; Great Britain ; UK ; Britain ; England ; Scotland  #europe
+United Kingdom ; United Kingdom of Great Britain and Northern Ireland ; Great Britain ; UK ; Britain ; England ; Scotland ; Wales ; Northern Ireland  #europe
 United States ; United States of America ; USA ; US ; America ; the States  #americas
 Uruguay ; Oriental Republic of Uruguay ; República Oriental del Uruguay  #americas
 Uzbekistan ; Republic of Uzbekistan  #asia

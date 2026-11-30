@@ -136,3 +136,367 @@ why: Keanu Reeves is an action icon (The Matrix, John Wick) famous for an unders
 45 Will Smith :: Sci-fi action star
 45 Brad Pitt :: Leading man
 30 Dwayne Johnson * :: Action star
+
+// ---- 2026-11-30 expansion: these questions join the daily rotation on their added= date ----
+
+## person_einstein | easy | universe=person | ref=Albert Einstein | v=1 | added=2026-11-30
+prompt: Name a famous person most like Albert Einstein.
+hint: Scientists, geniuses, physics — whatever you'd say first.
+dims: physics, scientific revolution, genius image, era
+why: Einstein is the physicist who remade our picture of space, time and gravity, and the world's shorthand for genius. Newton and Hawking are the other great physicists of gravity and the cosmos; Bohr, Planck and Feynman are his fellow physics pioneers; Curie and Tesla share the genius-scientist fame.
+100 Isaac Newton * :: The other giant of physics, whose theory of gravity Einstein rewrote
+90 Stephen Hawking * :: Famous physicist of gravity and black holes — Einstein's heir in the public mind
+90 Niels Bohr :: Quantum pioneer and Einstein's great debating partner
+90 Max Planck :: Founder of quantum theory; championed Einstein's early work
+90 Richard Feynman :: Celebrated physicist and household-name genius
+90 Marie Curie :: Nobel-winning physics pioneer of the same era
+80 Galileo Galilei :: The physicist who started modern science
+80 J. Robert Oppenheimer :: Physicist of the same era, tied to the atomic age
+80 Nikola Tesla :: Eccentric genius of science and invention
+65 Charles Darwin :: Scientist whose theory changed how we see the world
+65 Thomas Edison :: Famous inventor and household-name genius
+65 Leonardo da Vinci :: The historic byword for genius
+65 Carl Sagan :: Scientist who explained the cosmos to millions
+65 Alan Turing :: Genius whose ideas changed the world
+65 Ada Lovelace :: Visionary mathematician ahead of her time
+45 Neil deGrasse Tyson :: Astrophysicist who is today's public face of physics
+45 Bill Nye :: Popular science educator
+45 Aristotle :: Ancient thinker who also wrote about physics
+
+## person_jobs | easy | universe=person | ref=Steve Jobs | v=1 | added=2026-11-30
+prompt: Name a famous person most like Steve Jobs.
+hint: Tech founders, inventors, visionaries — your call.
+dims: tech founder, product visionary, Apple, business icon
+why: Steve Jobs co-founded Apple and was a perfectionist visionary of consumer tech. Bill Gates was his great rival from the same generation; Wozniak co-founded Apple; Musk and Zuckerberg are the next generation of founder-celebrities; Walt Disney and Edison share the visionary showman-inventor role.
+100 Bill Gates * :: The fellow PC pioneer and great rival from the same generation
+90 Steve Wozniak :: Co-founded Apple with him
+90 Elon Musk * :: Celebrity tech founder known for grand visions and demanding standards
+80 Mark Zuckerberg :: Tech founder who dropped out to build a giant
+80 Jeff Bezos :: Founder of a tech giant
+80 Walt Disney :: Perfectionist visionary who built an iconic brand
+80 Thomas Edison :: Showman-inventor of world-changing products
+80 Jony Ive :: Apple's designer and his closest creative partner
+80 Tim Cook :: His successor running Apple
+65 Henry Ford :: Turned a product into a way of life
+65 Larry Page :: Tech company co-founder
+65 Jensen Huang :: Founder-CEO with a signature look on stage
+65 Richard Branson :: Celebrity entrepreneur and showman of his own brand
+65 Michael Dell :: PC company founder
+45 Nikola Tesla :: Visionary inventor of world-changing technology
+45 Leonardo da Vinci :: Artist-engineer obsessed with design
+
+## person_shakespeare | medium | universe=person | ref=William Shakespeare | v=1 | added=2026-11-30
+prompt: Name a famous person most like William Shakespeare.
+hint: Writers, playwrights, poets — whatever comes to mind.
+dims: playwright, English literature, era, cultural impact
+why: Shakespeare is the playwright and poet at the heart of English literature. Marlowe and Ben Jonson were his rival Elizabethan playwrights; Chaucer, Dickens, Milton and Austen are the other giants of English literature; Cervantes died the same year and plays the same role for Spanish.
+100 Christopher Marlowe * :: Rival Elizabethan playwright and poet, born the same year
+90 Ben Jonson :: Rival playwright and friend
+90 Miguel de Cervantes :: Spanish literature's giant, who died in the same year
+80 Charles Dickens * :: A giant of English literature
+80 Geoffrey Chaucer :: English literature's earlier great poet
+80 John Milton :: Great English poet
+80 Molière :: France's great playwright
+80 Arthur Miller :: A great playwright, of 20th-century tragedy
+80 Tennessee Williams :: A great playwright, of 20th-century tragedy
+65 Jane Austen :: Giant of English literature
+65 Oscar Wilde :: Witty English-language playwright
+65 Dante Alighieri :: Italian literature's founding giant
+65 Homer :: The ancient world's great poet
+65 Leo Tolstoy :: A giant of world literature
+65 Mark Twain :: A giant of literature in English
+65 Lin-Manuel Miranda :: Modern playwright of sweeping verse drama
+45 J.K. Rowling :: Bestselling British author
+45 Stephen King :: Hugely prolific, popular English-language storyteller
+45 Bob Dylan :: Poet-songwriter awarded the Nobel Prize in Literature
+
+## person_mj | easy | universe=person | ref=Michael Jackson | v=1 | added=2026-11-30
+prompt: Name a famous person most like Michael Jackson.
+hint: Pop stars, dancers, legends — however you read it.
+dims: pop superstar, dance, era, family
+why: Michael Jackson was the "King of Pop": a record-breaking singer, dancer and performer. Prince and Madonna were his '80s superstar peers; Elvis is the "King" he succeeded; Janet Jackson is his sister; James Brown and Fred Astaire shaped his dancing; Usher, Justin Timberlake and Bruno Mars followed in his footsteps.
+100 Prince * :: The other great '80s singer-dancer-showman
+90 Elvis Presley * :: The original "King", of rock 'n' roll
+90 Janet Jackson :: His sister, a dancing pop superstar
+90 Madonna :: The "Queen of Pop" of the same era
+80 James Brown :: The showman whose moves he studied
+80 Usher :: Singer-dancer heir to his style
+80 Justin Timberlake :: Singer-dancer heir to his style
+80 Bruno Mars :: Showman carrying on his style
+80 The Weeknd :: Openly influenced pop superstar
+80 Beyoncé :: Record-breaking singer-dancer superstar
+65 Stevie Wonder :: Child star turned musical legend
+65 Whitney Houston :: Pop superstar of the same era
+65 Freddie Mercury :: Legendary, electrifying live performer
+65 Fred Astaire :: The dancer he admired
+65 Little Richard :: Flamboyant rock 'n' roll pioneer he admired
+45 Elton John :: Pop legend of the same era
+45 Lady Gaga :: Theatrical pop star
+
+## person_ali | medium | universe=person | ref=Muhammad Ali | v=1 | added=2026-11-30
+prompt: Name a famous person most like Muhammad Ali.
+hint: Boxers, legends, activists — whatever fits.
+dims: boxing, heavyweight legend, showmanship, activism
+why: Ali was the heavyweight champion who talked, danced and stood up for his beliefs. Joe Frazier and George Foreman were his great rivals; Mike Tyson is the other heavyweight icon; Mayweather and McGregor share the trash talk; Kareem, Jackie Robinson and Kaepernick share the activism.
+100 Mike Tyson * :: The other iconic heavyweight champion
+90 Joe Frazier :: His great rival, of "The Thrilla in Manila"
+90 George Foreman :: His rival, of "The Rumble in the Jungle"
+90 Sugar Ray Leonard :: Fast, flashy boxing great
+80 Floyd Mayweather :: Brash, unbeaten boxing showman
+80 Manny Pacquiao :: Legendary multi-weight boxing champion
+80 Tyson Fury :: Heavyweight champion and showman
+80 Conor McGregor :: Trash-talking combat-sports showman
+65 Kareem Abdul-Jabbar :: Fellow athlete who became Muslim and spoke up on civil rights
+65 Jackie Robinson :: Athlete who fought racism
+65 Colin Kaepernick :: Athlete who took a costly public stand on racial injustice
+65 Bruce Lee :: Legendary fighter and icon
+65 Michael Jordan :: The greatest of his sport
+45 Pelé :: Global sporting icon
+45 Jake Paul :: Trash-talking boxer who sells fights on hype
+45 Usain Bolt :: Showman athlete who was the greatest of his sport
+
+## person_messi | easy | universe=person | ref=Lionel Messi | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Lionel Messi.
+hint: Footballers, legends, rivals — any connection.
+dims: football great, Argentina and Barcelona, playing style, rivalry
+why: Messi is the small, mesmerising Argentine forward widely called the greatest footballer. Cristiano Ronaldo is his career-long rival; Maradona is the Argentine he's compared with; Pelé is the other "greatest ever"; Neymar, Iniesta and Xavi were his Barcelona team-mates.
+90 Cristiano Ronaldo * :: His career-long rival for "greatest of all time", though a very different player
+100 Diego Maradona * :: The small Argentine genius he is most compared with
+90 Pelé :: The other "greatest ever" footballer
+90 Neymar :: Barcelona teammate and dribbling magician
+80 Ronaldinho :: Barcelona mentor and dazzling dribbler
+80 Andrés Iniesta :: His Barcelona teammate in the passing-genius era
+80 Xavi :: His Barcelona teammate in the passing-genius era
+80 Lamine Yamal :: The new Barcelona prodigy compared with him
+80 Kylian Mbappé :: Superstar forward and World Cup final opponent
+80 Johan Cruyff :: Barcelona legend who shaped the club's style
+80 Zinedine Zidane :: Elegant all-time great playmaker
+65 Erling Haaland :: Goal-scoring superstar of the current game
+65 David Beckham :: Football superstar and his MLS team's owner
+45 Michael Jordan :: Greatest of his sport
+45 LeBron James :: Greatest of his sport
+45 Roger Federer :: Greatest of his sport
+
+## person_lebron | easy | universe=person | ref=LeBron James | v=1 | added=2026-11-30
+prompt: Name a celebrity most like LeBron James.
+hint: Basketball, GOAT debates, athletes — trust your instinct.
+dims: basketball great, GOAT debate, era, longevity
+why: LeBron is a basketball great famous for longevity and the "GOAT" debate. Michael Jordan is the other side of that debate; Kobe, Kareem and Magic are the other all-time greats; Curry and Durant are his generation's peers; Tom Brady shares the longevity.
+100 Michael Jordan * :: The other half of basketball's GOAT debate
+90 Kobe Bryant * :: All-time great and Laker legend
+90 Kareem Abdul-Jabbar :: Laker legend whose scoring record LeBron broke
+90 Magic Johnson :: Laker legend and big-bodied playmaker
+90 Stephen Curry :: The generation's other superstar
+90 Kevin Durant :: The generation's other superstar
+80 Giannis Antetokounmpo :: Powerful, unstoppable superstar of the same era
+80 Shaquille O'Neal :: Dominant Laker legend
+65 Tom Brady :: Greatest of his sport, playing into his 40s
+65 Cristiano Ronaldo :: Superstar with remarkable longevity
+65 Lionel Messi :: Greatest of his sport
+65 Serena Williams :: Greatest of her sport
+65 Tiger Woods :: Greatest of his sport
+45 Wayne Gretzky :: Greatest of his sport
+80 Wilt Chamberlain :: All-time great scorer and record-breaker
+
+## person_serena | medium | universe=person | ref=Serena Williams | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Serena Williams.
+hint: Tennis, champions, icons — however you see it.
+dims: tennis great, dominance, family, icon
+why: Serena is one of tennis's greatest champions and a cultural icon. Venus is her sister and rival; Steffi Graf and Martina Navratilova are her fellow dominant champions; Federer, Nadal and Djokovic are her era's male greats; Simone Biles and Michael Jordan share the "greatest ever" status.
+100 Venus Williams * :: Her sister, rival and fellow champion
+90 Steffi Graf :: Fellow dominant women's champion
+90 Martina Navratilova :: Fellow dominant women's champion
+80 Roger Federer * :: The men's great of her era
+80 Rafael Nadal :: The men's great of her era
+80 Novak Djokovic :: The men's great of her era
+80 Billie Jean King :: Champion and pioneer for women's sport
+80 Naomi Osaka :: Champion who idolised her
+80 Coco Gauff :: Champion who idolised her
+65 Maria Sharapova :: Fellow champion and long-time rival
+65 Simone Biles :: Greatest of her sport
+65 Michael Jordan :: Greatest of his sport
+65 LeBron James :: Greatest of his sport
+45 Usain Bolt :: Greatest of his sport
+45 Tiger Woods :: Greatest of his sport
+
+## person_mrbeast | easy | universe=person | ref=MrBeast | v=1 | added=2026-11-30
+prompt: Name a celebrity most like MrBeast.
+hint: YouTubers, stunts, giveaways — whatever you think.
+dims: YouTube star, stunts and challenges, giveaways, internet fame
+why: MrBeast is the YouTube giant of huge stunts, challenges and giveaways. PewDiePie is the previous king of YouTube; Mark Rober and Dude Perfect share the big-production stunts; Logan Paul and KSI share the YouTuber-to-mogul path; Oprah shares the giveaways.
+100 PewDiePie * :: The previous biggest YouTuber in the world
+90 Mark Rober :: Huge-production YouTube projects and stunts
+90 Logan Paul * :: YouTuber who built brands beyond the platform
+90 KSI :: YouTuber who built brands beyond the platform
+80 Jake Paul :: YouTuber turned stunt-filled celebrity
+80 IShowSpeed :: Giant internet streamer
+80 Kai Cenat :: Giant internet streamer
+80 Markiplier :: YouTube star with an enormous following
+80 Casey Neistat :: YouTube star known for big, cinematic videos
+65 Ninja :: Streaming star who became a mainstream celebrity
+65 Emma Chamberlain :: YouTube star turned mainstream celebrity
+65 Charli D'Amelio :: Social media star
+65 Khaby Lame :: Social media star
+65 Oprah Winfrey :: Famous for big giveaways ("You get a car!")
+45 Ellen DeGeneres :: Famous for giveaways
+45 Jimmy Fallon :: Host famous for big, playful stunts
+
+## person_snoop | easy | universe=person | ref=Snoop Dogg | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Snoop Dogg.
+hint: Rappers, West Coast, personality — your interpretation.
+dims: West Coast rap, laid-back persona, collaborators, crossover celebrity
+why: Snoop Dogg is a laid-back West Coast rapper turned beloved all-round entertainer. Dr. Dre is his mentor and collaborator; Ice Cube shares the West Coast rap and the move into film; Wiz Khalifa shares the persona; Martha Stewart is his famous TV partner.
+100 Dr. Dre * :: Mentor and collaborator from the same West Coast scene
+90 Ice Cube * :: West Coast rap legend turned family-friendly star
+90 Wiz Khalifa :: Laid-back rapper and frequent collaborator
+80 Tupac Shakur :: West Coast rap legend
+80 50 Cent :: Rapper turned entertainment mogul
+80 Eminem :: Dr. Dre protégé and collaborator
+80 Kendrick Lamar :: West Coast rap star
+80 Pharrell Williams :: Producer behind some of his biggest hits
+65 Martha Stewart :: His surprising TV cooking partner
+65 Willie Nelson :: Laid-back music legend and friend
+65 Lil Wayne :: Rap star with a long-running playful persona
+65 Jay-Z :: Rapper turned business mogul
+65 The Notorious B.I.G. :: Rap legend of the same '90s era
+45 Bob Marley :: Laid-back musical icon
+45 Post Malone :: Laid-back, rap-adjacent star
+45 Kanye West :: Rap star with a celebrity beyond music
+
+## person_hanks | easy | universe=person | ref=Tom Hanks | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Tom Hanks.
+hint: Actors, nice guys, Hollywood — whatever comes to mind.
+dims: everyman leading man, warmth, Hollywood stature, roles
+why: Tom Hanks is Hollywood's ultimate likeable everyman. Jimmy Stewart is the classic-era version; Fred Rogers is the gentle figure he played; Denzel and Morgan Freeman share the dignified stature; Robin Williams, Michael J. Fox and Tim Allen share the warmth.
+100 Jimmy Stewart * :: The classic-Hollywood everyman — trusted, decent and beloved
+90 Fred Rogers :: The gentle icon of kindness he played on screen
+90 Harrison Ford :: Beloved, trusted leading man
+80 Denzel Washington * :: Dignified, beloved leading man
+80 Morgan Freeman :: Trusted, warm screen presence
+80 Robin Williams :: Warm, beloved comic actor
+80 Kevin Costner :: Everyman leading man
+80 Matt Damon :: Everyman leading man
+80 Michael J. Fox :: Beloved, warm star
+80 Tim Allen :: His Toy Story co-star
+65 Jeff Bridges :: Beloved leading man
+65 Bill Murray :: Beloved comic actor
+65 Steve Carell :: Everyman comic actor
+65 Paul Rudd :: Universally likeable star
+65 Meryl Streep :: Acclaimed, beloved star
+65 Sandra Bullock :: America's beloved, relatable movie star
+45 Leonardo DiCaprio :: Hollywood leading man
+
+## person_oprah | easy | universe=person | ref=Oprah Winfrey | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Oprah.
+hint: Talk shows, media moguls, inspiration — choose your angle.
+dims: talk-show host, media mogul, inspiration, influence
+why: Oprah is the talk-show queen turned media mogul. Ellen and Kelly Clarkson host the same kind of show; Martha Stewart and Tyler Perry built media empires; Gayle King is her best friend and fellow host; Michelle Obama and Maya Angelou share the inspiration.
+100 Ellen DeGeneres * :: Daytime talk-show queen
+90 Gayle King :: Her best friend and fellow TV host
+90 Martha Stewart :: Media mogul who built an empire
+90 Tyra Banks :: Talk-show host and media mogul
+80 Kelly Clarkson :: Daytime talk-show host
+80 Dr. Phil :: Talk-show host she launched
+80 Phil Donahue :: Pioneering daytime talk-show host
+80 Barbara Walters :: Pioneering TV interviewer and talk-show creator
+80 Tyler Perry :: Media mogul who owns his own studio
+80 Drew Barrymore :: Daytime talk-show host
+65 Michelle Obama :: Inspirational public figure
+65 Maya Angelou :: Inspirational voice and mentor
+65 Steve Harvey :: TV host with a talk show of his own
+65 Rachael Ray :: Daytime TV host
+45 Ryan Seacrest :: Ubiquitous TV host
+45 Jimmy Fallon :: Hosts a long-running talk show
+45 MrBeast :: Famous for big giveaways
+
+## person_gaga | easy | universe=person | ref=Lady Gaga | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Lady Gaga.
+hint: Pop stars, theatrics, reinvention — anything goes.
+dims: theatrical pop, reinvention, era, collaborators
+why: Lady Gaga is a theatrical, ever-reinventing pop star and actor. Madonna is the reinventing pop icon she's most compared with; David Bowie and Elton John share the flamboyance; Katy Perry and Kesha share the era; Bradley Cooper and Bruno Mars are famous duet partners.
+100 Madonna * :: The ever-reinventing pop icon she's most compared with
+90 David Bowie :: Flamboyant, shape-shifting icon she idolised
+90 Cher :: Theatrical pop icon and Oscar-winning actor
+80 Elton John :: Flamboyant performer and friend
+80 Freddie Mercury :: Flamboyant performer whose song gave her her name
+80 Katy Perry * :: Pop star of the same era
+80 Björk :: Avant-garde, theatrical star
+80 Chappell Roan :: Theatrical pop star
+65 Kesha :: Pop star of the same era
+65 Britney Spears :: Pop superstar with spectacular stage shows
+65 Christina Aguilera :: Powerhouse pop vocalist with theatrical shows
+65 Rihanna :: Pop superstar of the same era
+65 Beyoncé :: Pop superstar and duet partner
+65 Ariana Grande :: Pop superstar with a huge vocal range
+65 Bradley Cooper :: Her co-star in A Star Is Born
+65 Bruno Mars :: Her "Die with a Smile" duet partner
+45 Doja Cat :: Theatrical pop star
+45 Billie Eilish :: Genre-bending pop star
+
+## person_dicaprio | easy | universe=person | ref=Leonardo DiCaprio | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Leonardo DiCaprio.
+hint: Actors, Hollywood, heartthrobs — whatever stands out.
+dims: A-list leading man, prestige roles, era, collaborators
+why: DiCaprio is a '90s heartthrob turned prestige A-lister. Brad Pitt and Johnny Depp were heartthrobs of the same era; Matt Damon and Christian Bale share the prestige career; Kate Winslet and Martin Scorsese are his famous collaborators.
+100 Brad Pitt * :: Fellow '90s heartthrob turned prestige A-lister
+90 Johnny Depp :: '90s heartthrob of the same generation
+90 Matt Damon :: Prestige leading man of the same generation
+90 Christian Bale :: Intense, transformative leading man
+80 Tom Cruise :: A-list leading man
+80 Joaquin Phoenix :: Intense, acclaimed actor
+80 Jake Gyllenhaal :: Intense leading man
+80 Tobey Maguire :: His childhood friend and fellow actor
+80 Timothée Chalamet :: Young heartthrob turned prestige star
+65 Kate Winslet :: His Titanic co-star
+65 Martin Scorsese :: His longtime director
+65 Margot Robbie :: His The Wolf of Wall Street co-star
+65 Ryan Gosling :: Acclaimed A-list leading man
+65 George Clooney :: A-list leading man
+65 Robert De Niro :: Scorsese's other great leading man
+65 Daniel Day-Lewis :: Intense, acclaimed actor
+45 Austin Butler :: Young leading man
+45 Bradley Cooper :: Acclaimed A-list leading man
+
+## person_carrey | easy | universe=person | ref=Jim Carrey | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Jim Carrey.
+hint: Comedians, rubber faces, actors — trust your gut.
+dims: physical comedy, manic energy, era, dramatic roles
+why: Jim Carrey is the rubber-faced king of manic physical comedy. Robin Williams shares the energy and the dramatic turns; Jerry Lewis and Rowan Atkinson share the physical comedy; Mike Myers and Eddie Murphy share the '90s comedy throne.
+100 Robin Williams * :: Manic comedy genius who also took dramatic roles
+90 Jerry Lewis :: The original rubber-faced physical comedian
+90 Rowan Atkinson :: Master of physical comedy as Mr. Bean
+90 Mike Myers :: Fellow Canadian comic of '90s character comedy
+80 Eddie Murphy :: '90s comedy superstar
+80 Adam Sandler * :: '90s comedy superstar
+80 Steve Martin :: Physical, absurd comedian
+80 Dick Van Dyke :: Physical comedy legend
+80 Andy Kaufman :: The comedian he played
+80 Will Ferrell :: Manic comedy star
+80 Martin Short :: Fellow Canadian manic comic
+65 Chris Farley :: Physical comedy star
+65 Ben Stiller :: '90s comedy star with physical gags
+65 Jack Black :: High-energy, rubber-limbed comic actor
+45 Jerry Seinfeld :: Hugely famous comedian, but deadpan rather than manic
+45 Melissa McCarthy :: Physical comedy star
+
+## person_adele | easy | universe=person | ref=Adele | v=1 | added=2026-11-30
+prompt: Name a celebrity most like Adele.
+hint: Singers, ballads, British stars — however you see it.
+dims: powerful voice, heartbreak ballads, British soul, era
+why: Adele is a British soul singer of powerhouse heartbreak ballads. Amy Winehouse and Duffy share the British retro-soul; Sam Smith and Lewis Capaldi share the British ballads; Whitney Houston and Celine Dion share the voice.
+100 Amy Winehouse * :: British soul singer of the same era
+90 Sam Smith :: British soul balladeer
+90 Lewis Capaldi :: British heartbreak balladeer
+90 Duffy :: British retro-soul singer of the same era
+80 Whitney Houston :: Powerhouse ballad voice
+80 Celine Dion :: Powerhouse ballad voice
+80 Alicia Keys :: Soulful piano-ballad singer-songwriter
+80 Florence Welch :: British powerhouse voice
+80 Ed Sheeran :: British superstar songwriter
+65 Taylor Swift * :: Superstar who writes about heartbreak
+65 Barbra Streisand :: Legendary ballad voice
+65 Kelly Clarkson :: Big, powerhouse ballad voice
+65 Sade :: British soul icon
+65 Olivia Rodrigo :: Heartbreak ballads that top the charts
+45 Lana Del Rey :: Moody, melancholy singer
+45 Billie Eilish :: Writes quiet, aching ballads
