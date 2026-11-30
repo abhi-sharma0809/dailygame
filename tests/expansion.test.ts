@@ -159,7 +159,7 @@ describe('expansion and the daily draw', () => {
 describe('retired questions', () => {
   const RETIRED = QUESTIONS.filter((q) => q.retired);
   it('retires the too-niche games from 2026-12-01', () => {
-    expect(RETIRED.map((q) => q.id).sort()).toEqual(['game_dark_souls', 'game_lol', 'game_overwatch', 'game_portal']);
+    expect(RETIRED.map((q) => q.id).sort()).toEqual(['game_dark_souls', 'game_halo', 'game_lol', 'game_overwatch', 'game_portal', 'game_skyrim']);
     for (const q of RETIRED) expect(q.retired).toBe('2026-12-01');
   });
   it('never draws a retired question on or after its retirement day', () => {

@@ -54,7 +54,7 @@ Scores are always read from the stored board, and boards never change mid-sessio
 
 New questions carry `added=YYYY-MM-DD` in their header and join the daily rotation on that date. Every distinct `added=` date starts a new selection era: days before it are drawn exactly as before (so past Daily Quests, the Archives and any quest in progress never change), and from that date each category serves its unseen questions first, then the rest, oldest-seen first. To add more questions later, append them with a new `added=` date that's at least tomorrow.
 
-To take a question out of rotation, add `retired=YYYY-MM-DD` (at least tomorrow) to its header instead of deleting it. Earlier days, including their Archives entries, keep it; from that date it's never drawn again. Retired so far, as too niche: Portal, Dark Souls, League of Legends and Overwatch (from 2026-12-01).
+To take a question out of rotation, add `retired=YYYY-MM-DD` (at least tomorrow) to its header instead of deleting it. Earlier days, including their Archives entries, keep it; from that date it's never drawn again. Retired so far, as too niche: Portal, Dark Souls, League of Legends, Overwatch, Skyrim and Halo (from 2026-12-01).
 
 ### Board editor (development only)
 

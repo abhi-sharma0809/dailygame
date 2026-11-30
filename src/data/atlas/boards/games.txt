@@ -369,7 +369,7 @@ why: League of Legends is a team MOBA of champions pushing lanes. Dota 2 is its 
 45 World of Warcraft :: Huge online fantasy world with a devoted playerbase
 45 Counter-Strike :: A pillar of competitive esports
 
-## game_halo | medium | universe=game | ref=Halo | v=1 | added=2026-11-30
+## game_halo | medium | universe=game | ref=Halo | v=1 | added=2026-11-30 | retired=2026-12-01
 prompt: Name a video game most like Halo.
 hint: Shooters, sci-fi, Xbox — whatever you think of first.
 dims: sci-fi first-person shooter, Xbox, multiplayer, developer
@@ -390,7 +390,7 @@ why: Halo is a sci-fi first-person shooter about a supersoldier fighting aliens.
 45 Overwatch :: Team first-person shooter
 45 Bioshock :: Story-driven first-person shooter
 
-## game_skyrim | medium | universe=game | ref=Skyrim | v=1 | added=2026-11-30
+## game_skyrim | medium | universe=game | ref=Skyrim | v=1 | added=2026-11-30 | retired=2026-12-01
 prompt: Name a video game most like Skyrim.
 hint: Open worlds, dragons, RPGs — choose your angle.
 dims: open-world fantasy RPG, exploration, developer and series, dragons
