@@ -20,7 +20,7 @@ import { HowToPlay } from './HowToPlay';
  * to do — today's Daily Quest. The Archives are the only other way in.
  */
 export function Home() {
-  const { data, today, reducedMotion, settings, updateSettings } = usePlayer();
+  const { data, today, reducedMotion } = usePlayer();
   const stats = computeStats(data, today);
   const done = data.dailies[today];
   const doneSession = done ? data.sessions.find((s) => s.id === done.sessionId) : undefined;
@@ -31,12 +31,12 @@ export function Home() {
     : inProgress ? inProgress.rounds.filter((r) => r.status).map((r) => r.result?.tier ?? 'none') : [];
   const answered = tiers.length;
   const untilMidnight = useUntilMidnight();
-  const [howOpen, setHowOpen] = useState(!settings.seenIntro);
+  const [howOpen, setHowOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const number = dayNumber(today) + 1;
   const dateLabel = new Date(`${today}T12:00:00`).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
 
-  const closeIntro = () => { setHowOpen(false); if (!settings.seenIntro) updateSettings({ seenIntro: true }); };
+  const closeIntro = () => setHowOpen(false);
   const begin = () => { play('click'); navigate(done ? `/results/${done.sessionId}` : '/play/daily'); };
   const cta = done ? 'See today’s journey' : inProgress ? `Continue — question ${Math.min(7, answered + 1)} of 7` : 'Start today’s quest';
   const reveal = (delay: number, y = 14) => (reducedMotion ? {} : { initial: { opacity: 0, y }, animate: { opacity: 1, y: 0 }, transition: { delay, duration: 0.7, ease: [0.16, 1, 0.3, 1] } });
@@ -98,7 +98,7 @@ export function Home() {
           </div>
         </div>
         <div className="ink-console flex flex-col gap-4 px-4 pb-4 pt-4">
-          <button onClick={begin} className="btn-gold btn-lg w-full" autoFocus={settings.seenIntro}>{cta} <PixelIcon name="arrow" size={15} /></button>
+          <button onClick={begin} className="btn-gold btn-lg w-full" autoFocus>{cta} <PixelIcon name="arrow" size={15} /></button>
           <div className="flex items-center justify-between gap-2 text-sm">
             <button onClick={() => { play('click'); navigate('/archive'); }} className="btn-ghost btn-sm">Archives</button>
             <span className="text-cream/50">{done ? 'Next quest in' : 'New quest in'} <span className="readout text-cream/75">{hms(untilMidnight)}</span></span>
@@ -107,7 +107,7 @@ export function Home() {
       </motion.section>
 
       <Modal open={howOpen} onClose={closeIntro} title="How to play">
-        <HowToPlay onDone={closeIntro} doneLabel={settings.seenIntro ? 'Got it' : 'Let’s go'} />
+        <HowToPlay onDone={closeIntro} doneLabel="Got it" />
       </Modal>
       <SettingsDialog open={settingsOpen} onClose={() => setSettingsOpen(false)} onHowToPlay={() => { setSettingsOpen(false); setHowOpen(true); }} />
     </div>
