@@ -140,7 +140,7 @@ describe('expansion and the daily draw', () => {
     for (let d = 0; d < 15; d++) for (const id of dailyQuestionIds(addDays('2026-11-15', d))) expect(QUESTION_BY_ID.get(id)!.added).toBe('');
   });
   it('brings every new question into rotation within a month, without close repeats', () => {
-    const newIds = new Set(NEW.map((q) => q.id));
+    const newIds = new Set(NEW.filter((q) => !q.retired).map((q) => q.id));
     const seen = new Set<string>();
     const last = new Map<string, number>();
     for (let d = 0; d < 400; d++) {
@@ -152,6 +152,26 @@ describe('expansion and the daily draw', () => {
         if (newIds.has(x) && d < 31) seen.add(x);
       }
     }
-    expect(seen.size).toBe(150);
+    expect(seen.size).toBe(newIds.size);
+  });
+});
+
+describe('retired questions', () => {
+  const RETIRED = QUESTIONS.filter((q) => q.retired);
+  it('retires the too-niche games from 2026-12-01', () => {
+    expect(RETIRED.map((q) => q.id).sort()).toEqual(['game_dark_souls', 'game_lol', 'game_overwatch', 'game_portal']);
+    for (const q of RETIRED) expect(q.retired).toBe('2026-12-01');
+  });
+  it('never draws a retired question on or after its retirement day', () => {
+    for (let d = 0; d < 400; d++) {
+      const day = addDays('2026-11-30', d);
+      for (const id of dailyQuestionIds(day)) {
+        const r = QUESTION_BY_ID.get(id)!.retired;
+        expect(!r || day < r, `${day}: ${id}`).toBe(true);
+      }
+    }
+  });
+  it('leaves earlier quests alone (2026-11-30 still has Portal)', () => {
+    expect(dailyQuestionIds('2026-11-30')).toEqual(['person_ali', 'char_wednesday', 'obj_candle', 'animal_bat', 'tv_lost', 'game_portal', 'sport_curling']);
   });
 });

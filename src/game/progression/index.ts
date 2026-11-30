@@ -117,37 +117,10 @@ export function computeStats(data: PlayerData, today: string): Stats {
   };
 }
 
-/* ------------------------------------------------------------ achievements */
-
-export interface AchievementDef {
-  id: string;
-  title: string;
-  description: string;
-  glyph: string;
-  check: (ctx: { data: PlayerData; session: SessionSummary; today: string }) => boolean;
-}
-
-const allRounds = (d: PlayerData) => d.sessions.flatMap((s) => s.rounds);
-
-export const ACHIEVEMENTS: AchievementDef[] = [
-  { id: 'first-connection', title: 'First Connection', description: 'Finish your first quest.', glyph: '✧', check: ({ session }) => isJourney(session) && session.rounds.length >= 7 },
-  { id: 'perfect-pair', title: 'Perfect Pair', description: 'Earn a 100-point Perfect Match.', glyph: '✦', check: ({ session }) => session.rounds.some((r) => r.tier === 'perfect') },
-  { id: 'the-connector', title: 'The Connector', description: 'Earn five Perfect Matches in total.', glyph: '❖', check: ({ data }) => allRounds(data).filter((r) => r.tier === 'perfect').length >= 5 },
-  { id: 'world-explorer', title: 'World Explorer', description: 'Answer all seven questions of a quest.', glyph: '⌖', check: ({ session }) => isJourney(session) && session.rounds.length >= 7 && session.rounds.every((r) => r.status === 'answered') },
-  { id: 'summit', title: 'Summit Seeker', description: 'Reach The Summit — score 600 or more in a quest.', glyph: '▲', check: ({ session }) => isJourney(session) && session.rounds.length >= 7 && session.total >= 600 },
-  { id: 'seven-day-journey', title: 'Seven Day Journey', description: 'Keep a seven-day daily streak.', glyph: '☀', check: ({ data, today }) => streaks(data, today).current >= 7 },
-  {
-    id: 'master-of-connections', title: 'Master of Connections', description: 'Average 75+ points per round across 21 or more rounds.', glyph: '♛',
-    check: ({ data }) => { const rs = allRounds(data); return rs.length >= 21 && rs.reduce((a, r) => a + r.points, 0) / rs.length >= 75; },
-  },
-  { id: 'off-the-map', title: 'Off the Map', description: 'Submit five valid answers that weren’t on the board yet.', glyph: '?', check: ({ data }) => allRounds(data).filter((r) => r.tier === 'unranked').length >= 5 },
-  { id: 'cartographer', title: 'Cartographer', description: 'Answer a question in all ten categories.', glyph: '◎', check: ({ data }) => CATEGORIES.every((c) => allRounds(data).some((r) => r.category === c.id && r.status === 'answered')) },
-];
-
 /** Record a finished session (pure). */
-export function recordSession(data: PlayerData, state: SessionState, today: string, now = Date.now()) {
+export function recordSession(data: PlayerData, state: SessionState, now = Date.now()) {
   const summary = summarize(state);
-  if (data.sessions.some((s) => s.id === summary.id)) return { data, unlocked: [] as AchievementDef[], summary };
+  if (data.sessions.some((s) => s.id === summary.id)) return { data, summary };
   const unrankedNew = state.rounds
     .filter((r) => r.result?.tier === 'unranked')
     .map((r) => ({ questionId: r.questionId, questionVersion: QUESTION_BY_ID.get(r.questionId)?.version ?? 1, entityId: r.result!.entityId, name: r.result!.entityName, timestamp: now }));
@@ -155,7 +128,6 @@ export function recordSession(data: PlayerData, state: SessionState, today: stri
     ...data,
     sessions: [...data.sessions, summary].slice(-500),
     dailies: { ...data.dailies },
-    achievements: { ...data.achievements },
     unranked: [...data.unranked, ...unrankedNew].slice(-500),
     recentQuestions: [...data.recentQuestions.filter((id) => !summary.rounds.some((r) => r.questionId === id)), ...summary.rounds.map((r) => r.questionId)].slice(-80),
     inProgress: { ...data.inProgress },
@@ -163,9 +135,7 @@ export function recordSession(data: PlayerData, state: SessionState, today: stri
   if (summary.mode === 'daily' && summary.dateKey && !next.dailies[summary.dateKey]) {
     next.dailies[summary.dateKey] = { sessionId: summary.id, total: summary.total, completedAt: now };
   }
-  const unlocked = ACHIEVEMENTS.filter((a) => !next.achievements[a.id] && a.check({ data: next, session: summary, today }));
-  for (const a of unlocked) next.achievements[a.id] = now;
-  return { data: next, unlocked, summary };
+  return { data: next, summary };
 }
 
 /* ------------------------------------------------------------ sharing */

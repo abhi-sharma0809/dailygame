@@ -327,7 +327,7 @@ why: Street Fighter is the defining 2D one-on-one fighting game. The King of Fig
 80 Fatal Fury :: SNK's rival 2D fighter series
 65 Final Fight :: Capcom beat-'em-up set in the same universe
 
-## game_overwatch | medium | universe=game | ref=Overwatch | v=1 | added=2026-11-30
+## game_overwatch | medium | universe=game | ref=Overwatch | v=1 | added=2026-11-30 | retired=2026-12-01
 prompt: Name a video game most like Overwatch.
 hint: Hero shooters, team play, characters — however you see it.
 dims: team hero shooter, unique abilities, objective modes, style
@@ -348,7 +348,7 @@ why: Overwatch is a colourful team hero shooter built around characters with spe
 65 Heroes of the Storm :: Blizzard's other hero game, starring Overwatch characters
 45 Borderlands :: Colourful, cartoonish shooter with character classes
 
-## game_lol | medium | universe=game | ref=League of Legends | v=1 | added=2026-11-30
+## game_lol | medium | universe=game | ref=League of Legends | v=1 | added=2026-11-30 | retired=2026-12-01
 prompt: Name a video game most like League of Legends.
 hint: MOBAs, strategy, esports — any connection.
 dims: MOBA, team strategy, esports, developer
@@ -413,7 +413,7 @@ why: Skyrim is an open-world fantasy RPG of exploration, dungeons and dragons. O
 45 Assassin's Creed :: Open-world adventure (Valhalla even has Vikings)
 45 Minecraft :: Exploring an endless world at your own pace
 
-## game_dark_souls | hard | universe=game | ref=Dark Souls | v=1 | added=2026-11-30
+## game_dark_souls | hard | universe=game | ref=Dark Souls | v=1 | added=2026-11-30 | retired=2026-12-01
 prompt: Name a video game most like Dark Souls.
 hint: Hard games, dark fantasy, bosses — however you read it.
 dims: punishing combat, dark fantasy, developer, interconnected world
@@ -478,7 +478,7 @@ why: Wii Sports is a motion-controlled sports collection for the whole family. W
 45 FIFA :: Video game version of a real sport
 45 Nintendogs :: Casual Nintendo hit that brought new players into gaming
 
-## game_portal | hard | universe=game | ref=Portal | v=1 | added=2026-11-30
+## game_portal | hard | universe=game | ref=Portal | v=1 | added=2026-11-30 | retired=2026-12-01
 prompt: Name a video game most like Portal.
 hint: Puzzles, physics, first-person, dark humour — whatever stands out.
 dims: first-person puzzle, physics and space bending, dark humour, developer

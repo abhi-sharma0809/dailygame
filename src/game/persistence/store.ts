@@ -79,7 +79,6 @@ export interface PlayerData {
   sessions: SessionSummary[];
   /** dateKey → session id of the (single) daily attempt */
   dailies: Record<string, { sessionId: string; total: number; completedAt: number }>;
-  achievements: Record<string, number>;
   /** most recent last */
   recentQuestions: string[];
   reports: AnswerReport[];
@@ -107,7 +106,7 @@ function migrateLegacy(store: KeyValueStore): string | null {
 }
 
 export function emptyPlayer(now = Date.now()): PlayerData {
-  return { version: SCHEMA_VERSION, createdAt: now, settings: { ...DEFAULT_SETTINGS }, sessions: [], dailies: {}, achievements: {}, recentQuestions: [], reports: [], unranked: [], inProgress: {} };
+  return { version: SCHEMA_VERSION, createdAt: now, settings: { ...DEFAULT_SETTINGS }, sessions: [], dailies: {}, recentQuestions: [], reports: [], unranked: [], inProgress: {} };
 }
 
 /** Load, tolerating corrupt or older data (unknown fields are dropped, missing ones defaulted). */
@@ -124,7 +123,6 @@ export function loadPlayer(store: KeyValueStore): PlayerData {
       settings: { ...DEFAULT_SETTINGS, ...(d.settings ?? {}) },
       sessions: Array.isArray(d.sessions) ? d.sessions : [],
       dailies: d.dailies ?? {},
-      achievements: d.achievements ?? {},
       recentQuestions: Array.isArray(d.recentQuestions) ? d.recentQuestions : [],
       reports: Array.isArray(d.reports) ? d.reports : [],
       unranked: Array.isArray(d.unranked) ? d.unranked : [],

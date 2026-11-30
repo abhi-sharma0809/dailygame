@@ -200,7 +200,7 @@ const qs = ids.map((id) => buildQuestion(QUESTION_BY_ID.get(id)!));
   check(Math.abs(rpos.ship - scoreToX(final)) < 0.6, `results open with the ship at the final score (ship ${rpos.ship.toFixed(0)} = x ${scoreToX(final).toFixed(0)})`);
   check(!(await text(p)).match(/Another journey|Challenge a friend|By category/), 'results offer no retired modes');
   check(!/\bAI\b/.test(await text(p)), 'results never mention AI');
-  check(Object.keys(stored.achievements ?? {}).includes('perfect-pair'), 'PERFECT PAIR earned');
+  check(!(await text(p)).match(/Achievement/), 'no achievement pop-ups');
   // the community stamp: a simulated count seeded by the quest date — stable across refreshes and browsers
   const explorers = (q: Page) => q.$eval('[data-explorers]', (e) => Number((e as HTMLElement).dataset.explorers)).catch(() => NaN);
   const ex = await explorers(p);

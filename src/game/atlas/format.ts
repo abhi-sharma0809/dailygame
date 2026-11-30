@@ -13,6 +13,7 @@ import { TIER_POINTS, tierForPoints } from '../types';
  *   @category animals | label=Animals & Nature
  *   ## animal_panda | easy | universe=animal | ref=Giant panda | v=1
  *   (optional `| added=YYYY-MM-DD`: the day a question joins the daily rotation)
+ *   (optional `| retired=YYYY-MM-DD`: the day it leaves; earlier days keep it)
  *   prompt: Name an animal most like a panda.
  *   hint: Think appearance, family tree and lifestyle.
  *   dims: physical resemblance, family tree, diet
@@ -95,6 +96,7 @@ export function parseBoardFile(text: string, file = 'board'): { board: BoardFile
         universe: kv.universe as UniverseId,
         ref: kv.ref ?? '',
         added: kv.added ?? '',
+        retired: kv.retired ?? '',
         accept: (kv.accept ?? '').split(/[\s,]+/).map((t) => t.replace(/^#/, '').toLowerCase()).filter(Boolean),
         prompt: '', hint: '', dims: [], rationale: '', notes: '', exclude: [], board: [],
       };
@@ -133,6 +135,7 @@ export function serializeBoardFile(b: BoardFile): string {
     const head = [q.id, q.difficulty, `universe=${q.universe}`, `ref=${q.ref}`, `v=${q.version}`];
     if (q.accept.length) head.push(`accept=${q.accept.map((t) => `#${t}`).join(' ')}`);
     if (q.added) head.push(`added=${q.added}`);
+    if (q.retired) head.push(`retired=${q.retired}`);
     lines.push(`## ${head.join(' | ')}`);
     lines.push(`prompt: ${q.prompt}`);
     if (q.hint) lines.push(`hint: ${q.hint}`);

@@ -2,7 +2,7 @@
  * Original, synthesized sound effects (Web Audio API — no samples).
  * Everything is optional: if audio is unavailable or disabled, calls are no-ops.
  */
-type Sfx = 'click' | 'lock' | 'reject' | 'sweep' | 'calc' | 'acquire' | 'reveal' | 'achievement' | 'tick' | 'miss' | 'skip' | 'connect' | 'travel' | 'launch';
+type Sfx = 'click' | 'lock' | 'reject' | 'sweep' | 'calc' | 'acquire' | 'reveal' | 'tick' | 'miss' | 'skip' | 'connect' | 'travel' | 'launch';
 
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
@@ -118,9 +118,6 @@ export function play(s: Sfx, intensity = 0) {
       if (intensity >= 5) noise(0.8, { from: 4000, to: 9000, gain: 0.05, delay: 0.1 });
       return;
     }
-    case 'achievement':
-      [659.25, 783.99, 987.77, 1318.5].forEach((f, i) => tone(f, 0.35, { type: 'triangle', gain: 0.09, delay: i * 0.09 }));
-      return;
   }
 }
 

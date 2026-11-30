@@ -85,6 +85,8 @@ export interface QuestionDef {
   notes: string;
   /** date (YYYY-MM-DD) the question joins the daily rotation; '' = in the original bank */
   added: string;
+  /** date (YYYY-MM-DD) the question leaves the daily rotation (past days keep it); '' = never */
+  retired: string;
 }
 
 /* ---------------------------------------------------------------- runtime */

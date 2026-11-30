@@ -76,23 +76,19 @@ function playDaily(key: string, answer: 'best' | 'skip' = 'best') {
 }
 
 describe('progression & persistence', () => {
-  it('records once, persists, and earns achievements through play', () => {
+  it('records once and persists', () => {
     const store = memoryStore();
-    const { data, unlocked } = recordSession(emptyPlayer(), playDaily('2026-11-19'), '2026-11-19');
+    const { data } = recordSession(emptyPlayer(), playDaily('2026-11-19'));
     expect(data.dailies['2026-11-19'].total).toBe(700);
-    expect(unlocked.map((a) => a.id)).toEqual(expect.arrayContaining(['first-connection', 'perfect-pair', 'the-connector', 'world-explorer', 'summit']));
-    expect(recordSession(data, playDaily('2026-11-19'), '2026-11-19').data.sessions).toHaveLength(1);
+    expect(recordSession(data, playDaily('2026-11-19')).data.sessions).toHaveLength(1);
     savePlayer(store, data);
     expect(loadPlayer(store).dailies['2026-11-19'].total).toBe(700);
-    const skipped = recordSession(emptyPlayer(), playDaily('2026-11-19', 'skip'), '2026-11-19').unlocked.map((a) => a.id);
-    expect(skipped).toEqual(['first-connection']);
   });
   it('streaks and stats', () => {
     let data = emptyPlayer();
-    for (let d = 0; d < 7; d++) data = recordSession(data, playDaily(addDays('2026-11-13', d)), addDays('2026-11-13', d)).data;
+    for (let d = 0; d < 7; d++) data = recordSession(data, playDaily(addDays('2026-11-13', d))).data;
     expect(streaks(data, '2026-11-19')).toEqual({ current: 7, best: 7 });
     expect(streaks(data, '2026-11-21').current).toBe(0);
-    expect(data.achievements['seven-day-journey']).toBeDefined();
     const st = computeStats(data, '2026-11-19');
     expect(st.journeys).toBe(7);
     expect(st.perfectMatches).toBe(49);
@@ -100,7 +96,7 @@ describe('progression & persistence', () => {
   });
   it('survives corrupt storage', () => expect(loadPlayer(memoryStore({ [STORAGE_KEY]: '{oops' })).sessions).toEqual([]));
   it('share text is only the date, the score and one symbol per question', () => {
-    const { summary } = recordSession(emptyPlayer(), playDaily('2026-11-19'), '2026-11-19');
+    const { summary } = recordSession(emptyPlayer(), playDaily('2026-11-19'));
     expect(shareText(summary)).toBe('SIMMLY | NOVEMBER 19\n\n🏆 700 / 700\n🌟🌟🌟🌟🌟🌟🌟');
     const tiers = ['perfect', 'nearly', 'family', 'close', 'distant', 'unranked', 'none'] as const;
     const mixed = { ...summary, total: 100 + 90 + 80 + 65 + 45 + 30, rounds: summary.rounds.map((r, i) => ({ ...r, tier: tiers[i] })) };
@@ -110,12 +106,12 @@ describe('progression & persistence', () => {
     for (const r of summary.rounds) { expect(t).not.toContain(r.entityName!); expect(t).not.toContain(QUESTION_BY_ID.get(r.questionId)!.prompt); }
   });
   it('share titles name the quest', () => {
-    const { summary } = recordSession(emptyPlayer(), playDaily('2026-11-19'), '2026-11-19');
+    const { summary } = recordSession(emptyPlayer(), playDaily('2026-11-19'));
     expect(shareTitle(summary)).toBe('SIMMLY — DAILY QUEST #5');
     expect(shareTitle({ ...summary, mode: 'archive' })).toBe('SIMMLY — QUEST #5 · ARCHIVES');
   });
   it('moves progress saved under the old name to the new key', () => {
-    const { data } = recordSession(emptyPlayer(), playDaily('2026-11-19'), '2026-11-19');
+    const { data } = recordSession(emptyPlayer(), playDaily('2026-11-19'));
     const store = memoryStore({ [LEGACY_STORAGE_KEYS[0]]: JSON.stringify(data) });
     expect(loadPlayer(store).dailies['2026-11-19'].total).toBe(700);
     expect(store.get(STORAGE_KEY)).not.toBeNull();

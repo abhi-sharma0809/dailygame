@@ -1,7 +1,6 @@
 import { AnimatePresence, animate, motion } from 'framer-motion';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { navigate } from '../hooks/useRoute';
-import { usePlayer } from '../state/PlayerContext';
 import { PixelIcon } from './PixelIcon';
 
 /* ------------------------------------------------------------ wordmark */
@@ -104,35 +103,6 @@ export function Modal({ open, onClose, title, children, wide }: { open: boolean;
         </motion.div>
       )}
     </AnimatePresence>
-  );
-}
-
-/* ------------------------------------------------------------ toasts */
-
-export function Toasts() {
-  const { toasts, dismissToast } = usePlayer();
-  return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-[70] flex flex-col items-center gap-2 px-4 sm:inset-x-auto sm:right-5 sm:items-end" aria-live="polite">
-      <AnimatePresence>
-        {toasts.slice(0, 3).map((a, i) => <Toast key={a.id} a={a} delay={i * 500} onDone={() => dismissToast(a.id)} />)}
-      </AnimatePresence>
-    </div>
-  );
-}
-
-function Toast({ a, delay, onDone }: { a: { title: string; description: string; glyph: string }; delay: number; onDone: () => void }) {
-  const d = useRef(onDone);
-  d.current = onDone;
-  useEffect(() => { const t = setTimeout(() => d.current(), 4400 + delay); return () => clearTimeout(t); }, [delay]);
-  return (
-    <motion.button layout onClick={onDone} className="tile tile-paper pointer-events-auto flex w-full max-w-xs items-center gap-3 px-4 py-3 text-left" initial={{ y: 24, opacity: 0, rotate: 1 }} animate={{ y: 0, opacity: 1, rotate: 0, transition: { delay: delay / 1000 } }} exit={{ x: 40, opacity: 0 }}>
-      <span className="relative grid h-10 w-10 shrink-0 place-items-center"><span className="absolute inset-[6px] rotate-45 bg-ink" /><span className="relative font-display text-lg text-gold">{a.glyph}</span></span>
-      <span className="min-w-0">
-        <span className="eyebrow block text-[10px] text-gold-deep">Achievement</span>
-        <span className="block font-display text-lg font-semibold leading-tight text-ink">{a.title}</span>
-        <span className="block truncate text-xs text-ink-soft">{a.description}</span>
-      </span>
-    </motion.button>
   );
 }
 

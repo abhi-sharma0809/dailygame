@@ -47,6 +47,7 @@ export function validateQuestion(def: QuestionDef, atlas: Atlas): Issue[] {
   if (!def.rationale) err('missing board rationale (why:)');
   if (!(def.version >= 1)) err('version must be ≥ 1');
   if (def.added && (!/^\d{4}-\d{2}-\d{2}$/.test(def.added) || Number.isNaN(Date.parse(def.added)))) err(`added=${def.added} is not a YYYY-MM-DD date`);
+  if (def.retired && (!/^\d{4}-\d{2}-\d{2}$/.test(def.retired) || Number.isNaN(Date.parse(def.retired)))) err(`retired=${def.retired} is not a YYYY-MM-DD date`);
   const u = atlas.universes[def.universe];
   if (!u) { err(`unknown universe "${def.universe}"`); return issues; }
 

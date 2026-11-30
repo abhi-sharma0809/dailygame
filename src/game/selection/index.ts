@@ -72,13 +72,13 @@ export function dailyCategories(n: number): CategoryId[] {
 }
 
 /* Questions join the rotation in "eras": the original bank is era 0, and every
- * distinct `added=` date starts a new era. A day's draw only ever uses the
+ * distinct `added=` or `retired=` date starts a new era. A day's draw only ever uses the
  * questions of its era, and each era keeps every pick made before it began,
  * so adding questions never changes a past (or today's) Daily Quest. */
 
 /** Day numbers on which each era starts (era 0 starts at the epoch). */
 function eraStarts(): number[] {
-  const days = [...new Set(QUESTIONS.map((q) => q.added).filter(Boolean))].map(dayNumber).filter((d) => d > 0).sort((a, b) => a - b);
+  const days = [...new Set(QUESTIONS.flatMap((q) => [q.added, q.retired]).filter(Boolean))].map(dayNumber).filter((d) => d > 0).sort((a, b) => a - b);
   return [0, ...days];
 }
 
@@ -92,7 +92,7 @@ function eraOf(n: number): number {
 /** A category's questions available in an era, in a stable order. */
 function eraPool(cat: CategoryId, era: number): QuestionDef[] {
   const start = eraStarts()[era];
-  return QUESTIONS.filter((q) => q.category === cat && (!q.added || dayNumber(q.added) <= start)).sort((a, b) => a.id.localeCompare(b.id));
+  return QUESTIONS.filter((q) => q.category === cat && (!q.added || dayNumber(q.added) <= start) && (!q.retired || dayNumber(q.retired) > start)).sort((a, b) => a.id.localeCompare(b.id));
 }
 
 /** Interleave the pool's difficulty buckets (shuffled) so a cycle mixes easy, medium and hard. */

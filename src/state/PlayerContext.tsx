@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { play, setSoundEnabled } from '../audio/sfx';
+import { setSoundEnabled } from '../audio/sfx';
 import type { SessionState } from '../game/engine/session';
 import { STORAGE_KEY, browserStore, loadPlayer, savePlayer, type AnswerReport, type PlayerData, type Settings } from '../game/persistence/store';
-import { recordSession, type AchievementDef } from '../game/progression';
+import { recordSession } from '../game/progression';
 import { dateKey } from '../game/selection';
 
 interface Ctx {
@@ -14,8 +14,6 @@ interface Ctx {
   saveProgress: (slot: string, s: SessionState | null) => void;
   finishSession: (slot: string, s: SessionState) => void;
   addReport: (r: Omit<AnswerReport, 'id' | 'timestamp' | 'status'>) => void;
-  toasts: AchievementDef[];
-  dismissToast: (id: string) => void;
 }
 
 const PlayerCtx = createContext<Ctx | null>(null);
@@ -34,7 +32,6 @@ function useSystemReducedMotion() {
 
 export function PlayerProvider({ children }: { children: ReactNode }) {
   const [data, setData] = useState<PlayerData>(() => loadPlayer(browserStore));
-  const [toasts, setToasts] = useState<AchievementDef[]>([]);
   const [today, setToday] = useState(dateKey());
   const dataRef = useRef(data);
   dataRef.current = data;
@@ -76,19 +73,13 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       commit({ ...dataRef.current, inProgress });
     },
     finishSession: (slot, s) => {
-      const { data: next, unlocked } = recordSession(dataRef.current, s, today);
+      const { data: next } = recordSession(dataRef.current, s);
       const inProgress = { ...next.inProgress };
       delete inProgress[slot];
       commit({ ...next, inProgress });
-      if (unlocked.length) {
-        setToasts((t) => [...t, ...unlocked]);
-        setTimeout(() => play('achievement'), 600);
-      }
     },
     addReport: (r) => commit({ ...dataRef.current, reports: [...dataRef.current.reports, { ...r, id: `r_${Date.now().toString(36)}`, timestamp: Date.now(), status: 'pending' }] }),
-    toasts,
-    dismissToast: (id) => setToasts((t) => t.filter((x) => x.id !== id)),
-  }), [data, today, reducedMotion, toasts, commit]);
+  }), [data, today, reducedMotion, commit]);
 
   return <PlayerCtx.Provider value={value}>{children}</PlayerCtx.Provider>;
 }

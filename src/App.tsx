@@ -1,5 +1,4 @@
 import { useEffect, useMemo } from 'react';
-import { Toasts } from './components/ui';
 import { BANK_VERSION } from './data/atlas';
 import type { SessionConfig } from './game/engine/session';
 import { SECONDS_PER_ROUND } from './game/scoring';
@@ -73,7 +72,6 @@ export default function App() {
     <div className="atmosphere min-h-dvh">
       <button onClick={() => document.getElementById('main')?.focus()} className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[80] focus:rounded focus:bg-night focus:px-3 focus:py-2">Skip to content</button>
       <div id="main" tabIndex={-1} className="relative z-[2] outline-none">{page}</div>
-      <Toasts />
     </div>
   );
 }
