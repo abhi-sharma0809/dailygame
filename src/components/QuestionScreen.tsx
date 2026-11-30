@@ -1,7 +1,6 @@
 import { motion, useAnimationControls } from 'framer-motion';
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { play } from '../audio/sfx';
-import { CATEGORY_BY_ID } from '../data/atlas';
 import { checkPick, resolveAnswer, type AnswerResolution } from '../game/engine/questions';
 import type { Entity, RuntimeQuestion } from '../game/types';
 import { useSecondsLeft } from '../hooks/useCountdown';
@@ -122,7 +121,6 @@ interface DockProps {
  * the world above is the main event.
  */
 export function QuestionDock({ q, stageLabel, deadline, seconds, disabled, onLock, onPass, onReport }: DockProps) {
-  const cat = CATEGORY_BY_ID[q.def.category];
   const [text, setText] = useState('');
   const [fb, setFb] = useState<Feedback>(null);
   const shake = useAnimationControls();
@@ -201,7 +199,7 @@ export function QuestionDock({ q, stageLabel, deadline, seconds, disabled, onLoc
 
       <div className="journal-slip px-4 pb-3 pt-3 sm:px-5 sm:pb-3.5 sm:pt-3.5">
         <div className="flex items-center justify-between gap-3">
-          <div className="eyebrow min-w-0 truncate text-[10px] text-[#5B6F4E]">{cat?.label}<span className="text-ink/35"> · </span><span className="normal-case tracking-normal text-ink-soft" style={{ letterSpacing: 0 }}>{stageLabel}</span></div>
+          <div className="min-w-0 truncate text-[12px] text-ink-soft">{stageLabel}</div>
           <button type="button" onClick={pass} disabled={disabled} className="btn-text on-paper shrink-0 py-0 text-[13px]">
             Pass this one
           </button>
@@ -209,7 +207,6 @@ export function QuestionDock({ q, stageLabel, deadline, seconds, disabled, onLoc
         <h1 className="mt-1 text-balance font-display text-[clamp(1.2rem,4.6vw,1.6rem)] font-semibold leading-[1.15] text-ink" style={{ fontVariationSettings: "'SOFT' 80, 'opsz' 72" }}>
           {highlightRef(q.def.prompt, q.def.ref)}
         </h1>
-        <p className="mt-1 line-clamp-2 text-pretty text-[13px] leading-snug text-ink-soft">{q.def.hint}</p>
       </div>
 
       <form onSubmit={(e) => { e.preventDefault(); submit(); }} aria-describedby="answer-feedback" className="ink-console flex items-center gap-2.5 p-2.5 sm:gap-3 sm:p-3">
