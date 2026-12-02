@@ -115,8 +115,8 @@ export const JourneyWorld = memo(function JourneyWorld({ score, reducedMotion, m
     return () => engine.stop();
   }, [engine, reducedMotion, view]);
 
-  // painters + sky, all on the engine's frame
-  useEffect(() => {
+  // painters + sky, all on the engine's frame (layout effect: drawn before the first paint)
+  useLayoutEffect(() => {
     const sky = skyCanvas.current ? new SkyPainter(skyCanvas.current) : null;
     const route = routeCanvas.current ? new RoutePainter(routeCanvas.current) : null;
     if (route) route.reached = lit.filter(Boolean).length;

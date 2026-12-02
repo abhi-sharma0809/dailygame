@@ -1,5 +1,5 @@
 import { motion, useAnimationControls } from 'framer-motion';
-import { memo, useContext, useEffect, useRef } from 'react';
+import { memo, useContext, useEffect, useLayoutEffect, useRef } from 'react';
 import { EngineContext, useView } from './Layer';
 
 /* ============================================================
@@ -33,7 +33,8 @@ export const Airship = memo(function Airship({ mood, reactKey, night, rim, reduc
   const arm = useAnimationControls();
   const k = view.portrait ? 1.25 : 1; // a touch larger on phones, where the world is zoomed out
 
-  useEffect(() => {
+  // layout effect: the ship is in place before a freshly mounted world first paints
+  useLayoutEffect(() => {
     let color = '';
     return engine.subscribe((f) => {
       const el = outer.current;

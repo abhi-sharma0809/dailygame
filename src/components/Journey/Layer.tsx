@@ -1,4 +1,4 @@
-import { createContext, memo, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { createContext, memo, useContext, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { JourneyEngine } from './engine';
 import { ROUTE_Y } from './world';
 
@@ -79,22 +79,33 @@ export const Layer = memo(function Layer({ f, fy, top, height, tile = 1400, minX
   const engine = useContext(EngineContext)!;
   const view = useView();
   const ref = useRef<HTMLDivElement>(null);
-  const [range, setRange] = useState<[number, number]>([0, -1]);
-  const rangeRef = useRef(range);
-
-  useEffect(() => {
+  /** the tiles within reach of the camera at camera x `camX` */
+  const tilesAt = (camX: number): [number, number] => {
     const margin = 500;
+    const lx0 = camX * f - view.ax - margin;
+    const lx1 = camX * f - view.ax + view.viewW + margin;
+    return [Math.floor(Math.max(minX, lx0) / tile), Math.floor(Math.min(maxX, lx1) / tile)];
+  };
+  // Mount with the tiles already in view: a freshly mounted world (e.g. the
+  // results page taking over from the last question) must never paint a
+  // frame of bare sky while it waits for the engine's first tick.
+  const [range, setRange] = useState<[number, number]>(() => tilesAt(engine.frame.camX));
+  const rangeRef = useRef(range);
+  const placeAt = (camX: number, camY: number) => {
+    const tx = (view.ax - camX * f) * view.s;
+    const ty = (view.ay - Y0 - (camY - Y0) * fy) * view.s;
+    return `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0)`;
+  };
+
+  // layout effect: the layer is positioned before the browser first paints it
+  useLayoutEffect(() => {
     return engine.subscribe((fr) => {
-      const tx = (view.ax - fr.camX * f) * view.s;
-      const ty = (view.ay - Y0 - (fr.camY - Y0) * fy) * view.s;
-      if (ref.current) ref.current.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0)`;
-      const lx0 = fr.camX * f - view.ax - margin;
-      const lx1 = fr.camX * f - view.ax + view.viewW + margin;
-      const a = Math.floor(Math.max(minX, lx0) / tile);
-      const b = Math.floor(Math.min(maxX, lx1) / tile);
+      if (ref.current) ref.current.style.transform = placeAt(fr.camX, fr.camY);
+      const [a, b] = tilesAt(fr.camX);
       const [ra, rb] = rangeRef.current;
       if (a !== ra || b !== rb) { rangeRef.current = [a, b]; setRange([a, b]); }
     });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [engine, view, f, fy, tile, minX, maxX]);
 
   const tiles: number[] = [];

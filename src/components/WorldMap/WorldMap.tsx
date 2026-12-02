@@ -29,6 +29,28 @@ export interface WorldMapProps {
 
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 
+/**
+ * The trail's total length and the length along it nearest each landmark.
+ * The trail never changes, so this is measured once per page load, in a single
+ * walk along the path (getPointAtLength is slow: walking it once per landmark
+ * froze the results page for about a second as it opened).
+ */
+let trailGeom: { total: number; marks: number[] } | null = null;
+function measureTrail(p: SVGPathElement) {
+  if (trailGeom) return trailGeom;
+  const total = p.getTotalLength();
+  const best = LANDMARKS.map(() => ({ l: 0, d: Infinity }));
+  for (let l = 0; l <= total; l += 3) {
+    const pt = p.getPointAtLength(l);
+    LANDMARKS.forEach((lm, i) => {
+      const d = (pt.x - lm.x) ** 2 + (pt.y - lm.y) ** 2;
+      if (d < best[i].d) best[i] = { l, d };
+    });
+  }
+  trailGeom = { total, marks: best.map((b) => b.l) };
+  return trailGeom;
+}
+
 export function WorldMap({
   score, view = 'full', zoom = 760, mood = 'idle', burstKey = 0, reducedMotion = false, interactive = false, showLabels = true,
   explorer = true, className = '', travelSeconds = 1.8, onLandmark, selected = null, ariaLabel, id,
@@ -47,19 +69,9 @@ export function WorldMap({
   useLayoutEffect(() => {
     const p = trailRef.current;
     if (!p) return;
-    const total = p.getTotalLength();
-    const marks = LANDMARKS.map((lm) => {
-      let best = 0;
-      let bestD = Infinity;
-      for (let l = 0; l <= total; l += 3) {
-        const pt = p.getPointAtLength(l);
-        const d = (pt.x - lm.x) ** 2 + (pt.y - lm.y) ** 2;
-        if (d < bestD) { bestD = d; best = l; }
-      }
-      return best;
-    });
-    setGeom({ total, marks });
-    len.set(scoreToLength(score, marks, total));
+    const g = measureTrail(p);
+    setGeom(g);
+    len.set(scoreToLength(score, g.marks, g.total));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
